@@ -6,6 +6,9 @@ You zone out in a lecture for a minute, and the rest of the hour stops making se
 
 Built for the Sarvam Year-End Hackathon.
 
+
+**[Watch the 30 second demo](https://x.com/Unemployerr/status/2136473215388221896)**, or [download it](media/kya-bola-demo.mp4). It shows the real app on the sample lecture.
+
 ## What makes it hard
 While you listen to a catch-up, the lecture moves on, so a single summary leaves you behind again. Kya Bola? whispers in shrinking rounds: each covers only what was said during the one before, until you are back with the teacher. See [`app/engine.py`](app/engine.py).
 

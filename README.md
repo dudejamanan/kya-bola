@@ -16,7 +16,7 @@ While you listen to a catch-up, the lecture moves on, so a single summary leaves
 | Product | Job |
 |---|---|
 | Saaras v4 realtime | Transcribes the live lecture, including mixed languages |
-| Sarvam 105B | Writes the whisper, in 10 Indian languages or English, to a strict word budget |
+| Sarvam 105B | Writes the whisper, in 10 Indian languages or English, within a short sentence budget |
 | Bulbul v4 flash | Speaks it, sentence by sentence, as it is being written |
 | Prism | Drops chatter from the catch-up, and nudges you when the teacher says "this will come in the exam" |
 

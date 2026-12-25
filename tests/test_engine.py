@@ -26,6 +26,14 @@ def test_window_drops_chatter_and_keeps_words_in_flight():
     assert t.before(10) == "old attendance please"
 
 
+def test_exam_hints_survive_the_chatter_filter():
+    t = Transcript()
+    hint = t.add(0, 5, "this will come in the exam")
+    hint.content, hint.exam = 0.29, 0.97               # real Prism scores
+    assert "exam" in t.missed(0, 6)
+    assert "exam" in t.exam_hints(0, 6) and not t.exam_hints(6, 9)
+
+
 def test_line_across_the_boundary_is_not_lost():
     t = Transcript()
     t.add(8, 12, "straddles")

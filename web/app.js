@@ -100,7 +100,7 @@ function receive(m, audio) {
     $("nudge").hidden = false; navigator.vibrate?.([80, 60, 80]);
     clearTimeout(S.nudgeTimer); S.nudgeTimer = setTimeout(() => { $("nudge").hidden = true; }, 9000);
   } else if (m.type === "whisper") {
-    S.whisper = { round: m.round, gap: m.gap, until: now(), startAt: null, endAt: 0, budget: Math.min(14, Math.max(3, m.gap * .2)), ended: false, chain: Promise.resolve() };
+    S.whisper = { round: m.round, gap: m.gap, until: now(), startAt: null, endAt: 0, budget: Math.min(16, Math.max(4, m.gap * .35)), ended: false, chain: Promise.resolve() };
     if (m.round === 1) newChit(m.gap); else S.chit.append(" ");
   } else if (m.type === "speech") {
     const w = S.whisper;

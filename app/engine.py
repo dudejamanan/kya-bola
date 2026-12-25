@@ -8,13 +8,15 @@ goes g -> L + r*g, which shrinks towards L / (1 - r).
 import re
 from dataclasses import dataclass, field
 
-COMPRESSION = 0.20       # whisper seconds per missed second
-MIN_WHISPER_S = 3.0
-MAX_WHISPER_S = 14.0
-LIVE_GAP_S = 8.0         # closer than this counts as caught up
+COMPRESSION = 0.35       # whisper seconds per missed second
+MIN_WHISPER_S = 4.0
+MAX_WHISPER_S = 16.0
+LIVE_GAP_S = 10.0        # closer than this counts as caught up
 MAX_ROUNDS = 3
-WORDS_PER_S = 2.4
-CHATTER = 0.3            # below this chance of being course content, drop it
+SENTENCE_WORDS = 10
+SENTENCE_S = 4.0         # to speak one, measured with tools/check_whispers.py
+CHATTER = 0.3            # below this chance of being course content, drop it...
+EXAM_NUDGE = 0.8         # ...unless the teacher flagged it as important
 MAX_LOOKBACK_S = 300
 
 
@@ -24,6 +26,7 @@ class Line:
     end: float
     text: str
     content: float | None = None   # Prism: chance this is course content
+    exam: float = 0.0              # Prism: chance the teacher flagged it as important
 
 
 @dataclass
@@ -43,10 +46,13 @@ class Transcript:
     def missed(self, start, end):
         """Text said in the window, without chatter, plus words still in flight."""
         keep = [l.text for l in self.between(start, end)
-                if l.content is None or l.content >= CHATTER]
+                if l.content is None or l.content >= CHATTER or l.exam >= EXAM_NUDGE]
         if self.partial:
             keep.append(self.partial)
         return " ".join(keep).strip()
+
+    def exam_hints(self, start, end):
+        return " ".join(l.text for l in self.between(start, end) if l.exam >= EXAM_NUDGE)
 
     def before(self, start, seconds=60):
         return " ".join(l.text for l in self.between(start - seconds, start) if l.end <= start)
@@ -56,8 +62,8 @@ def whisper_seconds(gap):
     return min(MAX_WHISPER_S, max(MIN_WHISPER_S, gap * COMPRESSION))
 
 
-def whisper_words(gap):
-    return round(whisper_seconds(gap) * WORDS_PER_S)
+def whisper_sentences(gap):
+    return max(1, round(whisper_seconds(gap) / SENTENCE_S))
 
 
 def another_round(rounds_done, gap, text):

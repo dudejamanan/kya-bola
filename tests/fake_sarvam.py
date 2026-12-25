@@ -64,10 +64,10 @@ async def chat(req: Request):
         return JSONResponse({}, 401)
     body = await req.json()
     seen["chat"].append(body)
-    missed = json.loads(body["messages"][1]["content"])["MISSED"]
+    missed = body["messages"][1]["content"].split("not listening:\n")[1].split("\n\n")[0]
     if "overload" in missed:
         return JSONResponse({}, 503)
-    limit = int(body["messages"][0]["content"].split("at most ")[1].split()[0])
+    limit = 10 * int(body["messages"][0]["content"].split("exactly ")[1].split()[0])
     text = "Suno. " + " ".join(missed.split()[: limit - 1])
 
     async def stream():

@@ -12,7 +12,7 @@ BASE = os.environ.get("SARVAM_BASE", "https://api.sarvam.ai")
 # language -> (code, name used in the prompt, Bulbul v4 flash speaker)
 LANGUAGES = {
     "hi": ("hi-IN", "Hindi", "shalini_hi_companion"),
-    "en": ("en-IN", "Indian English", "shalini_en_companion"),
+    "en": ("en-IN", "English", "shalini_en_companion"),
     "ta": ("ta-IN", "Tamil", "nila_ta_customer"),
     "te": ("te-IN", "Telugu", "sravani_te_companion"),
     "kn": ("kn-IN", "Kannada", "chaitra_kn_conversation"),
@@ -63,10 +63,12 @@ class Sarvam:
     def audio_event(pcm):
         return json.dumps({"event": "audio_input", "audio": base64.b64encode(pcm).decode()})
 
-    async def write(self, messages, max_tokens):
+    async def write(self, messages, max_tokens, model="sarvam-105b"):
         """Stream text from Sarvam 105B."""
-        body = {"model": "sarvam-105b-conversations", "stream": True, "messages": messages,
+        body = {"model": model, "stream": True, "messages": messages,
                 "max_tokens": max_tokens, "temperature": 0.3}
+        if model == "sarvam-105b":
+            body["reasoning_effort"] = "none"      # thinking first would delay the whisper
         async with self.http.stream("POST", "/v2/chat/completions", json=body) as r:
             if r.status_code != 200:
                 raise SarvamError(_explain(r.status_code))
@@ -90,11 +92,11 @@ class Sarvam:
             raise SarvamError(_explain(r.status_code))
         return r.content
 
-    async def judge(self, context, latest):
+    async def judge(self, latest):
         """Prism: is this course content, and is it flagged as important?"""
         r = await self.http.post("/v2/systemone", json={
             "model": "sarvam-prism",
-            "state": {"just_before": context, "teacher_said": latest},
+            "state": {"teacher_said": latest},
             "questions": {
                 "content": {"type": "noul", "instructions":
                     "Does teacher_said contain subject matter being taught, rather than "

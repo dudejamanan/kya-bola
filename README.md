@@ -17,6 +17,8 @@ While you listen to a catch-up, the lecture moves on, so a single summary leaves
 | Bulbul v4 flash | Speaks it, sentence by sentence, as it is being written |
 | Prism | Drops chatter from the catch-up, and nudges you when the teacher says "this will come in the exam" |
 
+The sample lecture is an original script read by Bulbul (`tools/make_demo.py`).
+
 ## Run it
 Needs Python 3.11 or newer.
 
@@ -36,6 +38,8 @@ To try the page without a key, run `python -m tests.offline` and open http://loc
 pip install pytest && python -m pytest tests
 ```
 These run against a stand-in for Sarvam's API, so they check this app's logic, not the quality of Sarvam's output.
+
+To check real output, install `imageio-ffmpeg`, then run `python tools/check_whispers.py hi,ta` for whispers and `python tools/try_live.py web/demo.mp3` for a timed live run. Both use Sarvam credits.
 
 ## Privacy
 The API key stays on the server. Lecture audio goes to Sarvam for transcription, and this app does not save it. Ask before recording a class.

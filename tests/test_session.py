@@ -110,3 +110,25 @@ def test_key_problems_are_explained(monkeypatch, key, words):
     with TestClient(server.app) as c, c.websocket_connect("/ws") as ws:
         assert words in ws.receive_json()["text"]
     assert server.active == 0
+
+
+def test_daily_limit_stops_the_session_and_the_next_one(monkeypatch):
+    monkeypatch.setenv("SARVAM_API_KEY", "test-key")
+    monkeypatch.setattr(server, "budget", server.DailyBudget())
+    monkeypatch.setattr(server, "MAX_DAILY_MINUTES", 0.05)
+    with TestClient(server.app) as c:
+        with c.websocket_connect("/ws") as ws:
+            assert ws.receive_json()["type"] == "ready"
+            play(ws, 4)
+            m = ws.receive_json()
+            while m["type"] != "error":
+                m = ws.receive_json()
+            assert "tomorrow" in m["text"]
+        with c.websocket_connect("/ws") as ws:
+            assert "tomorrow" in ws.receive_json()["text"]
+
+
+def test_other_sites_cannot_use_our_credits(monkeypatch):
+    monkeypatch.setenv("SARVAM_API_KEY", "test-key")
+    with TestClient(server.app) as c, c.websocket_connect("/ws", headers={"origin": "https://evil.example"}) as ws:
+        assert "own page" in ws.receive_json()["text"]

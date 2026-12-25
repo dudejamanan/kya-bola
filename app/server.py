@@ -6,6 +6,7 @@ import logging
 import os
 import time
 from pathlib import Path
+from urllib.parse import urlparse
 
 import httpx
 import websockets
@@ -19,6 +20,7 @@ ROOT = Path(__file__).parent.parent
 RATE = 16_000 * 2                       # bytes of PCM16 per second
 MAX_SESSIONS = int(os.environ.get("MAX_SESSIONS", 5))
 MAX_MINUTES = float(os.environ.get("MAX_MINUTES", 15))
+MAX_DAILY_MINUTES = float(os.environ.get("MAX_DAILY_MINUTES", 600))
 log = logging.getLogger("kyabola")
 
 
@@ -59,6 +61,22 @@ def prompt(lang, missed, before, already, sentences, exam):
             {"role": "user", "content": ask}]
 
 
+class DailyBudget:
+    """Lecture minutes all visitors may use per day. Kept in memory, so a restart resets it."""
+    day, seconds = None, 0.0
+
+    def spend(self, seconds):
+        today = time.strftime("%Y-%m-%d")
+        if today != self.day:
+            self.day, self.seconds = today, 0.0
+        self.seconds += seconds
+        return self.seconds <= MAX_DAILY_MINUTES * 60
+
+
+budget = DailyBudget()
+USED_UP = "Today's free listening time is used up. Come back tomorrow."
+
+
 class Session:
     def __init__(self, ws, api):
         self.ws, self.api = ws, api
@@ -91,6 +109,8 @@ class Session:
                 return
             if pcm := msg.get("bytes"):
                 self.bytes_in += len(pcm)
+                if not budget.spend(len(pcm) / RATE):
+                    raise SarvamError(USED_UP)
                 if self.now > MAX_MINUTES * 60:
                     await self.send("error", text=f"Sessions stop after {MAX_MINUTES:g} minutes. Start again to continue.")
                     return
@@ -248,6 +268,11 @@ async def lecture(ws: WebSocket):
         except RuntimeError:
             pass                                  # browser already left
 
+    origin = ws.headers.get("origin")
+    if origin and urlparse(origin).netloc != ws.headers.get("host"):
+        return await fail("Open Kya Bola? from its own page.")   # other sites can't spend our credits
+    if not budget.spend(0):
+        return await fail(USED_UP)
     if not (key := api_key()):
         return await fail("No Sarvam API key yet. Add SARVAM_API_KEY to .env.")
     if active >= MAX_SESSIONS:

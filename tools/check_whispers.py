@@ -10,7 +10,7 @@ from imageio_ffmpeg import get_ffmpeg_exe
 
 sys.stdout.reconfigure(encoding="utf-8")
 sys.path.insert(0, str(Path(__file__).parent.parent))
-from app.engine import split_sentences, whisper_sentences, whisper_seconds  # noqa: E402
+from app.engine import SPARE_SENTENCES, split_sentences, whisper_sentences, whisper_seconds  # noqa: E402
 from app.sarvam import Sarvam  # noqa: E402
 from app.server import api_key, prompt  # noqa: E402
 
@@ -41,6 +41,8 @@ async def main(langs):
                 out += p
             done, rest = split_sentences(out)
             parts = done + ([rest.strip()] if rest.strip() else [])
+            wrote, parts = len(parts), parts[:want + SPARE_SENTENCES]
+            out = " ".join(parts)
             spoken = sum([seconds(await api.speak(s, lang)) for s in parts])
         faults = []
         if spoken > goal * 1.4:
@@ -51,7 +53,7 @@ async def main(langs):
             faults.append("NOT ENGLISH")
         if re.search(r"[A-Z]+_[A-Z]+|[*#:\[\]]", out):
             faults.append("LABEL")
-        return f"{model[-13:]:>13} {lang} {name:5} {first * 1000:4.0f} ms {len(parts)}/{want} sentences {spoken:4.1f}/{goal:.0f} s {' '.join(faults) or 'ok'}\n    {out.strip()}"
+        return f"{model[-13:]:>13} {lang} {name:5} {first * 1000:4.0f} ms {wrote}/{want} sentences {spoken:4.1f}/{goal:.0f} s {' '.join(faults) or 'ok'}\n    {out.strip()}"
 
     for text in await asyncio.gather(*(one(m, l, *s) for l in langs for s in STRETCHES for m in MODELS)):
         print(text)

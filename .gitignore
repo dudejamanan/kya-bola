@@ -1,0 +1,8 @@
+.env
+.venv/
+lab/
+recordings/
+__pycache__/
+.pytest_cache/
+.claude/
+PLAN.md

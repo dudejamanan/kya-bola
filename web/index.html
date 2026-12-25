@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kya Bola? The friend who was listening</title>
+<meta name="description" content="Zoned out in class? Tap once and a friend whispers what you missed, in your language, while the lecture goes on.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;600&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section class="board" aria-label="What the teacher is saying">
+  <header>
+    <h1>Kya Bola?</h1>
+    <label class="lang">Whisper in <select id="lang"></select></label>
+  </header>
+  <div id="intro">
+    <p class="lead">Zoned out in class?</p>
+    <p>Tap once. A friend whispers what you missed, in your language, while the teacher keeps going.</p>
+    <p class="hint">Wear earphones. Choose what to listen to:</p>
+    <div class="sources">
+      <button id="src-demo" hidden>Play the sample lecture</button>
+      <button id="src-mic">This room (mic)</button>
+      <button id="src-tab">A browser tab</button>
+      <label class="button">A recording<input type="file" id="src-file" accept="audio/*,video/*"></label>
+    </div>
+    <p class="fine">Audio is sent to Sarvam to be transcribed. This app doesn't save it. Ask before recording a class.</p>
+  </div>
+  <div id="live" hidden>
+    <div id="chalk" tabindex="0" aria-label="Live lecture text"></div>
+  </div>
+  <p id="error" role="alert"></p>
+</section>
+
+<section class="desk" aria-label="Your desk">
+  <div id="nudge" role="status" hidden></div>
+  <div id="chits" aria-live="polite"></div>
+  <div class="controls" id="controls" hidden>
+    <div class="gap" id="gap"><span id="gap-text">You're with the teacher</span><div class="track"><i id="gap-bar"></i></div></div>
+    <fieldset id="since"><legend>I drifted off about</legend>
+      <label><input type="radio" name="s" value="30"><span>30 sec ago</span></label>
+      <label><input type="radio" name="s" value="60" checked><span>1 min ago</span></label>
+      <label><input type="radio" name="s" value="120"><span>2 min ago</span></label>
+    </fieldset>
+    <button id="lost">Kya bola?</button>
+    <button id="stop" class="quiet">End class</button>
+  </div>
+</section>
+<script src="app.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+import pytest
+
+from app.engine import (LIVE_GAP_S, MAX_ROUNDS, Transcript, another_round,
+                        split_sentences, whisper_seconds)
+
+
+@pytest.mark.parametrize("missed", [15, 45, 60, 120, 300])
+@pytest.mark.parametrize("delay", [1, 2, 3])
+def test_always_catches_up_with_the_live_lecture(missed, delay):
+    gap, rounds = missed, 0
+    while rounds == 0 or another_round(rounds, gap, "text"):
+        gap = delay + whisper_seconds(gap)
+        rounds += 1
+    assert rounds <= MAX_ROUNDS
+    assert gap <= LIVE_GAP_S
+
+
+def test_window_drops_chatter_and_keeps_words_in_flight():
+    t = Transcript()
+    t.add(0, 5, "old")
+    t.add(5, 10, "attendance please").content = 0.05
+    t.add(10, 15, "hash tables").content = 0.9
+    t.add(15, 20, "not judged yet")
+    t.partial = "the load fac"
+    assert t.missed(5, 22) == "hash tables not judged yet the load fac"
+    assert t.before(10) == "old attendance please"
+
+
+def test_line_across_the_boundary_is_not_lost():
+    t = Transcript()
+    t.add(8, 12, "straddles")
+    assert t.missed(10, 20) == "straddles"
+
+
+def test_sentences_split_in_indian_scripts_too():
+    assert split_sentences("Suno। Hash table. Load fac") == (["Suno।", "Hash table."], "Load fac")
+    assert split_sentences("load factor 0.7 hai") == ([], "load factor 0.7 hai")

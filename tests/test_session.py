@@ -1,4 +1,5 @@
 """Whole server against the stand-in: audio in, whispers out."""
+import asyncio
 import base64
 import os
 import threading
@@ -132,3 +133,23 @@ def test_other_sites_cannot_use_our_credits(monkeypatch):
     monkeypatch.setenv("SARVAM_API_KEY", "test-key")
     with TestClient(server.app) as c, c.websocket_connect("/ws", headers={"origin": "https://evil.example"}) as ws:
         assert "own page" in ws.receive_json()["text"]
+
+
+def test_a_rambling_whisper_is_cut_short():
+    class Rambler:
+        async def write(self, msgs, max_tokens):
+            for i in range(9):
+                yield f"Point {i}. "
+
+        async def speak(self, text, lang):
+            return b"mp3"
+
+    class Browser:
+        async def send_text(self, m):
+            pass
+
+    async def go():
+        session = server.Session(Browser(), Rambler())
+        return await session.whisper(1, 0.0, 12.0, "a lecture", "")
+
+    assert asyncio.run(go()) == "Point 0. Point 1."

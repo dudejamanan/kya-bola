@@ -102,8 +102,10 @@ class Sarvam:
                     "Does teacher_said contain subject matter being taught, rather than "
                     "attendance, discipline, jokes or small talk?"},
                 "exam": {"type": "noul", "instructions":
-                    "Does the teacher explicitly signal that this will be asked in an exam, "
-                    "or that students must remember or write it down?"},
+                    "Is the teacher warning students that this is likely to be asked in an exam, "
+                    "test or quiz, carries marks, or must be memorised? Answer no when the teacher "
+                    "is only writing or naming something on the board, recalling an earlier class, "
+                    "explaining a property, or announcing a timetable."},
             }})
         if r.status_code != 200:
             raise SarvamError(_explain(r.status_code))

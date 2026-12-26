@@ -17,7 +17,7 @@ SENTENCE_WORDS = 10
 SPARE_SENTENCES = 1      # the model may run over by this many
 SENTENCE_S = 4.0         # to speak one, measured with tools/check_whispers.py
 CHATTER = 0.3            # below this chance of being course content, drop it...
-EXAM_NUDGE = 0.8         # ...unless the teacher flagged it as important
+EXAM_NUDGE = 0.6         # ...unless the teacher flagged it as important
 MAX_LOOKBACK_S = 300
 
 

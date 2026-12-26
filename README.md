@@ -42,7 +42,21 @@ pip install pytest && python -m pytest tests
 ```
 These run against a stand-in for Sarvam's API, so they check this app's logic, not the quality of Sarvam's output.
 
-To check real output, install `imageio-ffmpeg`, then run `python tools/check_whispers.py hi,ta` for whispers and `python tools/try_live.py web/demo.mp3` for a timed live run. Both use Sarvam credits.
+To check real output, install `imageio-ffmpeg`, then run `python tools/check_whispers.py hi,ta` for whispers, `python tools/check_nudges.py` for exam nudges, and `python tools/try_live.py web/demo.mp3` for a timed live run. All three use Sarvam credits.
+
+## Tried on real lectures
+One 30 second catch-up on each of six recordings, run in real time on Dec 26. This is a first check, not a benchmark.
+
+| Recording | Whisper in | First sound | Caught up in |
+|---|---|---|---|
+| [Vehicle Dynamics 2](https://archive.org/details/vehicledynamics_iit), IIT Madras (CC BY 3.0) | Hindi | 0.7 s | 14 s, 2 rounds |
+| [Vehicle Dynamics 5](https://archive.org/details/vehicledynamics_iit), IIT Madras (CC BY 3.0) | Tamil | 0.6 s | 5 s |
+| [Study Skills](https://archive.org/details/2010July11_StudySkills_SriShirdiSaiBabaSansthan-Hyderabad), taught in Telugu to a hall (CC BY 3.0) | Telugu | 0.8 s | 8 s |
+| [Human Values](https://archive.org/details/20091112_Human_Values_Acad_Staff_College_JNTU), JNTU (public domain) | Hindi | 0.9 s | 8 s |
+| [Science fiction](https://archive.org/details/CISRAWLectureSeriesIIAnilMenon), CIS (CC BY-SA 3.0) | English | 0.8 s | 9 s |
+| [Histories of the internet](https://archive.org/details/CISRAWLectureSeriesIDr.NishantShah), CIS (CC BY-SA 4.0) | Bengali | 1.0 s | 16 s, 2 rounds |
+
+**What went wrong:** one Hindi whisper pinned the teacher's "not good practice" on the wrong thing, and the Telugu one left out the main example. No long class that switches between Hindi and English has been tried yet.
 
 ## Privacy
 The API key stays on the server. Lecture audio goes to Sarvam for transcription, and this app does not save it. Ask before recording a class.

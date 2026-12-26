@@ -14,6 +14,7 @@ MAX_WHISPER_S = 16.0
 LIVE_GAP_S = 10.0        # closer than this counts as caught up
 MAX_ROUNDS = 3
 SENTENCE_WORDS = 10
+LONG_WORD_LIMIT = 8      # words a sentence in languages that join words together
 SPARE_SENTENCES = 1      # the model may run over by this many
 SENTENCE_S = 4.0         # to speak one, measured with tools/check_whispers.py
 CHATTER = 0.3            # below this chance of being course content, drop it...
@@ -65,6 +66,12 @@ def whisper_seconds(gap):
 
 def whisper_sentences(gap):
     return max(1, round(whisper_seconds(gap) / SENTENCE_S))
+
+
+def room_for_more(said, seconds, gap):
+    """Speak another sentence? Extra ones only if the whisper is still short."""
+    want = whisper_sentences(gap)
+    return said < want or (said < want + SPARE_SENTENCES and seconds < 0.8 * whisper_seconds(gap))
 
 
 def another_round(rounds_done, gap, text):

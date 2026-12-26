@@ -1,6 +1,6 @@
 import pytest
 
-from app.engine import (LIVE_GAP_S, MAX_ROUNDS, Transcript, another_round,
+from app.engine import (LIVE_GAP_S, room_for_more, MAX_ROUNDS, Transcript, another_round,
                         split_sentences, whisper_seconds)
 
 
@@ -43,3 +43,10 @@ def test_line_across_the_boundary_is_not_lost():
 def test_sentences_split_in_indian_scripts_too():
     assert split_sentences("Suno। Hash table. Load fac") == (["Suno।", "Hash table."], "Load fac")
     assert split_sentences("load factor 0.7 hai") == ([], "load factor 0.7 hai")
+
+
+def test_extra_sentence_only_when_there_is_time():
+    assert room_for_more(2, 20.0, 30)          # never cut below what was asked for
+    assert room_for_more(3, 5.0, 30)           # short so far: one more is fine
+    assert not room_for_more(3, 10.0, 30)      # already long enough
+    assert not room_for_more(4, 5.0, 30)       # never two extra

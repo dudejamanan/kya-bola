@@ -35,14 +35,19 @@ def api_key():
     return ""
 
 
+MP3_BITRATE = 128_000         # what Bulbul returns
+LONG_WORDS = {"te", "ta", "kn", "ml"}      # these join words, so each takes longer to say
+
+
 def prompt(lang, missed, before, already, sentences, exam):
     name = LANGUAGES[lang][1]
     count = f"{sentences} short sentence{'s' * (sentences > 1)}"
+    words = engine.LONG_WORD_LIMIT if lang in LONG_WORDS else engine.SENTENCE_WORDS + 3
     rules = [
         "Use simple, plain English only. No words from any other language." if lang == "en" else
         f"Speak everyday {name}, the way classmates talk, in {name} script. "
         "Write technical terms in English letters.",
-        f"Use exactly {count}, each under {engine.SENTENCE_WORDS + 3} words. "
+        f"Use exactly {count}, each under {words} words. "
         "Explain the idea, don't just name it. If there is too much, keep the main points only.",
         "Say only what the teacher said. Never add facts, and leave out anything unclear.",
         "Follow the teacher's order, so you finish on the newest point.",
@@ -220,11 +225,15 @@ class Session:
             finally:
                 await queue.put(None)
 
-        writer, said = asyncio.create_task(write()), []
+        writer, said, seconds = asyncio.create_task(write()), [], 0.0
         try:
             while item := await queue.get():
                 sentence, speech = item
+                if not engine.room_for_more(len(said), seconds, gap):
+                    speech.cancel()
+                    continue
                 mp3 = await speech
+                seconds += len(mp3) * 8 / MP3_BITRATE
                 if first is None:
                     first = round((time.perf_counter() - began) * 1000)
                     log.info("round %d first audio %d ms, gap %.1f s", number, first, gap)

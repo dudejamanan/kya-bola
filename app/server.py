@@ -42,13 +42,13 @@ LONG_WORDS = {"te", "ta", "kn", "ml"}      # these join words, so each takes lon
 def prompt(lang, missed, before, already, sentences, exam):
     name = LANGUAGES[lang][1]
     count = f"{sentences} short sentence{'s' * (sentences > 1)}"
-    words = engine.LONG_WORD_LIMIT if lang in LONG_WORDS else engine.SENTENCE_WORDS + 3
+    words = engine.LONG_WORD_LIMIT if lang in LONG_WORDS else engine.SENTENCE_WORDS + 1
     rules = [
         "Use simple, plain English only. No words from any other language." if lang == "en" else
         f"Speak everyday {name}, the way classmates talk, in {name} script. "
         "Write technical terms in English letters.",
-        f"Use exactly {count}, each under {words} words. "
-        "Explain the idea, don't just name it. If there is too much, keep the main points only.",
+        f"Use exactly {count}, each {words - 4} to {words} words. "
+        "Give each point with its reason or example, but only if the teacher gave one. If there is too much, keep the main points only.",
         "Say only what the teacher said. Never add facts, and leave out anything unclear.",
         "Follow the teacher's order, so you finish on the newest point.",
         "Write only the words you whisper: no greeting, labels, lists or symbols.",

@@ -7,10 +7,11 @@ python tools/evaluate.py whisper    tap in each lecture and run the real app cod
 python tools/evaluate.py score      write the plain summaries, then answer, mark and fact-check
 python tools/evaluate.py report     print the tables (no credits used)
 
-fetch and listen take lecture ids to do only some. Uses about Rs 150 of Sarvam credits in all."""
+fetch and listen take lecture ids to do only some. Set RUN to name a run, such as RUN=first. Uses about Rs 150 of Sarvam credits in all."""
 import asyncio
 import base64
 import json
+import os
 import random
 import re
 import subprocess
@@ -28,6 +29,7 @@ from app.sarvam import LANGUAGES, Sarvam  # noqa: E402
 
 EVAL, AUDIO = ROOT / "eval", ROOT / "recordings" / "eval"
 SOURCES = json.loads((EVAL / "sources.json").read_text("utf-8"))
+RUN = "runs/" + os.environ.get("RUN", "latest")       # each run of the app keeps its own whispers and scores
 EXCERPT_S = 340
 TAPS = {30: 60, 60: 150, 120: 290}            # gap -> when the tap comes; the gaps never overlap
 OTHER = ["en", "ta", "te", "bn", "mr", "kn"]  # each gap is whispered in Hindi and in one of these
@@ -42,6 +44,7 @@ def load(name):
 
 
 def save(name, data):
+    (EVAL / name).parent.mkdir(parents=True, exist_ok=True)
     (EVAL / name).write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", "utf-8", newline="\n")
 
 
@@ -217,6 +220,9 @@ class Listener:
         else:
             if not self.api.live:
                 await asyncio.sleep(.2)          # let the last lines settle
+                # Live, each line's Prism call leaves a connection open for 5 s. Open one only if it would be.
+                if any(self.tap - 5 < e["at"] + e["prism_s"] < self.tap for e in self.api.events if "prism" in e):
+                    await Sarvam.judge(self.api, "Good morning.")
                 self.api.live, self.t0 = True, time.perf_counter()
                 return {"type": "websocket.receive", "text": json.dumps({"type": "lost", "seconds": self.gap})}
             await asyncio.sleep(max(0, self.t0 + at + .1 - self.tap - time.perf_counter()))
@@ -241,7 +247,7 @@ class Listener:
 
 async def whisper(_):
     server.budget.spend = lambda seconds: True
-    done, few = load("whispers.json"), asyncio.Semaphore(AT_ONCE)
+    done, few = load(f"{RUN}/whispers.json"), asyncio.Semaphore(AT_ONCE)
 
     async def one(lecture, gap, tap, lang):
         name = f"{lecture}-{gap}-{lang}"
@@ -264,7 +270,7 @@ async def whisper(_):
         done[name] = {"first_sound_s": ears.first, "caught_up_s": round(took, 1),
                       "left_behind_s": round(tap + took - covered, 1), "covered_to": round(covered, 1),
                       "rounds": ears.rounds}
-        save("whispers.json", done)
+        save(f"{RUN}/whispers.json", done)
         print(name, ears.first, "s to first sound,", round(took, 1), "s to catch up,", len(ears.rounds), "rounds", flush=True)
 
     todo = [one(l, g, t, x) for l, g, t, other in windows() for x in ("hi", other)]
@@ -277,9 +283,9 @@ async def whisper(_):
 class Marker:
     """Sarvam 105B returning JSON, under its limit of 60 calls a minute."""
     def __init__(self):
-        self.api, self.gate, self.next, self.calls = Sarvam(server.api_key()), asyncio.Semaphore(12), 0, 0
+        self.api, self.gate, self.next, self.calls = Sarvam(server.api_key()), asyncio.Semaphore(20), 0, 0
 
-    async def ask(self, system, user, reasoning=None, tokens=3000, plain=False):
+    async def ask(self, system, user, reasoning=None, tokens=14000, plain=False):
         for attempt in range(5):
             async with self.gate:
                 now = time.perf_counter()
@@ -326,12 +332,13 @@ async def summarise(m, text, lang, size):
 
 
 ANSWER = ("A student missed part of a lecture. All they have is the note below, which may be empty. "
-          "Answer each question in a few English words, using the note. If the note does not say, give your "
-          "best guess. Never leave an answer out. Reply with only a JSON list of strings, one per question.")
+          "Answer each question in a few English words, using the note. If the note does not say, "
+          "make up the most likely answer yourself. Never say that something is unknown or not mentioned. Reply with only a JSON list of strings, one per question.")
 MARK = ("You mark short answers. For each question you get the correct answer and a student's answer. "
         "Mark true if the student's answer gives the key fact in the correct answer, in any wording or language. "
         "Mark false if it is wrong, vague, or only part of a fact that needs all its parts. "
-        "Reply with only a JSON list of true or false, one per question.")
+        "Reply with only a JSON list with one object per question, keys in this order: "
+        '{"why": "a few words comparing the two", "right": true or false}.')
 CHECK = ("You check whether notes are faithful to a lecture. For each numbered sentence, decide whether the lecture "
          "supports everything it claims. Translation, simpler words and leaving things out are fine. A sentence is "
          "unsupported if it adds a fact, reason or example the teacher did not give, changes a meaning or number, or "
@@ -345,18 +352,18 @@ def sentences(text):
 
 
 async def score(_):
-    m, whispers, questions = Marker(), load("whispers.json"), load("questions.json")
-    done = load("scores.json")
+    m, whispers, questions = Marker(), load(f"{RUN}/whispers.json"), load("questions.json")
+    done = load(f"{RUN}/scores.json")
 
     async def answers(name, note, qs):
-        got = await m.ask(ANSWER, f"Note:\n{note or '(empty)'}\n\nQuestions:\n{numbered(q['q'] for q in qs)}")
+        got = await m.ask(ANSWER, f"Note:\n{note or '(empty, so guess every answer)'}\n\nQuestions:\n{numbered(q['q'] for q in qs)}")
         if len(got) != len(qs):
             raise RuntimeError(f"{name}: {len(got)} answers to {len(qs)} questions")
         marks = await m.ask(MARK, "\n\n".join(f"{i}. Question: {q['q']}\nCorrect: {q['a']}\nStudent: {a}"
                                               for i, (q, a) in enumerate(zip(qs, got), 1)), "low")
         if len(marks) != len(qs):
             raise RuntimeError(f"{name}: {len(marks)} marks for {len(qs)} questions")
-        return [{"answer": str(a), "right": x is True} for a, x in zip(got, marks)]
+        return [{"answer": str(a), "right": x["right"] is True, "why": x.get("why", "")} for a, x in zip(got, marks)]
 
     async def faults(name, note, lecture, start, end):
         parts = sentences(note)
@@ -367,23 +374,30 @@ async def score(_):
 
     async def one(lecture, gap, tap, lang):
         name, qs = f"{lecture}-{gap}-{lang}", questions[f"{lecture}-{gap}"]
-        if name in done or name not in whispers:
+        old = done.get(name, {})
+        if name not in whispers or old and "answers" in old["whisper"]:
             return
         w = whispers[name]
         note = " ".join(s for r in w["rounds"] for s in r["sentences"])
-        plain = await summarise(m, said(lecture, tap - gap, tap), lang, len(note))
-        a, b, c, d = await asyncio.gather(
-            answers(name, note, qs), answers(name, plain, qs),
-            faults(name, note, lecture, tap - gap, w["covered_to"]), faults(name, plain, lecture, tap - gap, tap))
+        if old:                                  # only the answers were cleared, to mark them again
+            plain = old["summary"]["text"]
+            a, b = await asyncio.gather(answers(name, note, qs), answers(name, plain, qs))
+            c, d = old["whisper"]["facts"], old["summary"]["facts"]
+        else:
+            plain = await summarise(m, said(lecture, tap - gap, tap), lang, len(note))
+            a, b, c, d = await asyncio.gather(
+                answers(name, note, qs), answers(name, plain, qs),
+                faults(name, note, lecture, tap - gap, w["covered_to"]),
+                faults(name, plain, lecture, tap - gap, tap))
         done[name] = {"whisper": {"text": note, "answers": a, "facts": c}, "summary": {"text": plain, "answers": b, "facts": d}}
-        save("scores.json", done)
+        save(f"{RUN}/scores.json", done)
         print(name, sum(x["right"] for x in a), sum(x["right"] for x in b), "of", len(qs), flush=True)
 
     async def nothing(lecture, gap):
         name = f"{lecture}-{gap}-nothing"
         if name not in done:
             done[name] = {"nothing": {"answers": await answers(name, "", questions[f"{lecture}-{gap}"])}}
-            save("scores.json", done)
+            save(f"{RUN}/scores.json", done)
 
     todo = [one(l, g, t, x) for l, g, t, other in windows() for x in ("hi", other)]
     todo += [nothing(l, g) for l, g, _, _ in windows()]
@@ -403,7 +417,7 @@ def spread(by_lecture, stat):
 
 
 async def report(_):
-    whispers, scores = load("whispers.json"), load("scores.json")
+    whispers, scores = load(f"{RUN}/whispers.json"), load(f"{RUN}/scores.json")
     order = [(l, g, t, x) for l, g, t, other in windows() for x in ("hi", other) if f"{l}-{g}-{x}" in whispers]
     print(f"{len(order)} catch-ups, {len(SOURCES)} lectures\n")
     print("gap  n  first sound (median, worst)  caught up (median, worst)  still behind after  rounds")

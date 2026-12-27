@@ -42,10 +42,37 @@ pip install pytest && python -m pytest tests
 ```
 These run against a stand-in for Sarvam's API, so they check this app's logic, not the quality of Sarvam's output.
 
-To check real output, install `imageio-ffmpeg`, then run `python tools/check_whispers.py hi,ta` for whispers, `python tools/check_nudges.py` for exam nudges, and `python tools/try_live.py web/demo.mp3` for a timed live run. All three use Sarvam credits.
+To check real output, install `imageio-ffmpeg`, then run `python tools/check_whispers.py hi,ta` for whispers, `python tools/check_nudges.py` for exam nudges, and `python tools/try_live.py web/demo.mp3` for a timed live run. All three use Sarvam credits, and so does the full evaluation, `python tools/evaluate.py`.
+
+## Does it work?
+Tested on Dec 27 on ten excerpts of openly licensed real lectures: 60 catch-ups in seven languages, 90 questions written before any whisper existed. [Method, all runs and every answer](eval/README.md).
+
+**It gets you back quickly.**
+
+| You missed | First sound | Caught up in |
+|---|---|---|
+| 30 s | 1.2 s | 12 s |
+| 60 s | 1.3 s | 21 s |
+| 120 s | 1.6 s | 27 s |
+
+Medians of 20 catch-ups each. The slowest took 2.6 s to start and 41 s to finish.
+
+**It does not tell you more than a plain summary would.** Questions about the missed stretch, answered from the text alone:
+
+| | Right (180 answers) |
+|---|---|
+| Kya Bola? | 49% |
+| One plain summary of the same length | **58%** |
+| Nothing, just guessing | 30% |
+
+Part of the reason is that the whisper also spends words on what was said after your tap, which these questions do not cover. A single summary skips that, so you would still be behind when it ends.
+
+**It gets things wrong.** 31 of 60 whispers had at least one sentence the checker could not support from the lecture (40 of 278 sentences). The summaries did about the same: 27 of 60. Some are small shifts in meaning, others are plain mistakes, so treat a whisper as a friend's account, not as notes.
+
+**What the test fixed.** The first run scored 40%. The filter for classroom chatter was throwing away half of the real teaching, old lines were being retold, and Hindi whispers of a Telugu class came out in Telugu. Those fixes were made after seeing these same lectures, so 49% may flatter new ones. One Telugu sentence still got through.
 
 ## Tried on real lectures
-One 30 second catch-up on each of six recordings, run in real time on Dec 26. This is a first check, not a benchmark.
+One 30 second catch-up on each of six recordings, run in real time on Dec 26. This was a first check, before the evaluation above.
 
 | Recording | Whisper in | First sound | Caught up in |
 |---|---|---|---|
@@ -56,7 +83,7 @@ One 30 second catch-up on each of six recordings, run in real time on Dec 26. Th
 | [Science fiction](https://archive.org/details/CISRAWLectureSeriesIIAnilMenon), CIS (CC BY-SA 3.0) | English | 0.8 s | 9 s |
 | [Histories of the internet](https://archive.org/details/CISRAWLectureSeriesIDr.NishantShah), CIS (CC BY-SA 4.0) | Bengali | 1.0 s | 16 s, 2 rounds |
 
-**What went wrong:** one Hindi whisper pinned the teacher's "not good practice" on the wrong thing, and the Telugu one left out the main example. No long class that switches between Hindi and English has been tried yet.
+**What went wrong:** one Hindi whisper pinned the teacher's "not good practice" on the wrong thing, and the Telugu one left out the main example. No long class that switches between Hindi and English has been found under an open licence.
 
 ## Privacy
 The API key stays on the server. Lecture audio goes to Sarvam for transcription, and this app does not save it. Ask before recording a class.

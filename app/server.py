@@ -158,7 +158,7 @@ class Session:
 
     async def judge(self, line):
         try:
-            line.content, line.exam = await self.api.judge(line.text)
+            line.chatter, line.exam = await self.api.judge(line.text)
         except (SarvamError, httpx.HTTPError, KeyError) as e:
             log.warning("prism skipped: %s", e)    # the lecture carries on without it
             return

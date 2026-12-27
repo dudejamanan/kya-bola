@@ -18,8 +18,8 @@ def test_always_catches_up_with_the_live_lecture(missed, delay):
 def test_window_drops_chatter_and_keeps_words_in_flight():
     t = Transcript()
     t.add(0, 5, "old")
-    t.add(5, 10, "attendance please").content = 0.05
-    t.add(10, 15, "hash tables").content = 0.9
+    t.add(5, 10, "attendance please").chatter = 0.97
+    t.add(10, 15, "hash tables").chatter = 0.03
     t.add(15, 20, "not judged yet")
     t.partial = "the load fac"
     assert t.missed(5, 22) == "hash tables not judged yet the load fac"
@@ -29,7 +29,7 @@ def test_window_drops_chatter_and_keeps_words_in_flight():
 def test_exam_hints_survive_the_chatter_filter():
     t = Transcript()
     hint = t.add(0, 5, "this will come in the exam")
-    hint.content, hint.exam = 0.29, 0.97               # real Prism scores
+    hint.chatter, hint.exam = 0.95, 0.97
     assert "exam" in t.missed(0, 6)
     assert "exam" in t.exam_hints(0, 6) and not t.exam_hints(6, 9)
 
@@ -43,6 +43,18 @@ def test_line_across_the_boundary_is_not_lost():
 def test_sentences_split_in_indian_scripts_too():
     assert split_sentences("Suno। Hash table. Load fac") == (["Suno।", "Hash table."], "Load fac")
     assert split_sentences("load factor 0.7 hai") == ([], "load factor 0.7 hai")
+
+
+def test_initials_do_not_end_a_sentence():
+    assert split_sentences("Thomas D. Zengotita wrote it. Next") == (["Thomas D. Zengotita wrote it."], "Next")
+    assert split_sentences("by Thomas D. ") == ([], "by Thomas D. ")
+    assert split_sentences("the slot is X. Next") == (["the slot is X."], "Next")
+
+
+def test_fragments_of_real_teaching_are_kept():
+    t = Transcript()
+    t.add(0, 1, "Oversteered.").chatter = 0.6
+    assert t.missed(0, 2) == "Oversteered."
 
 
 def test_extra_sentence_only_when_there_is_time():

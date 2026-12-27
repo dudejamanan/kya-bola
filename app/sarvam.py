@@ -43,7 +43,8 @@ class Sarvam:
     def __init__(self, key):
         self.key = key
         self.http = httpx.AsyncClient(
-            base_url=BASE, timeout=20, headers={"api-subscription-key": key})
+            base_url=BASE, timeout=20, headers={"api-subscription-key": key},
+            limits=httpx.Limits(keepalive_expiry=120))     # reconnecting at a tap costs most of a second
 
     async def close(self):
         await self.http.aclose()
@@ -93,14 +94,16 @@ class Sarvam:
         return r.content
 
     async def judge(self, latest):
-        """Prism: is this course content, and is it flagged as important?"""
+        """Prism: is this only about running the room, and is it flagged as important?"""
         r = await self.http.post("/v2/systemone", json={
             "model": "sarvam-prism",
             "state": {"teacher_said": latest},
             "questions": {
-                "content": {"type": "noul", "instructions":
-                    "Does teacher_said contain subject matter being taught, rather than "
-                    "attendance, discipline, jokes or small talk?"},
+                # Asking "is this subject matter?" dropped half of real teaching, which comes in fragments.
+                "room": {"type": "noul", "instructions":
+                    "Is the teacher only running the room here, such as attendance, seating, lights, "
+                    "curtains, the microphone, asking for quiet or breaks? Answer no for subject matter, "
+                    "examples, stories, questions to the class, and unfinished phrases."},
                 "exam": {"type": "noul", "instructions":
                     "Is the teacher warning students that this is likely to be asked in an exam, "
                     "test or quiz, carries marks, or must be memorised? Answer no when the teacher "
@@ -110,4 +113,4 @@ class Sarvam:
         if r.status_code != 200:
             raise SarvamError(_explain(r.status_code))
         a = r.json()["answers"]
-        return a["content"]["noul"], a["exam"]["noul"]
+        return a["room"]["noul"], a["exam"]["noul"]

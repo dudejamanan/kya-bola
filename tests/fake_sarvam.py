@@ -101,7 +101,7 @@ async def prism(req: Request):
     said = (await req.json())["state"]["teacher_said"]
     seen["prism"] += 1
     return {"model": "sarvam-prism", "answers": {
-        "content": {"type": "noul", "noul": .05 if "attendance" in said else .95},
+        "room": {"type": "noul", "noul": .97 if "attendance" in said else .03},
         "exam": {"type": "noul", "noul": .97 if "exam" in said else .04}}, "usage": {}}
 
 

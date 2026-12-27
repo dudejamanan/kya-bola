@@ -17,7 +17,7 @@ SENTENCE_WORDS = 10
 LONG_WORD_LIMIT = 8      # words a sentence in languages that join words together
 SPARE_SENTENCES = 1      # the model may run over by this many
 SENTENCE_S = 4.0         # to speak one, measured with tools/check_whispers.py
-CHATTER = 0.3            # below this chance of being course content, drop it...
+CHATTER = 0.9            # surer than this that the teacher is only running the room: drop it...
 EXAM_NUDGE = 0.6         # ...unless the teacher flagged it as important
 MAX_LOOKBACK_S = 300
 
@@ -27,7 +27,7 @@ class Line:
     start: float
     end: float
     text: str
-    content: float | None = None   # Prism: chance this is course content
+    chatter: float | None = None   # Prism: chance the teacher is only running the room
     exam: float = 0.0              # Prism: chance the teacher flagged it as important
 
 
@@ -48,7 +48,7 @@ class Transcript:
     def missed(self, start, end):
         """Text said in the window, without chatter, plus words still in flight."""
         keep = [l.text for l in self.between(start, end)
-                if l.content is None or l.content >= CHATTER or l.exam >= EXAM_NUDGE]
+                if l.chatter is None or l.chatter < CHATTER or l.exam >= EXAM_NUDGE]
         if self.partial:
             keep.append(self.partial)
         return " ".join(keep).strip()
@@ -79,9 +79,15 @@ def another_round(rounds_done, gap, text):
 
 
 _END = re.compile(r"(?<=[.!?।॥])\s+")
+_INITIAL = re.compile(r"\b[A-Z][a-z]+ [A-Z]\.$")         # "Thomas D." is half a name, not a sentence
 
 
 def split_sentences(buffer):
     """Complete sentences ready to be spoken, and the unfinished rest."""
-    parts = _END.split(buffer)
+    parts = []
+    for p in _END.split(buffer):
+        if parts and _INITIAL.search(parts[-1]):
+            parts[-1] += " " + p
+        else:
+            parts.append(p)
     return [p.strip() for p in parts[:-1] if p.strip()], parts[-1]

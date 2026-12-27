@@ -59,12 +59,12 @@ async def main():
     scores = await asyncio.gather(*map(one, HINTS + ORDINARY))
     await api.close()
     wrong = 0
-    for i, (text, (content, exam)) in enumerate(zip(HINTS + ORDINARY, scores)):
+    for i, (text, (chatter, exam)) in enumerate(zip(HINTS + ORDINARY, scores)):
         hint = i < len(HINTS)
         bad = hint != (exam >= EXAM_NUDGE)
         wrong += bad
-        print(f"exam {exam:.2f} content {content:.2f} {'WRONG' if bad else 'ok   '} "
-              f"{'dropped as chatter ' if content < CHATTER and not hint else ''}{text}")
+        print(f"exam {exam:.2f} chatter {chatter:.2f} {'WRONG' if bad else 'ok   '} "
+              f"{'dropped as chatter ' if chatter >= CHATTER and not hint else ''}{text}")
     print(f"{wrong} of {len(scores)} nudges wrong")
 
 

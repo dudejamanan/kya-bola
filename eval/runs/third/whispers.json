@@ -1,0 +1,1295 @@
+{
+ "iitm03-30-en": {
+  "first_sound_s": 1.01,
+  "caught_up_s": 10.9,
+  "left_behind_s": 10.9,
+  "covered_to": 60.0,
+  "rounds": [
+   {
+    "gap": 30.0,
+    "sentences": [
+     "It changes if you go uphill or downhill.",
+     "The direction opposes and matches the current I.",
+     "The direction is opposite when it is downhill."
+    ]
+   }
+  ]
+ },
+ "iitm03-60-ta": {
+  "first_sound_s": 1.03,
+  "caught_up_s": 14.6,
+  "left_behind_s": 4.1,
+  "covered_to": 160.5,
+  "rounds": [
+   {
+    "gap": 60.0,
+    "sentences": [
+     "W R into H-க்கு minus போடுங்க.",
+     "W sin theta into H-க்கு minus போடுங்க.",
+     "W bhai G into H-க்கு minus போடுங்க.",
+     "Uphill அல்லது downhill-க்கு minus அல்லது plus போடுங்க."
+    ]
+   },
+   {
+    "gap": 10.5,
+    "sentences": [
+     "teacher 1 by L அப்படின்னு சொல்லிருக்காரு."
+    ]
+   }
+  ]
+ },
+ "iitm03-30-hi": {
+  "first_sound_s": 1.35,
+  "caught_up_s": 18.5,
+  "left_behind_s": 5.9,
+  "covered_to": 72.6,
+  "rounds": [
+   {
+    "gap": 30.0,
+    "sentences": [
+     "Hubbell में uphill या downhill जाने पर direction अलग होता है।",
+     "downhill में direction I A के opposite हो जाएगा।",
+     "teacher ने कहा कि सही direction जानने के लिए बस look at करो।"
+    ]
+   },
+   {
+    "gap": 12.6,
+    "sentences": [
+     "teacher ने RA को देखने और अपनी position को check करने को कहा।"
+    ]
+   }
+  ]
+ },
+ "iitm03-60-hi": {
+  "first_sound_s": 1.01,
+  "caught_up_s": 21.1,
+  "left_behind_s": 7.6,
+  "covered_to": 163.5,
+  "rounds": [
+   {
+    "gap": 60.0,
+    "sentences": [
+     "teacher ने quantity का rest minus करने को बोला।",
+     "W sin theta को H के साथ multiply करो।",
+     "W bhai G को भी H के साथ multiply करो।",
+     "uphill या downhill के लिए plus या minus लगाओ।"
+    ]
+   },
+   {
+    "gap": 13.5,
+    "sentences": [
+     "teacher ने 1 by L और WL1 into cos बताया।"
+    ]
+   }
+  ]
+ },
+ "iitm12-30-hi": {
+  "first_sound_s": 1.05,
+  "caught_up_s": 11.4,
+  "left_behind_s": 11.4,
+  "covered_to": 60.0,
+  "rounds": [
+   {
+    "gap": 30.0,
+    "sentences": [
+     "sigma y की deformations बिल्कुल same हैं।",
+     "combined slip को derive करना बहुत आसान है।",
+     "plot हमेशा minus My के रूप में किया जाता है।"
+    ]
+   }
+  ]
+ },
+ "iitm12-30-bn": {
+  "first_sound_s": 1.14,
+  "caught_up_s": 11.5,
+  "left_behind_s": 11.5,
+  "covered_to": 60.0,
+  "rounds": [
+   {
+    "gap": 30.0,
+    "sentences": [
+     "sigma y একদম একই কারণ deformations একই।",
+     "এখন আমি combined slip derive করব।",
+     "plot করার সময় এটাকে minus My হিসেবে plot করা হয়।"
+    ]
+   }
+  ]
+ },
+ "iitm03-120-hi": {
+  "first_sound_s": 1.13,
+  "caught_up_s": 29.0,
+  "left_behind_s": 11.8,
+  "covered_to": 307.2,
+  "rounds": [
+   {
+    "gap": 120.0,
+    "sentences": [
+     "पहला equation R A into H plus है।",
+     "दूसरा equation W sine theta H plus है।",
+     "तीसरा equation G into A into M है।",
+     "चौथा WLF बराबर L two by L minus H by L into RA है।"
+    ]
+   },
+   {
+    "gap": 17.2,
+    "sentences": [
+     "teacher ने कहा कि हम सिर्फ plus या minus का use करेंगे।",
+     "teacher ने बताया कि uphill और downhill के हिसाब से minus plus minus की confusion नहीं होगी।"
+    ]
+   }
+  ]
+ },
+ "iitm03-120-te": {
+  "first_sound_s": 1.16,
+  "caught_up_s": 26.4,
+  "left_behind_s": 8.8,
+  "covered_to": 307.6,
+  "rounds": [
+   {
+    "gap": 120.0,
+    "sentences": [
+     "directions అన్నీ different plus minus W sine theta H.",
+     "next equation one two three అని teacher చెప్పారు.",
+     "equation ని WLF కి rearrange చేసి minus H by L రాశారు.",
+     "చివరి term RA by L అని teacher చెప్పారు."
+    ]
+   },
+   {
+    "gap": 17.6,
+    "sentences": [
+     "మనం plus లేదా minus మాత్రమే use చేస్తాం.",
+     "uphill downhill అప్పుడు confusion రాకుండా మీరు అలా చేస్తారు."
+    ]
+   }
+  ]
+ },
+ "iitm12-60-mr": {
+  "first_sound_s": 0.87,
+  "caught_up_s": 18.1,
+  "left_behind_s": 6.2,
+  "covered_to": 161.9,
+  "rounds": [
+   {
+    "gap": 60.0,
+    "sentences": [
+     "हे फक्त deforming आहे, motion मुळीच नाही.",
+     "Longitudinal force मुळे carcass मध्ये एक भाग हालतो.",
+     "दुसरा भाग मात्र तिथेच sticking राहून force देतो.",
+     "शेवटी minus sign वापरतात कारण Z ची direction वेगळी आहे."
+    ]
+   },
+   {
+    "gap": 11.9,
+    "sentences": [
+     "हा भाग positive आणि दुसरा negative direction मध्ये plot केला जातो."
+    ]
+   }
+  ]
+ },
+ "iitm12-120-kn": {
+  "first_sound_s": 0.88,
+  "caught_up_s": 14.6,
+  "left_behind_s": 3.8,
+  "covered_to": 300.8,
+  "rounds": [
+   {
+    "gap": 120.0,
+    "sentences": [
+     "point ತಲುಪಿದಾಗ value 0 ಆಗುತ್ತದೆ.",
+     "tire sliding ಶುರುವಾದಾಗ control ಕಳೆದುಕೊಳ್ಳುತ್ತೇವೆ.",
+     "cornering ಮಾಡುವಾಗ longitudinal force ಬರುತ್ತದೆ.",
+     "unstable region ನಲ್ಲಿ FX ಇಂದ ವಿವರಿಸಬೇಕು."
+    ]
+   },
+   {
+    "gap": 10.8,
+    "sentences": [
+     "ನಾವು ಈಗ FX ಬಗ್ಗೆ ಮಾಡೋಣ."
+    ]
+   }
+  ]
+ },
+ "iitm12-60-hi": {
+  "first_sound_s": 1.17,
+  "caught_up_s": 24.0,
+  "left_behind_s": 6.9,
+  "covered_to": 167.1,
+  "rounds": [
+   {
+    "gap": 60.0,
+    "sentences": [
+     "यह सिर्फ deforming है और यह बिल्कुल भी move नहीं कर रहा है।",
+     "यह motion नहीं है बल्कि यह बस यहाँ sticking कर रहा है।",
+     "last class में हमने exactly इसी तरह head को develop किया था।",
+     "Z की direction में minus sign use होता है क्योंकि M की direction opposite है।"
+    ]
+   },
+   {
+    "gap": 17.1,
+    "sentences": [
+     "positive और negative direction को ऐसे plot करना है और zero पर आना है।"
+    ]
+   }
+  ]
+ },
+ "iitm20-30-hi": {
+  "first_sound_s": 1.18,
+  "caught_up_s": 9.6,
+  "left_behind_s": 9.6,
+  "covered_to": 60.0,
+  "rounds": [
+   {
+    "gap": 30.0,
+    "sentences": [
+     "alpha F और alpha R lateral slip stiffness है।",
+     "यह कई factors पर depend करता है।",
+     "यह inflation pressure पर depend करता है।"
+    ]
+   }
+  ]
+ },
+ "iitm12-120-hi": {
+  "first_sound_s": 1.27,
+  "caught_up_s": 26.8,
+  "left_behind_s": 9.4,
+  "covered_to": 307.4,
+  "rounds": [
+   {
+    "gap": 120.0,
+    "sentences": [
+     "जब आप इस point पर पहुँचते हैं तो value 0 हो जाती है।",
+     "यहाँ longitudinal force और lateral force दोनों एक साथ आते हैं।",
+     "इसका मतलब है कि आप cornering करते समय गाड़ी break कर रहे हैं।",
+     "tire के sliding शुरू होने पर vehicle का control पूरी तरह से खो जाता है।"
+    ]
+   },
+   {
+    "gap": 17.4,
+    "sentences": [
+     "teacher ने अभी sigma FX को plot करने की बात कही है।",
+     "उन्होंने यह भी बताया कि यह पहले ही किया जा चुका है।"
+    ]
+   }
+  ]
+ },
+ "iitm20-30-ta": {
+  "first_sound_s": 2.18,
+  "caught_up_s": 16.0,
+  "left_behind_s": 5.0,
+  "covered_to": 71.0,
+  "rounds": [
+   {
+    "gap": 30.0,
+    "sentences": [
+     "alpha F மற்றும் alpha R என்பது lateral slip stiffness.",
+     "இது tire இன் inflation pressure ஐ பொறுத்து மாறும்.",
+     "pressure சரியாக இல்லை என்றால் handling characteristics கண்டிப்பாக பாதிக்கப்படும்."
+    ]
+   },
+   {
+    "gap": 11.0,
+    "sentences": [
+     "inflation pressure மாறினால் lateral slip stiffness மாறும்."
+    ]
+   }
+  ]
+ },
+ "iitm20-60-hi": {
+  "first_sound_s": 1.74,
+  "caught_up_s": 21.0,
+  "left_behind_s": 5.3,
+  "covered_to": 165.7,
+  "rounds": [
+   {
+    "gap": 60.0,
+    "sentences": [
+     "अंडरस्टीप ग्रेडिएंट rear engine cars के लिए बहुत important है।",
+     "कई buses rear engine buses होती हैं।",
+     "passengers distribute हो सकते हैं इसलिए bus पर असर कम है।",
+     "Formula One car में भी यह oversteer की problem देती है।"
+    ]
+   },
+   {
+    "gap": 15.7,
+    "sentences": [
+     "Formula One car के driver के पास time नहीं होता।"
+    ]
+   }
+  ]
+ },
+ "iitm20-60-te": {
+  "first_sound_s": 0.99,
+  "caught_up_s": 21.4,
+  "left_behind_s": 8.3,
+  "covered_to": 163.1,
+  "rounds": [
+   {
+    "gap": 60.0,
+    "sentences": [
+     "understeep gradient rear engine cars కి చాలా ముఖ్యం.",
+     "చాలా buses rear engine buses అవుతాయి.",
+     "చిన్న cars మరియు electric vehicles rear engine cars అవుతాయి.",
+     "అప్పుడు ఆ vehicle oversteered అవుతుంది Formula One car లాగా."
+    ]
+   },
+   {
+    "gap": 13.1,
+    "sentences": [
+     "Formula One car driver కి cornering కి steering input ఇవ్వడానికి time ఉండదు."
+    ]
+   }
+  ]
+ },
+ "study-30-hi": {
+  "first_sound_s": 1.13,
+  "caught_up_s": 11.9,
+  "left_behind_s": 11.9,
+  "covered_to": 60.0,
+  "rounds": [
+   {
+    "gap": 30.0,
+    "sentences": [
+     "भगवान ने हमें अपनी बुद्धि और समझ दी है।",
+     "जानवरों में भी आंखें और हाथ जैसे अंग होते हैं।",
+     "21 में से 3 घटाने पर 15 आता है।"
+    ]
+   }
+  ]
+ },
+ "iitm20-120-hi": {
+  "first_sound_s": 1.13,
+  "caught_up_s": 31.9,
+  "left_behind_s": 11.3,
+  "covered_to": 310.6,
+  "rounds": [
+   {
+    "gap": 120.0,
+    "sentences": [
+     "टीचर ने बताया कि trained drivers vehicle को oversteer करते हैं।",
+     "भारत के truck market में लोग radial tires और bias tires को मिलाते हैं।",
+     "radial tires की volumetric stiffness biostars से 2 गुना ज्यादा होती है।",
+     "सिर्फ 20 से 22 percent tires ही radial हैं और 6 percent trucks में front radial tires हैं।"
+    ]
+   },
+   {
+    "gap": 20.6,
+    "sentences": [
+     "tractor trailer में loading और unloading के समय L में बहुत अंतर आता है।",
+     "angling characteristics load की जगह और बाकी चीजों पर निर्भर करते हैं।"
+    ]
+   }
+  ]
+ },
+ "study-30-mr": {
+  "first_sound_s": 1.25,
+  "caught_up_s": 17.4,
+  "left_behind_s": 4.6,
+  "covered_to": 72.8,
+  "rounds": [
+   {
+    "gap": 30.0,
+    "sentences": [
+     "Bhagwantaane aaplyala ek vishesh buddhi dili aahe.",
+     "Sagle prani jase ki prani yanna dole ani haat astat.",
+     "24 divided by 8 is equal to 3 mhanun fast climbing la multiplication mhanatat."
+    ]
+   },
+   {
+    "gap": 12.8,
+    "sentences": [
+     "Teacher म्हणाले 30 into 3 म्हणजे 90."
+    ]
+   }
+  ]
+ },
+ "iitm20-120-bn": {
+  "first_sound_s": 1.1,
+  "caught_up_s": 27.9,
+  "left_behind_s": 9.2,
+  "covered_to": 308.7,
+  "rounds": [
+   {
+    "gap": 120.0,
+    "sentences": [
+     "ট্রাকগুলো oversteered vehicle হয়ে যায় কারণ চালকরা খুব trained।",
+     "তারা radial tires আর bias tires একসাথে mix করে।",
+     "radial tires এর stiffness Biostars এর চেয়ে 2 times বেশি।",
+     "ভারতে মাত্র 20 থেকে 22% tires radial আর 6% ট্রাকের সামনে radial থাকে।"
+    ]
+   },
+   {
+    "gap": 18.7,
+    "sentences": [
+     "L loading আর unloading এর সময় অনেক change হয়।",
+     "তাই load অনুযায়ী angling characteristics adjust করতে হবে।"
+    ]
+   }
+  ]
+ },
+ "study-60-kn": {
+  "first_sound_s": 1.13,
+  "caught_up_s": 21.2,
+  "left_behind_s": 5.0,
+  "covered_to": 166.2,
+  "rounds": [
+   {
+    "gap": 60.0,
+    "sentences": [
+     "3 square ಅಂದ್ರೆ 3 into 3 ಅಂತ ಅರ್ಥ.",
+     "3 into 24 ಎನ್‌ಗೆ 3 into 8 24 ಆಗುತ್ತೆ.",
+     "3 × 3 = 9, 9 × 3 = 27 ಅಂತ ಹೋಗಬೇಕು.",
+     "ಆ ಹುಡುಗಿಗೆ 15 ವರೆಗೂ tables ಬರ್ತದೆ ಅಂತ ಕೇಳಿದೆ."
+    ]
+   },
+   {
+    "gap": 16.2,
+    "sentences": [
+     "ಆ ಹುಡುಗಿ 15 ವರೆಗೂ tables ಬರ್ತದೆ ಅಂತ ಹೇಳಿದ್ಲು."
+    ]
+   }
+  ]
+ },
+ "study-60-hi": {
+  "first_sound_s": 1.19,
+  "caught_up_s": 24.9,
+  "left_behind_s": 8.2,
+  "covered_to": 166.7,
+  "rounds": [
+   {
+    "gap": 60.0,
+    "sentences": [
+     "3 square का मतलब 3 into 3 होता है।",
+     "3 into 3 का मतलब 3 plus 3 plus 3 है।",
+     "3 to the power of 8 का मतलब 8 बार multiply करना है।",
+     "3 into 24 को 243 बना कर 3 to the power of 8 निकालना है।"
+    ]
+   },
+   {
+    "gap": 16.7,
+    "sentences": [
+     "Teacher ने पूछा कि 15 table तक लड़की को कितनी tables आती हैं।"
+    ]
+   }
+  ]
+ },
+ "values-30-hi": {
+  "first_sound_s": 1.76,
+  "caught_up_s": 17.1,
+  "left_behind_s": 5.7,
+  "covered_to": 71.4,
+  "rounds": [
+   {
+    "gap": 30.0,
+    "sentences": [
+     "अंधेरे में आप table और chair को छूकर पहचान सकते हैं।",
+     "आप अंधेरे में किसी चीज़ का color नहीं पहचान पाएंगे।",
+     "आप शांतिपूर्ण agreement से पीछे क्यों हट गए यह teacher पूछ रहे हैं।"
+    ]
+   },
+   {
+    "gap": 11.4,
+    "sentences": [
+     "teacher पूछ रहे हैं कि आप शांतिपूर्ण agreement से पीछे क्यों हट गए।"
+    ]
+   }
+  ]
+ },
+ "values-30-te": {
+  "first_sound_s": 1.29,
+  "caught_up_s": 11.5,
+  "left_behind_s": 11.5,
+  "covered_to": 60.0,
+  "rounds": [
+   {
+    "gap": 30.0,
+    "sentences": [
+     "చీకట్లో మీరు table మరియు chair feel చేయగలరు.",
+     "కానీ darkness లో color ని identify చేయడం కుదరదు.",
+     "ఆ peaceful agreement నుంచి ఎందుకు back out అయ్యారు?"
+    ]
+   }
+  ]
+ },
+ "study-120-hi": {
+  "first_sound_s": 1.55,
+  "caught_up_s": 27.3,
+  "left_behind_s": 8.0,
+  "covered_to": 309.3,
+  "rounds": [
+   {
+    "gap": 120.0,
+    "sentences": [
+     "teacher ने 2:30, 3:45 और 4:60 का time बताया।",
+     "10 तक वाले बच्चों को 20 तक सीखना है।",
+     "3 बारह 36 और 15 पाँच 75 के entries हैं।",
+     "speed reading के लिए 20 tables शाम तक तैयार करनी हैं।"
+    ]
+   },
+   {
+    "gap": 19.3,
+    "sentences": [
+     "4th class లెక్కలో తమ్ముడు లేదా చెల్లాయి వచ్చి మీకు ఆ లెక్క రావట్లేదని చెప్పారు."
+    ]
+   }
+  ]
+ },
+ "study-120-en": {
+  "first_sound_s": 2.38,
+  "caught_up_s": 27.1,
+  "left_behind_s": 10.8,
+  "covered_to": 306.3,
+  "rounds": [
+   {
+    "gap": 120.0,
+    "sentences": [
+     "The teacher gave the times 2:30, 3:45, and 4:60.",
+     "You can buy a table book or make it at home.",
+     "The teacher said three twelves are 36 and three fives are 15.",
+     "You must finish all 20 tables by this evening."
+    ]
+   },
+   {
+    "gap": 16.3,
+    "sentences": [
+     "The teacher said your brother came for 4th class math and you do 10th class math because you did not do 10 times."
+    ]
+   }
+  ]
+ },
+ "values-60-hi": {
+  "first_sound_s": 1.42,
+  "caught_up_s": 20.1,
+  "left_behind_s": 6.3,
+  "covered_to": 163.8,
+  "rounds": [
+   {
+    "gap": 60.0,
+    "sentences": [
+     "500 या 5000 या 10000 लोग मर चुके हैं।",
+     "उनके बच्चे अनाथ बन गए हैं।",
+     "उनकी पत्नियां या पति का परिवार भी परेशान है।",
+     "एक इंसान की पागलपन से पूरी जाति कीमत चुकाती है।"
+    ]
+   },
+   {
+    "gap": 13.8,
+    "sentences": [
+     "teacher ने कहा कि human mind को हमेशा variety चाहिए।"
+    ]
+   }
+  ]
+ },
+ "values-120-hi": {
+  "first_sound_s": 1.38,
+  "caught_up_s": 17.7,
+  "left_behind_s": 6.5,
+  "covered_to": 301.2,
+  "rounds": [
+   {
+    "gap": 120.0,
+    "sentences": [
+     "यहाँ ladies और gents seats नहीं हैं।",
+     "इंसानी mind को हमेशा variety चाहिए।",
+     "एक puri खाने के बाद और sweet मांगते हैं।",
+     "10 lakhs मिलने पर भी 10 crores और मांगेंगे।"
+    ]
+   },
+   {
+    "gap": 11.2,
+    "sentences": [
+     "positive values हमें vices और violence की तरफ ले जाती हैं।"
+    ]
+   }
+  ]
+ },
+ "values-60-bn": {
+  "first_sound_s": 2.17,
+  "caught_up_s": 19.9,
+  "left_behind_s": 5.3,
+  "covered_to": 164.6,
+  "rounds": [
+   {
+    "gap": 60.0,
+    "sentences": [
+     "teacher বলেছেন 500 থেকে 10000 মানুষ মারা গেছে।",
+     "তাদের বাচ্চারা অনাথ হয়েছে আর পরিবারগুলো নষ্ট হয়েছে।",
+     "একজন মানুষের পাগলামির জন্য পুরো জাতির দাম চোকাতে হয়।",
+     "এই values না থাকলে একটা vacuum তৈরি হয়।"
+    ]
+   },
+   {
+    "gap": 14.6,
+    "sentences": [
+     "teacher বলেছেন human mind সবসময় variety চায়।"
+    ]
+   }
+  ]
+ },
+ "scifi-30-hi": {
+  "first_sound_s": 1.44,
+  "caught_up_s": 11.5,
+  "left_behind_s": 11.5,
+  "covered_to": 60.0,
+  "rounds": [
+   {
+    "gap": 30.0,
+    "sentences": [
+     "वे लोग उसे chicken coop में रखते हैं।",
+     "वे लोग ticket charge करके पैसे कमाते हैं।",
+     "Margaret Atwood की example पंद्रहवीं century की English nursery rhyme है।"
+    ]
+   }
+  ]
+ },
+ "scifi-30-kn": {
+  "first_sound_s": 1.5,
+  "caught_up_s": 11.0,
+  "left_behind_s": 11.0,
+  "covered_to": 60.0,
+  "rounds": [
+   {
+    "gap": 30.0,
+    "sentences": [
+     "ಅವರು ಅವನನ್ನು chicken coop ಒಳಗೆ ಇಟ್ಟರು.",
+     "ಅವರು ಅವನನ್ನು ನೋಡಿಕೊಳ್ಳುತ್ತಾರೆ.",
+     "Margaret Atwood ಪ್ರಕಾರ ಇದು 15th century English nursery rhyme ಆಗಿದೆ."
+    ]
+   }
+  ]
+ },
+ "values-120-mr": {
+  "first_sound_s": 1.48,
+  "caught_up_s": 17.9,
+  "left_behind_s": 5.8,
+  "covered_to": 302.1,
+  "rounds": [
+   {
+    "gap": 120.0,
+    "sentences": [
+     "इथे ladies seats आणि gents seats असं काही नसतं.",
+     "माणसाच्या मनाला नेहमी variety हवी असते.",
+     "एक puri खाल्ली की तुम्हाला अजून idli किंवा vada हवा असतो.",
+     "10 लाख मिळाले तरी काही महिन्यांनी तुम्हाला 10 कोटी हवे असतात."
+    ]
+   },
+   {
+    "gap": 12.1,
+    "sentences": [
+     "जर positive values असतील तर त्या आपल्याला freedom कडे घेऊन जातात."
+    ]
+   }
+  ]
+ },
+ "scifi-120-ta": {
+  "first_sound_s": 2.0,
+  "caught_up_s": 18.0,
+  "left_behind_s": 6.0,
+  "covered_to": 302.0,
+  "rounds": [
+   {
+    "gap": 120.0,
+    "sentences": [
+     "இந்த story எப்படி படிக்கணும்னு reader தான் முடிவு பண்ணனும்.",
+     "Thomas D. Zeno Tita Mediated book எழுதினார்.",
+     "Media நம்மளுக்கும் உலகத்துக்கும் நடுவுல ஒரு layer உருவாக்குது.",
+     "Desert highwayல internet fail ஆனா stars மட்டும் தெரியும்."
+    ]
+   },
+   {
+    "gap": 12.0,
+    "sentences": [
+     "இங்க stars rocks scrub lands எல்லாம் இருக்கு ஆனா அது உங்களுக்காக இல்லை."
+    ]
+   }
+  ]
+ },
+ "scifi-60-en": {
+  "first_sound_s": 1.96,
+  "caught_up_s": 20.1,
+  "left_behind_s": 5.9,
+  "covered_to": 164.2,
+  "rounds": [
+   {
+    "gap": 60.0,
+    "sentences": [
+     "Margaret Atwood talks about why this poem got us started.",
+     "Drop the first line and focus on the same poem.",
+     "Drop down hail and read with one comma shifted right.",
+     "He begins by saying I saw a peacock."
+    ]
+   },
+   {
+    "gap": 14.2,
+    "sentences": [
+     "He says he saw the man even in the midst of night."
+    ]
+   }
+  ]
+ },
+ "internet-30-hi": {
+  "first_sound_s": 1.57,
+  "caught_up_s": 23.0,
+  "left_behind_s": 6.9,
+  "covered_to": 76.1,
+  "rounds": [
+   {
+    "gap": 30.0,
+    "sentences": [
+     "बीसवीं सदी में महिलाओं को maths और physics में बहुत कमजोर माना जाता था।",
+     "feminist history में computing की दो कहानियों से invention और innovation का gap दिखता है।",
+     "blank spaces असल में power, protocol और control को छिपाने का तरीका हैं।"
+    ]
+   },
+   {
+    "gap": 16.1,
+    "sentences": [
+     "teacher ने कहा कि internet क्या छुपाता है और research क्या discover करेगी।"
+    ]
+   }
+  ]
+ },
+ "scifi-60-hi": {
+  "first_sound_s": 2.15,
+  "caught_up_s": 24.2,
+  "left_behind_s": 8.2,
+  "covered_to": 166.0,
+  "rounds": [
+   {
+    "gap": 60.0,
+    "sentences": [
+     "Margaret Atwood ने बताया कि कविता से कविता शुरू हुई।",
+     "एक comet की fiery tail को पहले line में रखा।",
+     "comma को right shift करने से हर line का sense बदलता है।",
+     "last part में poet ने खुद को sun देखने वाला बताया।"
+    ]
+   },
+   {
+    "gap": 16.0,
+    "sentences": [
+     "teacher ने बताया कि यह 15th century की कविता है और इसमें poet खुद को mirror में देखता है।"
+    ]
+   }
+  ]
+ },
+ "internet-30-bn": {
+  "first_sound_s": 0.98,
+  "caught_up_s": 10.7,
+  "left_behind_s": 10.7,
+  "covered_to": 60.0,
+  "rounds": [
+   {
+    "gap": 30.0,
+    "sentences": [
+     "invention টা একদম ভুলে যাওয়া হয়েছে।",
+     "21st century তে women math আর physics এ খারাপ।",
+     "blank space গুলো power আর control এর gloss।"
+    ]
+   }
+  ]
+ },
+ "internet-60-hi": {
+  "first_sound_s": 1.05,
+  "caught_up_s": 11.8,
+  "left_behind_s": 11.8,
+  "covered_to": 150.0,
+  "rounds": [
+   {
+    "gap": 60.0,
+    "sentences": [
+     "internet digital से अलग है।",
+     "internet innovation की कहानी है।",
+     "digital invention की कहानी है।",
+     "internet का control codes और protocols में है।"
+    ]
+   }
+  ]
+ },
+ "scifi-120-hi": {
+  "first_sound_s": 2.39,
+  "caught_up_s": 34.8,
+  "left_behind_s": 11.8,
+  "covered_to": 313.0,
+  "rounds": [
+   {
+    "gap": 120.0,
+    "sentences": [
+     "कहानी को realist या speculative पढ़ना पूरी तरह से reader पर निर्भर है।",
+     "इस किताब का नाम Mediated है और लेखक Thomas De Zwaan Ngotiya है।",
+     "वह बताते हैं कि media हमारे और दुनिया के बीच एक layer बनाता है।",
+     "जब desert highway पर internet dead हो जाता है तो सिर्फ stars और rocks दिखते हैं।"
+    ]
+   },
+   {
+    "gap": 23.0,
+    "sentences": [
+     "इस दुनिया में आपके लिए कोई buttons या menus नहीं हैं।",
+     "यह दुनिया आपसे पूरी तरह independent है और सिर्फ stars और rocks दिखते हैं।"
+    ]
+   }
+  ]
+ },
+ "internet-60-mr": {
+  "first_sound_s": 1.18,
+  "caught_up_s": 20.5,
+  "left_behind_s": 7.5,
+  "covered_to": 163.0,
+  "rounds": [
+   {
+    "gap": 60.0,
+    "sentences": [
+     "internet हे digital पेक्षा पूर्णपणे वेगळे आहे.",
+     "internet ही innovation ची तर digital ही invention ची story आहे.",
+     "internet मुळे governance आणि regulation वर critique वाढते.",
+     "Alexander Galloway या control society बद्दल बोलले."
+    ]
+   },
+   {
+    "gap": 13.0,
+    "sentences": [
+     "internet ची opacity आपल्याला त्याचे interfaces आणि architectures गृहीत धरायला लावते."
+    ]
+   }
+  ]
+ },
+ "trust-30-en": {
+  "first_sound_s": 0.99,
+  "caught_up_s": 11.1,
+  "left_behind_s": 11.1,
+  "covered_to": 60.0,
+  "rounds": [
+   {
+    "gap": 30.0,
+    "sentences": [
+     "You must use the same skills in philanthropy.",
+     "Those skills produced your wealth and will deploy it.",
+     "The philanthropist has a special skill for outcomes."
+    ]
+   }
+  ]
+ },
+ "trust-30-hi": {
+  "first_sound_s": 1.21,
+  "caught_up_s": 17.7,
+  "left_behind_s": 6.8,
+  "covered_to": 70.9,
+  "rounds": [
+   {
+    "gap": 30.0,
+    "sentences": [
+     "philanthropy organization चलाने के लिए वही skills चाहिए जो company में काम आती हैं।",
+     "ये skills ही wealth पैदा करती हैं।",
+     "philanthropist के पास एक special skill होता है।"
+    ]
+   },
+   {
+    "gap": 10.9,
+    "sentences": [
+     "जो लोग पैसा नहीं बांटते वे selfish millionaire की unworthy life में मरते हैं।"
+    ]
+   }
+  ]
+ },
+ "internet-120-kn": {
+  "first_sound_s": 1.58,
+  "caught_up_s": 22.0,
+  "left_behind_s": 5.3,
+  "covered_to": 306.7,
+  "rounds": [
+   {
+    "gap": 120.0,
+    "sentences": [
+     "CIS Raw internet ನ opaque structure ಬಗ್ಗೆ ಚರ್ಚೆ ಮಾಡ್ತಿದ್ದಾರೆ.",
+     "Paul Brunson ಅವರ The Nudist on the Night Shift book ಬಗ್ಗೆ ಹೇಳಿದ್ರು.",
+     "Code ಮತ್ತು architecture ಗುಪ್ತವಾಗಿ ಇರುತ್ತೆ ಅಂತ ಅವರು ವಿವರಿಸಿದರು.",
+     "ಮುಂದಿನ phase ನಲ್ಲಿ digital ಮೂಲಕ internet architecture ನೋಡೋದು ಅವರ ಹೊಸ point."
+    ]
+   },
+   {
+    "gap": 16.7,
+    "sentences": [
+     "user ನ social cultural political processes ಬಗ್ಗೆ ಹೇಳಿದ್ರು."
+    ]
+   }
+  ]
+ },
+ "internet-120-hi": {
+  "first_sound_s": 1.57,
+  "caught_up_s": 31.2,
+  "left_behind_s": 11.9,
+  "covered_to": 309.3,
+  "rounds": [
+   {
+    "gap": 120.0,
+    "sentences": [
+     "CIS Raw project internet की opaque structure को dislocate करना चाहता है।",
+     "Paul Brunson की book The Nudist on the Night Shift Silicon Valley के झूठ बताती है।",
+     "Internet का असली invention protocols और standards में छिपा है।",
+     "अगले phase में architecture और computation systems को समझना है।"
+    ]
+   },
+   {
+    "gap": 19.3,
+    "sentences": [
+     "teacher ने बताया कि internet regulation और governance का structure है।",
+     "user के social cultural political processes body में manifest होते हैं।"
+    ]
+   }
+  ]
+ },
+ "trust-60-ta": {
+  "first_sound_s": 1.6,
+  "caught_up_s": 21.2,
+  "left_behind_s": 5.4,
+  "covered_to": 165.8,
+  "rounds": [
+   {
+    "gap": 60.0,
+    "sentences": [
+     "கடந்த வருடம் billionaires எண்ணிக்கை 34 ஏறி 138 ஆக உள்ளது.",
+     "அவர்களில் ஒருவர் இப்போது உலகின் 6th richest man ஆக உள்ளார்.",
+     "Andrew Carnegie சொல்வது charity அல்ல, அது state பொறுப்பு அல்ல.",
+     "திறமை உள்ளவர்களுக்கு opportunity கொடுத்து அவர்களை hole இலிருந்து மேலே கொண்டுவர வேண்டும்."
+    ]
+   },
+   {
+    "gap": 15.8,
+    "sentences": [
+     "அவர் poverty காலத்துல books க்காக desperate ஆக இருந்தார்."
+    ]
+   }
+  ]
+ },
+ "persona-30-hi": {
+  "first_sound_s": 1.42,
+  "caught_up_s": 10.9,
+  "left_behind_s": 10.9,
+  "covered_to": 60.0,
+  "rounds": [
+   {
+    "gap": 30.0,
+    "sentences": [
+     "हमारे personality में सैकड़ों components हैं।",
+     "कुछ components अच्छे और कुछ तीखे होते हैं।",
+     "गरम मसाला भी एक तीखा component है।"
+    ]
+   }
+  ]
+ },
+ "trust-120-te": {
+  "first_sound_s": 1.65,
+  "caught_up_s": 23.9,
+  "left_behind_s": 8.3,
+  "covered_to": 305.6,
+  "rounds": [
+   {
+    "gap": 120.0,
+    "sentences": [
+     "Andrew Carnegie libraries మరియు concert halls కట్టించాడు.",
+     "ఆయన capitalists wealth accumulate చేసి distribution free గా ఉంచాడు.",
+     "Heaven లోకి వెళ్లడానికి rich man కష్టపడతాడని ఆయన చెప్పాడు.",
+     "Ruth Lilly pharma company heir కి మంచి example ఉంది."
+    ]
+   },
+   {
+    "gap": 15.6,
+    "sentences": [
+     "Ruth Lilly 1 billion income inherit చేసి 100 million Poetry magazine కి ఇచ్చారు."
+    ]
+   }
+  ]
+ },
+ "trust-120-hi": {
+  "first_sound_s": 1.75,
+  "caught_up_s": 24.2,
+  "left_behind_s": 9.7,
+  "covered_to": 304.5,
+  "rounds": [
+   {
+    "gap": 120.0,
+    "sentences": [
+     "teacher ने बताया कि Andrew Carnegie libraries में investment करते थे।",
+     "उन्होंने concert halls और hospitals भी बनवाए।",
+     "वो capitalism की problem solve करना चाहते थे।",
+     "आज Ruth Lilly भी Eli Lilly company की heir हैं।"
+    ]
+   },
+   {
+    "gap": 14.5,
+    "sentences": [
+     "Ruth Lilly को 1 billion की income मिली और उन्होंने 100 million Poetry magazine को दे दिए।"
+    ]
+   }
+  ]
+ },
+ "persona-30-mr": {
+  "first_sound_s": 1.17,
+  "caught_up_s": 10.3,
+  "left_behind_s": 10.3,
+  "covered_to": 60.0,
+  "rounds": [
+   {
+    "gap": 30.0,
+    "sentences": [
+     "आपल्या personality मध्ये शेकडो घटक असतात.",
+     "काही घटक स्वतःच चांगले तर काही neutral असतात.",
+     "काही घटक खूप तिखट असतात जसे की गरम मसाला."
+    ]
+   }
+  ]
+ },
+ "trust-60-hi": {
+  "first_sound_s": 2.09,
+  "caught_up_s": 40.7,
+  "left_behind_s": 7.9,
+  "covered_to": 182.8,
+  "rounds": [
+   {
+    "gap": 60.0,
+    "sentences": [
+     "पिछले साल billionaires की संख्या 34 बढ़कर 138 हो गई।",
+     "उनमें से एक आदमी अब दुनिया का 6th सबसे अमीर इंसान है।",
+     "Andrew Carnegie का Gospel of Wealth इन billionaires के बारे में बात करता है।",
+     "Carnegie के अनुसार philanthropy का मतलब ladder बनाना है।"
+    ]
+   },
+   {
+    "gap": 21.3,
+    "sentences": [
+     "उनका philanthropic work community के social resources और wealth को बढ़ाना है।",
+     "उन्होंने parks और libraries बनाए क्योंकि वे बचपन में books के लिए बहुत desperate थे।"
+    ]
+   },
+   {
+    "gap": 11.5,
+    "sentences": [
+     "Andrew Carnegie ने Scotland से migration के समय books के लिए desperation महसूस किया था।"
+    ]
+   }
+  ]
+ },
+ "persona-60-kn": {
+  "first_sound_s": 2.57,
+  "caught_up_s": 18.8,
+  "left_behind_s": 6.8,
+  "covered_to": 162.0,
+  "rounds": [
+   {
+    "gap": 60.0,
+    "sentences": [
+     "ವ್ಯಕ್ತಿತ್ವವು ಎಲ್ಲಾ components ಗಳ mixture ಆಗಿದೆ.",
+     "ಆ mixture ಸರಿಯಾದ ರೀತಿಯಲ್ಲಿ prepare ಮಾಡಬೇಕು.",
+     "ಅಜ್ಜಿಯ pickle ತರಹ ಅವುಗಳನ್ನು manage ಮಾಡಬೇಕು.",
+     "ಸರಿಯಾದ balance ಇದ್ದರೆ ಜನರ praise ಸಿಗುತ್ತದೆ."
+    ]
+   },
+   {
+    "gap": 12.0,
+    "sentences": [
+     "ಆ components ಗಳನ್ನು mix ಮಾಡಿದರೆ ಆ pickle ನ taste ಜನರ ಸ್ಥಿತಿ ಹಾಳು ಮಾಡುತ್ತದೆ."
+    ]
+   }
+  ]
+ },
+ "persona-60-hi": {
+  "first_sound_s": 1.61,
+  "caught_up_s": 28.0,
+  "left_behind_s": 9.9,
+  "covered_to": 168.1,
+  "rounds": [
+   {
+    "gap": 60.0,
+    "sentences": [
+     "personality इन सारे घटकों का एक मिला-जुला मिश्रण है।",
+     "यदि मिश्रण सही तरीके से तैयार किया जाएगा तो personality अच्छा होगा।",
+     "दादी माँ के बनाए अचार की तरह components को सही manage करना है।",
+     "components में सही संतुलन रखने से लोग आपके नाम की तारीफ करेंगे।"
+    ]
+   },
+   {
+    "gap": 18.1,
+    "sentences": [
+     "अगर components का मिश्रण सही नहीं हुआ तो स्वाद बहुत खराब हो जाएगा।",
+     "हम इन components के बारे में एक एक करके चर्चा करेंगे।"
+    ]
+   }
+  ]
+ },
+ "markets-30-ta": {
+  "first_sound_s": 0.76,
+  "caught_up_s": 6.9,
+  "left_behind_s": 6.9,
+  "covered_to": 60.0,
+  "rounds": [
+   {
+    "gap": 30.0,
+    "sentences": [
+     "அமெரிக்காவில் இந்த debate நடந்துச்சு.",
+     "அவங்க begging bowl வச்சு பணம் வாங்க மாட்டாங்க.",
+     "அதனால அவங்க collapse ஆகட்டும்னு சொன்னாங்க."
+    ]
+   }
+  ]
+ },
+ "persona-120-en": {
+  "first_sound_s": 2.52,
+  "caught_up_s": 22.9,
+  "left_behind_s": 6.3,
+  "covered_to": 306.6,
+  "rounds": [
+   {
+    "gap": 120.0,
+    "sentences": [
+     "Personality has two main categories of traits and flaws.",
+     "Everyone is born with both good and bad traits.",
+     "The second group contains traits learned after birth.",
+     "Good management creates a good personality but bad management creates bad personality."
+    ]
+   },
+   {
+    "gap": 16.6,
+    "sentences": [
+     "Our personality is the right mixture of its components."
+    ]
+   }
+  ]
+ },
+ "persona-120-hi": {
+  "first_sound_s": 2.54,
+  "caught_up_s": 28.1,
+  "left_behind_s": 10.4,
+  "covered_to": 307.7,
+  "rounds": [
+   {
+    "gap": 120.0,
+    "sentences": [
+     "Personality के 2 मुख्य departments teacher ने बताए हैं।",
+     "पहला department जन्मजात गुण और अवगुण का category है।",
+     "दूसरा समूह जन्म के बाद सीखे गए गुण और अवगुण हैं।",
+     "इन मिश्रणों का सही Management ही अच्छा personality बनाता है।"
+    ]
+   },
+   {
+    "gap": 17.7,
+    "sentences": [
+     "बातचीत और रंग रूप अपने आप में personality नहीं हैं।",
+     "घटकों का सही मिश्रण ही हमारा असली personality बनाता है।"
+    ]
+   }
+  ]
+ },
+ "markets-30-hi": {
+  "first_sound_s": 1.29,
+  "caught_up_s": 23.2,
+  "left_behind_s": 8.7,
+  "covered_to": 74.5,
+  "rounds": [
+   {
+    "gap": 30.0,
+    "sentences": [
+     "अमेरिका में यह बहस चल रही थी कि दुश्मन को begging bowl लेकर आने दें।",
+     "उन्हें collapse होने दें और हमारे पैरों में ही मरने दें।",
+     "teacher ने बताया कि अगर तुम मुझ से compete नहीं कर सकते तो मेरे पास financial power नहीं है।"
+    ]
+   },
+   {
+    "gap": 14.5,
+    "sentences": [
+     "Teacher ने बताया कि उन्होंने Star Wars के लिए एक trillion dollar commit किया और एक रुपया भी खर्च नहीं किया।"
+    ]
+   }
+  ]
+ },
+ "markets-60-te": {
+  "first_sound_s": 1.61,
+  "caught_up_s": 19.8,
+  "left_behind_s": 5.2,
+  "covered_to": 164.6,
+  "rounds": [
+   {
+    "gap": 60.0,
+    "sentences": [
+     "రష్యన్లు చేయలేని పనిని వాళ్ళు ప్రయత్నించారు.",
+     "collapse 3 decades తర్వాత కాకుండా ఒక decade లోనే జరిగింది.",
+     "global powers ఒకదానినొకటి target చేసుకుంటాయి.",
+     "communism Krita Yuga నుండి Kali Yuga లోకి వచ్చింది."
+    ]
+   },
+   {
+    "gap": 14.6,
+    "sentences": [
+     "communism లో కష్టాలు లేకుండా reverse జరిగింది."
+    ]
+   }
+  ]
+ },
+ "markets-60-hi": {
+  "first_sound_s": 1.23,
+  "caught_up_s": 25.6,
+  "left_behind_s": 8.5,
+  "covered_to": 167.1,
+  "rounds": [
+   {
+    "gap": 60.0,
+    "sentences": [
+     "रूसियों ने 3 decade बाद collapse को 1 decade में कर दिया।",
+     "global powers एक दूसरे को target करते हैं।",
+     "एक individualism कहता है जो state के नीचे collectivized है।",
+     "communist theory ने दुनिया को stateless society और Krita Yuga का विश्वास दिलाया।"
+    ]
+   },
+   {
+    "gap": 17.1,
+    "sentences": [
+     "communist theory ने दुनिया को stateless society और Krita Yuga का विश्वास दिलाया।"
+    ]
+   }
+  ]
+ },
+ "markets-120-hi": {
+  "first_sound_s": 2.44,
+  "caught_up_s": 25.6,
+  "left_behind_s": 9.1,
+  "covered_to": 306.5,
+  "rounds": [
+   {
+    "gap": 120.0,
+    "sentences": [
+     "liberal democracy और market capitalism ने autocracy को हरा दिया।",
+     "globalization का theoretical basis बहुत critical और profound है।",
+     "capitalism का मतलब सिर्फ foreign investment नहीं है।",
+     "पूरी दुनिया America को final destination मानकर चल रही थी।"
+    ]
+   },
+   {
+    "gap": 16.5,
+    "sentences": [
+     "Finance Ministry के officials ने Indian industrial families को अपने manufacturing units बेचने की सलाह दी थी।"
+    ]
+   }
+  ]
+ },
+ "markets-120-bn": {
+  "first_sound_s": 1.52,
+  "caught_up_s": 30.6,
+  "left_behind_s": 11.6,
+  "covered_to": 309.0,
+  "rounds": [
+   {
+    "gap": 120.0,
+    "sentences": [
+     "liberal democracy আর market capitalism autocracy কে defeat করেছে।",
+     "globalisation এর theoretical basis নিয়ে media আর economists কথা বলছে।",
+     "capitalism মানে শুধু foreign investment নয় এটা অনেক serious বিষয়।",
+     "যেসব nation market capitalist orientation এ ছিল না তারা confidence হারিয়েছে।"
+    ]
+   },
+   {
+    "gap": 19.0,
+    "sentences": [
+     "Finance Ministry officials Indian industrial groups কে manufacturing units আজই বিক্রি করতে বলেছিল।",
+     "তা না হলে কাল তাদের এগুলো crab এর মতো বিক্রি করতে হবে।"
+    ]
+   }
+  ]
+ }
+}

@@ -14,11 +14,11 @@ from app.engine import room_for_more, split_sentences, whisper_sentences, whispe
 from app.sarvam import Sarvam  # noqa: E402
 from app.server import api_key, prompt  # noqa: E402
 
-# name, seconds, before, missed, exam hint
+# name, seconds, missed, exam hint
 STRETCHES = [
-    ("intro", 31, "", "Today we are starting hash tables. Think about your phone contacts. You type a name and the number comes instantly. In an array, finding a name means checking one by one. For a million names, that is very slow. A hash table does it differently. It takes your key, passes it through a hash function, and gets a slot number directly. So the hash function converts a key into an index.", ""),
-    ("exam", 30, "The second method is open addressing.", "Load factor is the number of keys divided by the number of slots. If you have 70 keys and 100 slots, the load factor is 0.7. This definition will definitely come in the exam, so please write it down. When the load factor becomes too high, collisions increase, and searching becomes slow again. So we resize. We make a bigger table, usually double the size, and insert every key again. This is called rehashing.", "This definition will definitely come in the exam, so please write it down."),
-    ("short", 11, "A good hash function spreads the keys evenly.", "Now, what is the problem? 2 different keys can give the same slot. This is called a collision.", ""),
+    ("intro", 31, "Today we are starting hash tables. Think about your phone contacts. You type a name and the number comes instantly. In an array, finding a name means checking one by one. For a million names, that is very slow. A hash table does it differently. It takes your key, passes it through a hash function, and gets a slot number directly. So the hash function converts a key into an index.", ""),
+    ("exam", 30, "Load factor is the number of keys divided by the number of slots. If you have 70 keys and 100 slots, the load factor is 0.7. This definition will definitely come in the exam, so please write it down. When the load factor becomes too high, collisions increase, and searching becomes slow again. So we resize. We make a bigger table, usually double the size, and insert every key again. This is called rehashing.", "This definition will definitely come in the exam, so please write it down."),
+    ("short", 11, "Now, what is the problem? 2 different keys can give the same slot. This is called a collision.", ""),
 ]
 MODELS = sys.argv[2].split(",") if len(sys.argv) > 2 else ["sarvam-105b"]
 
@@ -32,11 +32,11 @@ def seconds(mp3):
 async def main(langs):
     api, few = Sarvam(api_key()), asyncio.Semaphore(6)
 
-    async def one(model, lang, name, secs, before, missed, exam):
+    async def one(model, lang, name, secs, missed, exam):
         want, goal = whisper_sentences(secs), whisper_seconds(secs)
         async with few:
             t, first, out = time.perf_counter(), 0, ""
-            async for p in api.write(prompt(lang, missed, before, "", want, exam), want * 120 + 60, model):
+            async for p in api.write(prompt(lang, missed, "", want, exam), want * 120 + 60, model):
                 first = first or time.perf_counter() - t
                 out += p
             done, rest = split_sentences(out)

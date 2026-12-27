@@ -153,3 +153,18 @@ def test_a_rambling_whisper_is_cut_short():
         return await session.whisper(1, 0.0, 12.0, "a lecture", "")
 
     assert asyncio.run(go()) == "Point 0. Point 1."
+
+
+def test_whisper_in_the_wrong_language_is_written_again(lecture, monkeypatch):
+    from app.sarvam import Sarvam
+    asked = []
+
+    async def write(self, messages, max_tokens, model=""):
+        asked.append(messages[-1]["content"])
+        yield "ఇది hash table గురించి. " if len(asked) == 1 else "यह hash table के बारे में है। "
+
+    monkeypatch.setattr(Sarvam, "write", write)
+    play(lecture, 20)
+    hear(lecture, 3)
+    lecture.send_json({"type": "lost", "seconds": 15})
+    assert until(lecture, "speech")["text"].startswith("यह") and "Translate" in asked[1]

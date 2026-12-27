@@ -1,7 +1,7 @@
 import pytest
 
 from app.engine import (LIVE_GAP_S, room_for_more, MAX_ROUNDS, Transcript, another_round,
-                        split_sentences, whisper_seconds)
+                        split_sentences, whisper_seconds, wrong_script)
 
 
 @pytest.mark.parametrize("missed", [15, 45, 60, 120, 300])
@@ -23,7 +23,6 @@ def test_window_drops_chatter_and_keeps_words_in_flight():
     t.add(15, 20, "not judged yet")
     t.partial = "the load fac"
     assert t.missed(5, 22) == "hash tables not judged yet the load fac"
-    assert t.before(10) == "old attendance please"
 
 
 def test_exam_hints_survive_the_chatter_filter():
@@ -62,3 +61,10 @@ def test_extra_sentence_only_when_there_is_time():
     assert room_for_more(3, 5.0, 30)           # short so far: one more is fine
     assert not room_for_more(3, 10.0, 30)      # already long enough
     assert not room_for_more(4, 5.0, 30)       # never two extra
+
+
+def test_wrong_language_is_noticed():
+    assert wrong_script("ఆ అమ్మాయికి 15 వరకు tables వచ్చు", "hi")
+    assert not wrong_script("15 तक के tables आते हैं।", "hi")
+    assert not wrong_script("Load factor হলো ভাগফল।", "bn")          # the danda belongs to Devanagari
+    assert not wrong_script("Two keys, one slot.", "ta") and wrong_script("एक ही slot मिला", "en")

@@ -39,7 +39,7 @@ MP3_BITRATE = 128_000         # what Bulbul returns
 LONG_WORDS = {"te", "ta", "kn", "ml"}      # these join words, so each takes longer to say
 
 
-def prompt(lang, missed, before, already, sentences, exam):
+def prompt(lang, missed, already, sentences, exam):
     name = LANGUAGES[lang][1]
     count = f"{sentences} short sentence{'s' * (sentences > 1)}"
     words = engine.LONG_WORD_LIMIT if lang in LONG_WORDS else engine.SENTENCE_WORDS + 1
@@ -60,7 +60,7 @@ def prompt(lang, missed, before, already, sentences, exam):
         rules.append(f"The teacher said this matters for the exam, so spend one sentence on that: {exam}")
     if already:
         rules.append("Your friend has already heard your earlier whisper. Continue from it without repeating it.")
-    ask = f"Your friend already heard this. Use it to understand the rest, but never whisper it:\n{before or '(nothing)'}\n\n"
+    ask = ""                         # the lines before the gap are left out: they got whispered again
     if already:
         ask += f"Your earlier whisper:\n{already}\n\n"
     ask += f"What the teacher said while your friend was not listening:\n{missed}\n\nWhisper it in {count}. Then stop. " \
@@ -200,6 +200,39 @@ class Session:
             log.warning("catch-up failed: %r", e)
             await self.send("whisper_failed", text="Could not reach Sarvam. Tap again.")
 
+    async def sentences(self, msgs, lang, wanted):
+        """Sentences as they are written. Starts again once if they come in the wrong language."""
+        limit = wanted + engine.SPARE_SENTENCES       # rambling costs more lecture than it saves
+        for retry in (False, True):
+            buffer, given, wrong = "", 0, False
+            async with aclosing(self.api.write(msgs, max_tokens=wanted * 120 + 60)) as pieces:
+                async def ready():
+                    nonlocal buffer
+                    async for piece in pieces:
+                        buffer += piece
+                        done, buffer = engine.split_sentences(buffer)
+                        for s in done:
+                            yield s
+                    if buffer.strip():
+                        yield buffer.strip()
+                async with aclosing(ready()) as lines:
+                    async for s in lines:
+                        if engine.wrong_script(s, lang) and not (retry and not given):
+                            if given:
+                                continue
+                            wrong = True
+                            break
+                        yield s
+                        given += 1
+                        if given == limit:
+                            break
+            if not wrong:
+                return
+            log.info("wrong language, writing it again")
+            name = LANGUAGES[lang][1]
+            msgs = [*msgs[:-1], {**msgs[-1], "content": msgs[-1]["content"] +
+                    f"\n\nThe teacher's language is not {name}. Translate: every sentence must be in {name}."}]
+
     async def whisper(self, number, start, until, missed, told):
         gap = until - start
         lang, began, first = self.lang, time.perf_counter(), None
@@ -208,23 +241,11 @@ class Session:
         queue = asyncio.Queue()          # speech tasks, kept in order
 
         async def write():
-            buffer = ""
             try:
-                msgs = prompt(lang, missed, self.script.before(start), told.strip(), sentences,
-                              self.script.exam_hints(start, until))
-                spoken, limit = 0, sentences + engine.SPARE_SENTENCES
-                async with aclosing(self.api.write(msgs, max_tokens=sentences * 120 + 60)) as pieces:
-                    async for piece in pieces:
-                        buffer += piece
-                        ready, buffer = engine.split_sentences(buffer)
-                        for s in ready[:limit - spoken]:
-                            await queue.put((s, asyncio.create_task(self.api.speak(s, lang))))
-                            spoken += 1
-                        if spoken == limit:       # rambling costs more lecture than it saves
-                            break
-                if buffer.strip() and spoken < limit:
-                    s = buffer.strip()
-                    await queue.put((s, asyncio.create_task(self.api.speak(s, lang))))
+                msgs = prompt(lang, missed, told.strip(), sentences, self.script.exam_hints(start, until))
+                async with aclosing(self.sentences(msgs, lang, sentences)) as lines:
+                    async for s in lines:
+                        await queue.put((s, asyncio.create_task(self.api.speak(s, lang))))
             finally:
                 await queue.put(None)
 

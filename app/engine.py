@@ -56,9 +56,6 @@ class Transcript:
     def exam_hints(self, start, end):
         return " ".join(l.text for l in self.between(start, end) if l.exam >= EXAM_NUDGE)
 
-    def before(self, start, seconds=60):
-        return " ".join(l.text for l in self.between(start - seconds, start) if l.end <= start)
-
 
 def whisper_seconds(gap):
     return min(MAX_WHISPER_S, max(MIN_WHISPER_S, gap * COMPRESSION))
@@ -91,3 +88,14 @@ def split_sentences(buffer):
         else:
             parts.append(p)
     return [p.strip() for p in parts[:-1] if p.strip()], parts[-1]
+
+
+SCRIPTS = {"hi": 0x0900, "mr": 0x0900, "bn": 0x0980, "pa": 0x0A00, "gu": 0x0A80, "od": 0x0B00,
+           "ta": 0x0B80, "te": 0x0C00, "kn": 0x0C80, "ml": 0x0D00}
+
+
+def wrong_script(text, lang):
+    """Mostly in another Indian script? The model can slip into the teacher's language."""
+    blocks = [ord(c) & ~0x7F for c in text if 0x0900 <= ord(c) < 0x0D80 and c not in "।॥"]
+    other = sum(b != SCRIPTS.get(lang) for b in blocks)
+    return other > 3 and other > len(blocks) / 2

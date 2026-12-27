@@ -3,6 +3,7 @@
 python tools/evaluate.py fetch      download the excerpts (needs imageio-ffmpeg)
 python tools/evaluate.py listen     stream each once to Saaras in real time, keeping what it returned and when
   ... now write eval/questions.json from eval/lectures, before any whisper exists ...
+python tools/evaluate.py judge      ask Prism about each line again, if its questions in the app have changed
 python tools/evaluate.py whisper    tap in each lecture and run the real app code on the kept events
 python tools/evaluate.py score      write the plain summaries, then answer, mark and fact-check
 python tools/evaluate.py report     print the tables (no credits used)
@@ -25,6 +26,7 @@ ROOT = Path(__file__).parent.parent
 sys.stdout.reconfigure(encoding="utf-8")
 sys.path.insert(0, str(ROOT))
 from app import server  # noqa: E402
+from app.engine import split_sentences  # noqa: E402
 from app.sarvam import LANGUAGES, Sarvam  # noqa: E402
 
 EVAL, AUDIO = ROOT / "eval", ROOT / "recordings" / "eval"
@@ -162,13 +164,32 @@ def said(lecture, start, end):
     return " ".join(t for a, b, t in lines(lecture) if b > start and a < end)
 
 
+async def judge(_):
+    api, texts = Sarvam(server.api_key()), list({t.strip(): 0 for k in SOURCES for _, _, t in lines(k)})
+
+    async def one(i, text):
+        await asyncio.sleep(i * .52)             # Prism allows 120 calls a minute
+        for _ in range(3):
+            try:
+                return await api.judge(text)
+            except Exception:
+                await asyncio.sleep(5)
+
+    got = await asyncio.gather(*(one(i, t) for i, t in enumerate(texts)))
+    save(f"{RUN}/prism.json", {t: [round(x, 3) for x in g] for t, g in zip(texts, got) if g})
+    print(sum(bool(g) for g in got), "of", len(texts), "lines judged")
+    await api.close()
+
+
 # --- whisper: the app's own Session, fed the kept Saaras events ---
 class Replay(Sarvam):
     """Sarvam with only the ears replaced. Writing and speaking are real calls."""
     def __init__(self, key, events):
         super().__init__(key)
         self.events, self.heard, self.more, self.live = events, 0.0, asyncio.Event(), False
-        self.scores = {e["m"]["text"]: e for e in events if "prism" in e}
+        new = load(f"{RUN}/prism.json")          # from the judge step
+        self.scores = {t: {**e, "prism": new.get(t, e["prism"])} for e in events if "prism" in e
+                       for t in [e["m"]["text"].strip()]}
 
     def listen(self):
         return self
@@ -195,7 +216,7 @@ class Replay(Sarvam):
             yield json.dumps(e["m"])
 
     async def judge(self, text):
-        e = self.scores.get(text.strip()) or self.scores.get(text)
+        e = self.scores.get(text.strip())
         if not e:
             return 1.0, 0.0
         if self.live:
@@ -348,7 +369,8 @@ CHECK = ("You check whether notes are faithful to a lecture. For each numbered s
 
 
 def sentences(text):
-    return [s.strip() for s in re.split(r"(?<=[.!?।॥])\s+", text) if s.strip()]
+    done, rest = split_sentences(text)
+    return done + [rest.strip()] * bool(rest.strip())
 
 
 async def score(_):
@@ -453,7 +475,7 @@ async def report(_):
 
 
 if __name__ == "__main__":
-    steps = {f.__name__: f for f in (fetch, listen, whisper, score, report)}
+    steps = {f.__name__: f for f in (fetch, listen, judge, whisper, score, report)}
     if len(sys.argv) < 2 or sys.argv[1] not in steps:
         sys.exit(__doc__)
     asyncio.run(steps[sys.argv[1]](sys.argv[2:]))

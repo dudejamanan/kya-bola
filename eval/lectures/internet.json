@@ -1,0 +1,3819 @@
+[
+ {
+  "at": 1.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Same, for instance"
+  }
+ },
+ {
+  "at": 1.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Same, for instance."
+  }
+ },
+ {
+  "at": 2.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "Saint, for instance.",
+   "start_s": 0.0,
+   "end_s": 1.9
+  },
+  "prism": [
+   0.23300957679748535,
+   0.03935317322611809
+  ],
+  "prism_s": 0.28
+ },
+ {
+  "at": 3.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "These women"
+  }
+ },
+ {
+  "at": 3.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "These women not only perform"
+  }
+ },
+ {
+  "at": 4.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "These women not only perform the task of comp"
+  }
+ },
+ {
+  "at": 5.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "These women not only perform the task of computing"
+  }
+ },
+ {
+  "at": 5.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "These women not only perform the task of computing, but also"
+  }
+ },
+ {
+  "at": 6.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "These women not only perform the task of computing, but also invented"
+  }
+ },
+ {
+  "at": 7.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "These women not only perform the task of computing, but also invented parallel and"
+  }
+ },
+ {
+  "at": 7.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "These women not only perform the task of computing, but also invented parallel and latch processing"
+  }
+ },
+ {
+  "at": 8.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "These women not only perform the task of computing, but also invented parallel and latch processing systems"
+  }
+ },
+ {
+  "at": 9.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "These women not only perform the task of computing, but also invented parallel and latch processing systems that allow for"
+  }
+ },
+ {
+  "at": 9.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "These women not only perform the task of computing, but also invented parallel and latch processing systems that allow for distributed"
+  }
+ },
+ {
+  "at": 10.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "These women not only perform the task of computing, but also invented parallel and latch processing systems that allow for distributed parallel comput"
+  }
+ },
+ {
+  "at": 11.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "These women not only perform the task of computing, but also invented parallel and latch processing systems that allow for distributed parallel computation to happen"
+  }
+ },
+ {
+  "at": 11.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "These women not only perform the task of computing, but also invented parallel and latch processing systems that allow for distributed parallel computation to happen now"
+  }
+ },
+ {
+  "at": 12.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "These women not only perform the task of computing, but also invented parallel and latch processing systems that allow for distributed parallel computation to happen now. The mainframe"
+  }
+ },
+ {
+  "at": 12.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "These women not only perform the task of computing, but also invented parallel and latch processing systems that allow for distributed parallel computation to happen now. The mainframe architect did"
+  }
+ },
+ {
+  "at": 13.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "These women not only perform the task of computing, but also invented parallel and latch processing systems that allow for distributed parallel computation to happen now. The mainframe architect did not do that"
+  }
+ },
+ {
+  "at": 13.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "These women not only perform the task of computing, but also invented parallel and latch processing systems that allow for distributed parallel computation to happen now. The mainframe architect did not do that."
+  }
+ },
+ {
+  "at": 14.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "These women not only performed the task of computing, but also invented parallel and batch processing systems that allow for distributed parallel computation to happen now. The mainframe architect did not do that.",
+   "start_s": 1.9,
+   "end_s": 13.7
+  },
+  "prism": [
+   0.9112743735313416,
+   0.029299641028046608
+  ],
+  "prism_s": 0.11
+ },
+ {
+  "at": 15.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Light"
+  }
+ },
+ {
+  "at": 16.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Light traces how"
+  }
+ },
+ {
+  "at": 16.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Light traces how as the"
+  }
+ },
+ {
+  "at": 17.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Light traces how as the maid frame"
+  }
+ },
+ {
+  "at": 17.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Light traces how as the maid frame disappeared and"
+  }
+ },
+ {
+  "at": 18.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Light traces how as the maid frame disappeared and the godlike"
+  }
+ },
+ {
+  "at": 19.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Light traces how as the maid frame disappeared and the godlike figure of the"
+  }
+ },
+ {
+  "at": 19.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Light traces how as the maid frame disappeared and the godlike figure of the architect"
+  }
+ },
+ {
+  "at": 20.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Light traces how as the maid frame disappeared and the godlike figure of the architect got re"
+  }
+ },
+ {
+  "at": 21.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Light traces how as the maid frame disappeared and the godlike figure of the architect got reduced to a"
+  }
+ },
+ {
+  "at": 21.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Light traces how as the maid frame disappeared and the godlike figure of the architect got reduced to a mere system"
+  }
+ },
+ {
+  "at": 22.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Light traces how as the maid frame disappeared and the godlike figure of the architect got reduced to a mere system's administrator"
+  }
+ },
+ {
+  "at": 23.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Light traces how as the maid frame disappeared and the godlike figure of the architect got reduced to a mere system's administrator. The spaces"
+  }
+ },
+ {
+  "at": 24.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Light traces how as the maid frame disappeared and the godlike figure of the architect got reduced to a mere system's administrator. The spaces where women"
+  }
+ },
+ {
+  "at": 25.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Light traces how as the maid frame disappeared and the godlike figure of the architect got reduced to a mere system's administrator. The spaces where women in computing"
+  }
+ },
+ {
+  "at": 25.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Light traces how as the maid frame disappeared and the godlike figure of the architect got reduced to a mere system's administrator. The spaces where women in computing also shrunk"
+  }
+ },
+ {
+  "at": 25.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Light traces how as the maid frame disappeared and the godlike figure of the architect got reduced to a mere system's administrator. The spaces where women in computing also shrunk."
+  }
+ },
+ {
+  "at": 26.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "Right? Light traces how as the mainframe disappeared and the godlike figure of the architect got reduced to a mere systems administrator, the spaces for women in computing also shrank.",
+   "start_s": 13.4,
+   "end_s": 25.8
+  },
+  "prism": [
+   0.8749496936798096,
+   0.03275902569293976
+  ],
+  "prism_s": 0.14
+ },
+ {
+  "at": 27.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To an extent"
+  }
+ },
+ {
+  "at": 27.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To an extent that the invention"
+  }
+ },
+ {
+  "at": 28.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To an extent that the invention were completely"
+  }
+ },
+ {
+  "at": 29.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To an extent that the invention were completely forgotten"
+  }
+ },
+ {
+  "at": 30.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To an extent that the invention were completely forgotten, and we go back to the"
+  }
+ },
+ {
+  "at": 31.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To an extent that the invention were completely forgotten, and we go back to the idea"
+  }
+ },
+ {
+  "at": 31.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To an extent that the invention were completely forgotten, and we go back to the idea right now"
+  }
+ },
+ {
+  "at": 32.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To an extent that the invention were completely forgotten, and we go back to the idea right now in the twenty first cen"
+  }
+ },
+ {
+  "at": 32.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To an extent that the invention were completely forgotten, and we go back to the idea right now in the twenty first century that women"
+  }
+ },
+ {
+  "at": 33.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To an extent that the invention were completely forgotten, and we go back to the idea right now in the twenty first century that women are mad at"
+  }
+ },
+ {
+  "at": 34.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To an extent that the invention were completely forgotten, and we go back to the idea right now in the twenty first century that women are mad at maths and physics"
+  }
+ },
+ {
+  "at": 34.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To an extent that the invention were completely forgotten, and we go back to the idea right now in the twenty first century that women are mad at maths and physics and hence we"
+  }
+ },
+ {
+  "at": 35.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To an extent that the invention were completely forgotten, and we go back to the idea right now in the twenty first century that women are mad at maths and physics and hence we are more male"
+  }
+ },
+ {
+  "at": 36.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To an extent that the invention were completely forgotten, and we go back to the idea right now in the twenty first century that women are mad at maths and physics and hence we are more male geeks to"
+  }
+ },
+ {
+  "at": 36.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To an extent that the invention were completely forgotten, and we go back to the idea right now in the twenty first century that women are mad at maths and physics and hence we are more male geeks to female ge"
+  }
+ },
+ {
+  "at": 37.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To an extent that the invention were completely forgotten, and we go back to the idea right now in the twenty first century that women are mad at maths and physics and hence we are more male geeks to female geeks."
+  }
+ },
+ {
+  "at": 37.5,
+  "m": {
+   "event": "transcript.final",
+   "text": "To an extent that the invention got completely forgotten and we go back to the idea right now in the 21st century that women are bad at maths and physics and hence we have more male geeks than female geeks.",
+   "start_s": 25.8,
+   "end_s": 37.2
+  },
+  "prism": [
+   0.7867962718009949,
+   0.04001051187515259
+  ],
+  "prism_s": 0.1
+ },
+ {
+  "at": 38.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So I'm"
+  }
+ },
+ {
+  "at": 39.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So I'm using both of"
+  }
+ },
+ {
+  "at": 39.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So I'm using both of these stor"
+  }
+ },
+ {
+  "at": 40.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So I'm using both of these stories from the"
+  }
+ },
+ {
+  "at": 41.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So I'm using both of these stories from the Feminist His"
+  }
+ },
+ {
+  "at": 41.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So I'm using both of these stories from the Feminist History of Computing"
+  }
+ },
+ {
+  "at": 42.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So I'm using both of these stories from the Feminist History of Computing to show"
+  }
+ },
+ {
+  "at": 43.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So I'm using both of these stories from the Feminist History of Computing to show how there is"
+  }
+ },
+ {
+  "at": 43.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So I'm using both of these stories from the Feminist History of Computing to show how there is a"
+  }
+ },
+ {
+  "at": 44.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So I'm using both of these stories from the Feminist History of Computing to show how there is a chasm between"
+  }
+ },
+ {
+  "at": 44.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So I'm using both of these stories from the Feminist History of Computing to show how there is a chasm between invention"
+  }
+ },
+ {
+  "at": 45.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So I'm using both of these stories from the Feminist History of Computing to show how there is a chasm between invention and innovation"
+  }
+ },
+ {
+  "at": 46.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So I'm using both of these stories from the Feminist History of Computing to show how there is a chasm between invention and innovation. And that"
+  }
+ },
+ {
+  "at": 47.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So I'm using both of these stories from the Feminist History of Computing to show how there is a chasm between invention and innovation. And that this"
+  }
+ },
+ {
+  "at": 47.8,
+  "m": {
+   "event": "transcript.final",
+   "text": "So I'm using both of these stories from the feminist history of computing to show how there is a chasm between invention and innovation. And that this.",
+   "start_s": 37.2,
+   "end_s": 47.6
+  },
+  "prism": [
+   0.9152407646179199,
+   0.02927253022789955
+  ],
+  "prism_s": 0.11
+ },
+ {
+  "at": 48.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Blank"
+  }
+ },
+ {
+  "at": 49.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Blank species are a"
+  }
+ },
+ {
+  "at": 50.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Blank species are a gloss overpo"
+  }
+ },
+ {
+  "at": 50.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Blank species are a gloss overpowered protocol"
+  }
+ },
+ {
+  "at": 51.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Blank species are a gloss overpowered protocol and contro"
+  }
+ },
+ {
+  "at": 51.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Blank species are a gloss overpowered protocol and control."
+  }
+ },
+ {
+  "at": 51.6,
+  "m": {
+   "event": "transcript.final",
+   "text": "Blank spaces are a gloss over power, protocol, and control.",
+   "start_s": 47.3,
+   "end_s": 51.4
+  },
+  "prism": [
+   0.6600731015205383,
+   0.06017244979739189
+  ],
+  "prism_s": 0.34
+ },
+ {
+  "at": 52.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But"
+  }
+ },
+ {
+  "at": 52.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But more importantly"
+  }
+ },
+ {
+  "at": 53.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But more importantly, I think"
+  }
+ },
+ {
+  "at": 54.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But more importantly, I think it marks like"
+  }
+ },
+ {
+  "at": 54.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But more importantly, I think it marks like this"
+  }
+ },
+ {
+  "at": 56.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But more importantly, I think it marks like this things are like"
+  }
+ },
+ {
+  "at": 56.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But more importantly, I think it marks like this things are like dual"
+  }
+ },
+ {
+  "at": 57.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But more importantly, I think it marks like this things are like dual milt of"
+  }
+ },
+ {
+  "at": 57.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But more importantly, I think it marks like this things are like dual milt of what the internet"
+  }
+ },
+ {
+  "at": 58.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But more importantly, I think it marks like this things are like dual milt of what the internet hides"
+  }
+ },
+ {
+  "at": 59.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But more importantly, I think it marks like this things are like dual milt of what the internet hides and what research"
+  }
+ },
+ {
+  "at": 60.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But more importantly, I think it marks like this things are like dual milt of what the internet hides and what research might have to di"
+  }
+ },
+ {
+  "at": 61.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But more importantly, I think it marks like this things are like dual milt of what the internet hides and what research might have to discover"
+  }
+ },
+ {
+  "at": 61.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But more importantly, I think it marks like this things are like dual milt of what the internet hides and what research might have to discover in that back."
+  }
+ },
+ {
+  "at": 61.9,
+  "m": {
+   "event": "transcript.final",
+   "text": "But more importantly, I think it marks like this, a pencil-like dual movement of what the internet hides and what research might have to discover and unpack.",
+   "start_s": 51.4,
+   "end_s": 61.6
+  },
+  "prism": [
+   0.16962067782878876,
+   0.040904637426137924
+  ],
+  "prism_s": 0.13
+ },
+ {
+  "at": 62.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that if"
+  }
+ },
+ {
+  "at": 63.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that if the first"
+  }
+ },
+ {
+  "at": 63.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that if the first ambition of"
+  }
+ },
+ {
+  "at": 64.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that if the first ambition of the CIS"
+  }
+ },
+ {
+  "at": 64.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that if the first ambition of the CIS law project"
+  }
+ },
+ {
+  "at": 65.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that if the first ambition of the CIS law projects was to"
+  }
+ },
+ {
+  "at": 66.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that if the first ambition of the CIS law projects was to uncover the"
+  }
+ },
+ {
+  "at": 66.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that if the first ambition of the CIS law projects was to uncover the human"
+  }
+ },
+ {
+  "at": 68.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that if the first ambition of the CIS law projects was to uncover the human or foreground"
+  }
+ },
+ {
+  "at": 68.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that if the first ambition of the CIS law projects was to uncover the human or foreground to the social"
+  }
+ },
+ {
+  "at": 69.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that if the first ambition of the CIS law projects was to uncover the human or foreground to the social, to exami"
+  }
+ },
+ {
+  "at": 70.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that if the first ambition of the CIS law projects was to uncover the human or foreground to the social, to examine the cultural"
+  }
+ },
+ {
+  "at": 71.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that if the first ambition of the CIS law projects was to uncover the human or foreground to the social, to examine the cultural and critique"
+  }
+ },
+ {
+  "at": 71.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that if the first ambition of the CIS law projects was to uncover the human or foreground to the social, to examine the cultural and critique of political"
+  }
+ },
+ {
+  "at": 72.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that if the first ambition of the CIS law projects was to uncover the human or foreground to the social, to examine the cultural and critique of political."
+  }
+ },
+ {
+  "at": 72.7,
+  "m": {
+   "event": "transcript.final",
+   "text": "So that if the first ambition of the CIS law projects was to uncover the human or foreground the social, to examine the cultural and critique the political, then",
+   "start_s": 61.6,
+   "end_s": 72.3
+  },
+  "prism": [
+   0.6409633755683899,
+   0.03264535591006279
+  ],
+  "prism_s": 0.26
+ },
+ {
+  "at": 73.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The next"
+  }
+ },
+ {
+  "at": 73.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The next phase maybe would"
+  }
+ },
+ {
+  "at": 74.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The next phase maybe would be to see"
+  }
+ },
+ {
+  "at": 75.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The next phase maybe would be to see that the"
+  }
+ },
+ {
+  "at": 75.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The next phase maybe would be to see that the internet doesn't"
+  }
+ },
+ {
+  "at": 76.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The next phase maybe would be to see that the internet doesn't just hide the"
+  }
+ },
+ {
+  "at": 77.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The next phase maybe would be to see that the internet doesn't just hide the bodies of"
+  }
+ },
+ {
+  "at": 78.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The next phase maybe would be to see that the internet doesn't just hide the bodies of internet"
+  }
+ },
+ {
+  "at": 78.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The next phase maybe would be to see that the internet doesn't just hide the bodies of internet and the govern"
+  }
+ },
+ {
+  "at": 79.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The next phase maybe would be to see that the internet doesn't just hide the bodies of internet and the governance"
+  }
+ },
+ {
+  "at": 79.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The next phase maybe would be to see that the internet doesn't just hide the bodies of internet and the governance, but it also"
+  }
+ },
+ {
+  "at": 80.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The next phase maybe would be to see that the internet doesn't just hide the bodies of internet and the governance, but it also hides the"
+  }
+ },
+ {
+  "at": 81.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The next phase maybe would be to see that the internet doesn't just hide the bodies of internet and the governance, but it also hides the digital"
+  }
+ },
+ {
+  "at": 81.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The next phase maybe would be to see that the internet doesn't just hide the bodies of internet and the governance, but it also hides the digital, right? And that's"
+  }
+ },
+ {
+  "at": 82.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The next phase maybe would be to see that the internet doesn't just hide the bodies of internet and the governance, but it also hides the digital, right? And that's the distinction"
+  }
+ },
+ {
+  "at": 83.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The next phase maybe would be to see that the internet doesn't just hide the bodies of internet and the governance, but it also hides the digital, right? And that's the distinction I'm making."
+  }
+ },
+ {
+  "at": 83.2,
+  "m": {
+   "event": "transcript.final",
+   "text": "The next phase maybe would be to see that the internet doesn't just hide the bodies of internet and the governance, but it also hides the digital, right? And that's the distinction I'm making.",
+   "start_s": 72.0,
+   "end_s": 82.9
+  },
+  "prism": [
+   0.876449465751648,
+   0.028744330629706383
+  ],
+  "prism_s": 0.11
+ },
+ {
+  "at": 83.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That the internet is"
+  }
+ },
+ {
+  "at": 84.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That the internet is different from"
+  }
+ },
+ {
+  "at": 85.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That the internet is different from the digital"
+  }
+ },
+ {
+  "at": 86.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That the internet is different from the digital. The internet is"
+  }
+ },
+ {
+  "at": 87.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That the internet is different from the digital. The internet is a story of"
+  }
+ },
+ {
+  "at": 87.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That the internet is different from the digital. The internet is a story of innovation"
+  }
+ },
+ {
+  "at": 88.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That the internet is different from the digital. The internet is a story of innovation, that is the dig"
+  }
+ },
+ {
+  "at": 89.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That the internet is different from the digital. The internet is a story of innovation, that is the digital is a story"
+  }
+ },
+ {
+  "at": 89.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That the internet is different from the digital. The internet is a story of innovation, that is the digital is a story of invention"
+  }
+ },
+ {
+  "at": 90.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That the internet is different from the digital. The internet is a story of innovation, that is the digital is a story of invention."
+  }
+ },
+ {
+  "at": 90.6,
+  "m": {
+   "event": "transcript.final",
+   "text": "That the internet is different from the digital. The internet is a story of innovation whereas the digital is a story of invention.",
+   "start_s": 82.6,
+   "end_s": 90.3
+  },
+  "prism": [
+   0.8980943560600281,
+   0.047071438282728195
+  ],
+  "prism_s": 0.17
+ },
+ {
+  "at": 91.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The internet"
+  }
+ },
+ {
+  "at": 92.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The internet in its ine"
+  }
+ },
+ {
+  "at": 93.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The internet in its inefficiency"
+  }
+ },
+ {
+  "at": 93.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The internet in its inefficiency encourage"
+  }
+ },
+ {
+  "at": 94.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The internet in its inefficiency encourages cri"
+  }
+ },
+ {
+  "at": 95.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The internet in its inefficiency encourages critic around governance"
+  }
+ },
+ {
+  "at": 96.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The internet in its inefficiency encourages critic around governance, regulation"
+  }
+ },
+ {
+  "at": 96.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The internet in its inefficiency encourages critic around governance, regulation and distribution"
+  }
+ },
+ {
+  "at": 97.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The internet in its inefficiency encourages critic around governance, regulation and distribution because"
+  }
+ },
+ {
+  "at": 98.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The internet in its inefficiency encourages critic around governance, regulation and distribution because the real infrastructure"
+  }
+ },
+ {
+  "at": 99.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The internet in its inefficiency encourages critic around governance, regulation and distribution because the real infrastructure where"
+  }
+ },
+ {
+  "at": 100.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The internet in its inefficiency encourages critic around governance, regulation and distribution because the real infrastructure where the possibilities of"
+  }
+ },
+ {
+  "at": 100.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The internet in its inefficiency encourages critic around governance, regulation and distribution because the real infrastructure where the possibilities of control and freedom"
+  }
+ },
+ {
+  "at": 101.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The internet in its inefficiency encourages critic around governance, regulation and distribution because the real infrastructure where the possibilities of control and freedom re"
+  }
+ },
+ {
+  "at": 101.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The internet in its inefficiency encourages critic around governance, regulation and distribution because the real infrastructure where the possibilities of control and freedom reside are"
+  }
+ },
+ {
+  "at": 102.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The internet in its inefficiency encourages critic around governance, regulation and distribution because the real infrastructure where the possibilities of control and freedom reside are actually at the"
+  }
+ },
+ {
+  "at": 103.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The internet in its inefficiency encourages critic around governance, regulation and distribution because the real infrastructure where the possibilities of control and freedom reside are actually at the level of"
+  }
+ },
+ {
+  "at": 103.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The internet in its inefficiency encourages critic around governance, regulation and distribution because the real infrastructure where the possibilities of control and freedom reside are actually at the level of digital architecture"
+  }
+ },
+ {
+  "at": 105.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The internet in its inefficiency encourages critic around governance, regulation and distribution because the real infrastructure where the possibilities of control and freedom reside are actually at the level of digital architecture, computation"
+  }
+ },
+ {
+  "at": 105.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The internet in its inefficiency encourages critic around governance, regulation and distribution because the real infrastructure where the possibilities of control and freedom reside are actually at the level of digital architecture, computational structures"
+  }
+ },
+ {
+  "at": 106.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The internet in its inefficiency encourages critic around governance, regulation and distribution because the real infrastructure where the possibilities of control and freedom reside are actually at the level of digital architecture, computational structures, and system"
+  }
+ },
+ {
+  "at": 107.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The internet in its inefficiency encourages critic around governance, regulation and distribution because the real infrastructure where the possibilities of control and freedom reside are actually at the level of digital architecture, computational structures, and systems of significa"
+  }
+ },
+ {
+  "at": 107.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The internet in its inefficiency encourages critic around governance, regulation and distribution because the real infrastructure where the possibilities of control and freedom reside are actually at the level of digital architecture, computational structures, and systems of signification"
+  }
+ },
+ {
+  "at": 108.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The internet in its inefficiency encourages critic around governance, regulation and distribution because the real infrastructure where the possibilities of control and freedom reside are actually at the level of digital architecture, computational structures, and systems of signification that"
+  }
+ },
+ {
+  "at": 108.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The internet in its inefficiency encourages critic around governance, regulation and distribution because the real infrastructure where the possibilities of control and freedom reside are actually at the level of digital architecture, computational structures, and systems of signification that under rally."
+  }
+ },
+ {
+  "at": 108.9,
+  "m": {
+   "event": "transcript.final",
+   "text": "The internet in its ineffability encourages critique around governance, regulation and distribution because the real infrastructure where the possibilities of control and freedom reside are actually at the level of digital architecture, computational structures and systems of signification that underlie.",
+   "start_s": 90.3,
+   "end_s": 108.5
+  },
+  "prism": [
+   0.9400885105133057,
+   0.05128169804811478
+  ],
+  "prism_s": 0.09
+ },
+ {
+  "at": 110.3,
+  "m": {
+   "event": "transcript.final",
+   "text": "The Internet.",
+   "start_s": 108.4,
+   "end_s": 109.8
+  },
+  "prism": [
+   0.14080308377742767,
+   0.03726853430271149
+  ],
+  "prism_s": 0.24
+ },
+ {
+  "at": 111.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "This is"
+  }
+ },
+ {
+  "at": 111.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "This is perhaps getting clo"
+  }
+ },
+ {
+  "at": 112.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "This is perhaps getting close to what"
+  }
+ },
+ {
+  "at": 113.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "This is perhaps getting close to what Alexander G"
+  }
+ },
+ {
+  "at": 113.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "This is perhaps getting close to what Alexander Galloway would call"
+  }
+ },
+ {
+  "at": 115.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "This is perhaps getting close to what Alexander Galloway would call a controlled so"
+  }
+ },
+ {
+  "at": 115.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "This is perhaps getting close to what Alexander Galloway would call a controlled society."
+  }
+ },
+ {
+  "at": 115.7,
+  "m": {
+   "event": "transcript.final",
+   "text": "This is perhaps getting close to what Alexander Galloway would call a control society.",
+   "start_s": 109.844,
+   "end_s": 115.4
+  },
+  "prism": [
+   0.8432099223136902,
+   0.03035709261894226
+  ],
+  "prism_s": 0.1
+ },
+ {
+  "at": 116.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Right, which is not"
+  }
+ },
+ {
+  "at": 117.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Right, which is not just control of"
+  }
+ },
+ {
+  "at": 118.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Right, which is not just control of human being"
+  }
+ },
+ {
+  "at": 118.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Right, which is not just control of human beings"
+  }
+ },
+ {
+  "at": 119.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Right, which is not just control of human beings and their access to the internet"
+  }
+ },
+ {
+  "at": 120.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Right, which is not just control of human beings and their access to the internet, but the control of"
+  }
+ },
+ {
+  "at": 121.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Right, which is not just control of human beings and their access to the internet, but the control of what gets"
+  }
+ },
+ {
+  "at": 121.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Right, which is not just control of human beings and their access to the internet, but the control of what gets to be"
+  }
+ },
+ {
+  "at": 122.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Right, which is not just control of human beings and their access to the internet, but the control of what gets to become the internet"
+  }
+ },
+ {
+  "at": 123.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Right, which is not just control of human beings and their access to the internet, but the control of what gets to become the internet itself"
+  }
+ },
+ {
+  "at": 123.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Right, which is not just control of human beings and their access to the internet, but the control of what gets to become the internet itself, so to"
+  }
+ },
+ {
+  "at": 124.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Right, which is not just control of human beings and their access to the internet, but the control of what gets to become the internet itself, so to speak."
+  }
+ },
+ {
+  "at": 124.5,
+  "m": {
+   "event": "transcript.final",
+   "text": "Right, which is not just control of human beings and their access to the internet, but the control of what gets to become the internet itself, so to speak.",
+   "start_s": 115.444,
+   "end_s": 124.2
+  },
+  "prism": [
+   0.36971765756607056,
+   0.03696614131331444
+  ],
+  "prism_s": 1.07
+ },
+ {
+  "at": 125.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Not the obviou"
+  }
+ },
+ {
+  "at": 126.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Not the obvious spa"
+  }
+ },
+ {
+  "at": 127.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Not the obvious spaces"
+  }
+ },
+ {
+  "at": 128.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Not the obvious spaces where the internet"
+  }
+ },
+ {
+  "at": 128.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Not the obvious spaces where the internet is censored and con"
+  }
+ },
+ {
+  "at": 129.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Not the obvious spaces where the internet is censored and controlled, but"
+  }
+ },
+ {
+  "at": 130.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Not the obvious spaces where the internet is censored and controlled, but put behind fire"
+  }
+ },
+ {
+  "at": 130.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Not the obvious spaces where the internet is censored and controlled, but put behind fireballs or"
+  }
+ },
+ {
+  "at": 131.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Not the obvious spaces where the internet is censored and controlled, but put behind fireballs or threatened to be"
+  }
+ },
+ {
+  "at": 132.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Not the obvious spaces where the internet is censored and controlled, but put behind fireballs or threatened to be blacked out"
+  }
+ },
+ {
+  "at": 132.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Not the obvious spaces where the internet is censored and controlled, but put behind fireballs or threatened to be blacked out. But the"
+  }
+ },
+ {
+  "at": 133.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Not the obvious spaces where the internet is censored and controlled, but put behind fireballs or threatened to be blacked out. But the actual"
+  }
+ },
+ {
+  "at": 133.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Not the obvious spaces where the internet is censored and controlled, but put behind fireballs or threatened to be blacked out. But the actual codes and protocol"
+  }
+ },
+ {
+  "at": 135.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Not the obvious spaces where the internet is censored and controlled, but put behind fireballs or threatened to be blacked out. But the actual codes and protocols which make"
+  }
+ },
+ {
+  "at": 135.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Not the obvious spaces where the internet is censored and controlled, but put behind fireballs or threatened to be blacked out. But the actual codes and protocols which make the internet"
+  }
+ },
+ {
+  "at": 135.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Not the obvious spaces where the internet is censored and controlled, but put behind fireballs or threatened to be blacked out. But the actual codes and protocols which make the internet possible"
+  }
+ },
+ {
+  "at": 136.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Not the obvious spaces where the internet is censored and controlled, but put behind fireballs or threatened to be blacked out. But the actual codes and protocols which make the internet possible and in fact"
+  }
+ },
+ {
+  "at": 137.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Not the obvious spaces where the internet is censored and controlled, but put behind fireballs or threatened to be blacked out. But the actual codes and protocols which make the internet possible and in fact provide"
+  }
+ },
+ {
+  "at": 137.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Not the obvious spaces where the internet is censored and controlled, but put behind fireballs or threatened to be blacked out. But the actual codes and protocols which make the internet possible and in fact provide a mono"
+  }
+ },
+ {
+  "at": 138.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Not the obvious spaces where the internet is censored and controlled, but put behind fireballs or threatened to be blacked out. But the actual codes and protocols which make the internet possible and in fact provide a monolithic idea"
+  }
+ },
+ {
+  "at": 139.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Not the obvious spaces where the internet is censored and controlled, but put behind fireballs or threatened to be blacked out. But the actual codes and protocols which make the internet possible and in fact provide a monolithic idea of what"
+  }
+ },
+ {
+  "at": 139.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Not the obvious spaces where the internet is censored and controlled, but put behind fireballs or threatened to be blacked out. But the actual codes and protocols which make the internet possible and in fact provide a monolithic idea of what the internet"
+  }
+ },
+ {
+  "at": 140.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Not the obvious spaces where the internet is censored and controlled, but put behind fireballs or threatened to be blacked out. But the actual codes and protocols which make the internet possible and in fact provide a monolithic idea of what the internet can be"
+  }
+ },
+ {
+  "at": 140.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Not the obvious spaces where the internet is censored and controlled, but put behind fireballs or threatened to be blacked out. But the actual codes and protocols which make the internet possible and in fact provide a monolithic idea of what the internet can be."
+  }
+ },
+ {
+  "at": 140.9,
+  "m": {
+   "event": "transcript.final",
+   "text": "Not the obvious spaces where the internet is censored and controlled, but put behind firewalls or threatened to be blacked out, but the actual codes and protocols which make the internet possible, and in fact provide a monolithic idea of what the internet can be.",
+   "start_s": 124.2,
+   "end_s": 140.6
+  },
+  "prism": [
+   0.5916891694068909,
+   0.02499932050704956
+  ],
+  "prism_s": 0.12
+ },
+ {
+  "at": 141.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It is this opacity"
+  }
+ },
+ {
+  "at": 142.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It is this opacity of"
+  }
+ },
+ {
+  "at": 143.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It is this opacity of what constitutes"
+  }
+ },
+ {
+  "at": 143.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It is this opacity of what constitutes the internet"
+  }
+ },
+ {
+  "at": 145.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It is this opacity of what constitutes the internet, that makes us"
+  }
+ },
+ {
+  "at": 145.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It is this opacity of what constitutes the internet, that makes us accept"
+  }
+ },
+ {
+  "at": 146.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It is this opacity of what constitutes the internet, that makes us accept the"
+  }
+ },
+ {
+  "at": 147.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It is this opacity of what constitutes the internet, that makes us accept the aesthetics"
+  }
+ },
+ {
+  "at": 147.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It is this opacity of what constitutes the internet, that makes us accept the aesthetics, inter"
+  }
+ },
+ {
+  "at": 148.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It is this opacity of what constitutes the internet, that makes us accept the aesthetics, interfaces and"
+  }
+ },
+ {
+  "at": 148.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It is this opacity of what constitutes the internet, that makes us accept the aesthetics, interfaces and architectures"
+  }
+ },
+ {
+  "at": 149.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It is this opacity of what constitutes the internet, that makes us accept the aesthetics, interfaces and architectures and architectures"
+  }
+ },
+ {
+  "at": 150.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It is this opacity of what constitutes the internet, that makes us accept the aesthetics, interfaces and architectures and architectures of the internet"
+  }
+ },
+ {
+  "at": 150.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It is this opacity of what constitutes the internet, that makes us accept the aesthetics, interfaces and architectures and architectures of the internet for granted"
+  }
+ },
+ {
+  "at": 151.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It is this opacity of what constitutes the internet, that makes us accept the aesthetics, interfaces and architectures and architectures of the internet for granted."
+  }
+ },
+ {
+  "at": 151.5,
+  "m": {
+   "event": "transcript.final",
+   "text": "It is this opacity of what constitutes the internet that makes us accept the aesthetics, interfaces and architectures of the internet for granted.",
+   "start_s": 140.6,
+   "end_s": 151.3
+  },
+  "prism": [
+   0.7616181969642639,
+   0.03348835930228233
+  ],
+  "prism_s": 0.12
+ },
+ {
+  "at": 152.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And devote"
+  }
+ },
+ {
+  "at": 152.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And devote our time entire"
+  }
+ },
+ {
+  "at": 153.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And devote our time entirely"
+  }
+ },
+ {
+  "at": 154.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And devote our time entirely in critiqui"
+  }
+ },
+ {
+  "at": 154.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And devote our time entirely in critiquing, en"
+  }
+ },
+ {
+  "at": 155.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And devote our time entirely in critiquing, enabling"
+  }
+ },
+ {
+  "at": 156.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And devote our time entirely in critiquing, enabling and resisting the"
+  }
+ },
+ {
+  "at": 156.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And devote our time entirely in critiquing, enabling and resisting the vagueest operations"
+  }
+ },
+ {
+  "at": 157.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And devote our time entirely in critiquing, enabling and resisting the vagueest operations and uses"
+  }
+ },
+ {
+  "at": 158.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And devote our time entirely in critiquing, enabling and resisting the vagueest operations and uses of the influence."
+  }
+ },
+ {
+  "at": 158.3,
+  "m": {
+   "event": "transcript.final",
+   "text": "And devote our time entirely in critiquing, enabling, and resisting the various operations and uses of the image.",
+   "start_s": 151.0,
+   "end_s": 158.0
+  },
+  "prism": [
+   0.44336411356925964,
+   0.028941363096237183
+  ],
+  "prism_s": 0.11
+ },
+ {
+  "at": 160.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And this brings me back"
+  }
+ },
+ {
+  "at": 160.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And this brings me back to what"
+  }
+ },
+ {
+  "at": 161.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And this brings me back to what CIS"
+  }
+ },
+ {
+  "at": 161.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And this brings me back to what CIS law kind of might"
+  }
+ },
+ {
+  "at": 162.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And this brings me back to what CIS law kind of might be doing"
+  }
+ },
+ {
+  "at": 164.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And this brings me back to what CIS law kind of might be doing, that if"
+  }
+ },
+ {
+  "at": 164.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And this brings me back to what CIS law kind of might be doing, that if in the CIS"
+  }
+ },
+ {
+  "at": 165.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And this brings me back to what CIS law kind of might be doing, that if in the CIS raw histories"
+  }
+ },
+ {
+  "at": 165.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And this brings me back to what CIS law kind of might be doing, that if in the CIS raw histories of the internet"
+  }
+ },
+ {
+  "at": 166.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And this brings me back to what CIS law kind of might be doing, that if in the CIS raw histories of the internet's project we"
+  }
+ },
+ {
+  "at": 167.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And this brings me back to what CIS law kind of might be doing, that if in the CIS raw histories of the internet's project we were seeking"
+  }
+ },
+ {
+  "at": 167.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And this brings me back to what CIS law kind of might be doing, that if in the CIS raw histories of the internet's project we were seeking to dislocate"
+  }
+ },
+ {
+  "at": 168.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And this brings me back to what CIS law kind of might be doing, that if in the CIS raw histories of the internet's project we were seeking to dislocate the opaque"
+  }
+ },
+ {
+  "at": 169.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And this brings me back to what CIS law kind of might be doing, that if in the CIS raw histories of the internet's project we were seeking to dislocate the opaque structure"
+  }
+ },
+ {
+  "at": 169.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And this brings me back to what CIS law kind of might be doing, that if in the CIS raw histories of the internet's project we were seeking to dislocate the opaque structure that the"
+  }
+ },
+ {
+  "at": 170.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And this brings me back to what CIS law kind of might be doing, that if in the CIS raw histories of the internet's project we were seeking to dislocate the opaque structure that the internet creates for"
+  }
+ },
+ {
+  "at": 171.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And this brings me back to what CIS law kind of might be doing, that if in the CIS raw histories of the internet's project we were seeking to dislocate the opaque structure that the internet creates for technosocia"
+  }
+ },
+ {
+  "at": 171.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And this brings me back to what CIS law kind of might be doing, that if in the CIS raw histories of the internet's project we were seeking to dislocate the opaque structure that the internet creates for technosocial world"
+  }
+ },
+ {
+  "at": 172.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And this brings me back to what CIS law kind of might be doing, that if in the CIS raw histories of the internet's project we were seeking to dislocate the opaque structure that the internet creates for technosocial world, subjects"
+  }
+ },
+ {
+  "at": 172.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And this brings me back to what CIS law kind of might be doing, that if in the CIS raw histories of the internet's project we were seeking to dislocate the opaque structure that the internet creates for technosocial world, subjects, identities,"
+  }
+ },
+ {
+  "at": 173.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And this brings me back to what CIS law kind of might be doing, that if in the CIS raw histories of the internet's project we were seeking to dislocate the opaque structure that the internet creates for technosocial world, subjects, identities, socialities and"
+  }
+ },
+ {
+  "at": 174.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And this brings me back to what CIS law kind of might be doing, that if in the CIS raw histories of the internet's project we were seeking to dislocate the opaque structure that the internet creates for technosocial world, subjects, identities, socialities and politics"
+  }
+ },
+ {
+  "at": 174.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And this brings me back to what CIS law kind of might be doing, that if in the CIS raw histories of the internet's project we were seeking to dislocate the opaque structure that the internet creates for technosocial world, subjects, identities, socialities and politics, the other"
+  }
+ },
+ {
+  "at": 175.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And this brings me back to what CIS law kind of might be doing, that if in the CIS raw histories of the internet's project we were seeking to dislocate the opaque structure that the internet creates for technosocial world, subjects, identities, socialities and politics, the other other side"
+  }
+ },
+ {
+  "at": 176.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And this brings me back to what CIS law kind of might be doing, that if in the CIS raw histories of the internet's project we were seeking to dislocate the opaque structure that the internet creates for technosocial world, subjects, identities, socialities and politics, the other other side of it is something"
+  }
+ },
+ {
+  "at": 176.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And this brings me back to what CIS law kind of might be doing, that if in the CIS raw histories of the internet's project we were seeking to dislocate the opaque structure that the internet creates for technosocial world, subjects, identities, socialities and politics, the other other side of it is something that we still have"
+  }
+ },
+ {
+  "at": 177.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And this brings me back to what CIS law kind of might be doing, that if in the CIS raw histories of the internet's project we were seeking to dislocate the opaque structure that the internet creates for technosocial world, subjects, identities, socialities and politics, the other other side of it is something that we still have at the look at."
+  }
+ },
+ {
+  "at": 177.4,
+  "m": {
+   "event": "transcript.final",
+   "text": "And this brings me back to what CIS Raw kind of might be doing. That if in the CIS Raw histories of the internet project we were seeking to dislocate the opaque structure that the internet creates for techno-social bodies, subjects, identities, socialities and politics, the other other side of it is something that we still haven't looked at.",
+   "start_s": 158.42,
+   "end_s": 177.0
+  },
+  "prism": [
+   0.8397657871246338,
+   0.028748800978064537
+  ],
+  "prism_s": 0.17
+ },
+ {
+  "at": 177.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It."
+  }
+ },
+ {
+  "at": 177.9,
+  "m": {
+   "event": "transcript.final",
+   "text": "",
+   "start_s": 176.9,
+   "end_s": 177.7
+  }
+ },
+ {
+  "at": 179.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Not much work"
+  }
+ },
+ {
+  "at": 179.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Not much work done in India but"
+  }
+ },
+ {
+  "at": 180.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Not much work done in India but not even"
+  }
+ },
+ {
+  "at": 181.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Not much work done in India but not even globally"
+  }
+ },
+ {
+  "at": 181.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Not much work done in India but not even globally in kind of"
+  }
+ },
+ {
+  "at": 182.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Not much work done in India but not even globally in kind of internet studies."
+  }
+ },
+ {
+  "at": 182.4,
+  "m": {
+   "event": "transcript.final",
+   "text": "Not much worked on in India, but not even globally any kind of internet studies.",
+   "start_s": 177.7,
+   "end_s": 182.2
+  },
+  "prism": [
+   0.5893304944038391,
+   0.07510164380073547
+  ],
+  "prism_s": 0.13
+ },
+ {
+  "at": 183.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Is to kind of look"
+  }
+ },
+ {
+  "at": 184.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Is to kind of look at the condition"
+  }
+ },
+ {
+  "at": 184.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Is to kind of look at the conditions of"
+  }
+ },
+ {
+  "at": 185.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Is to kind of look at the conditions of opacity"
+  }
+ },
+ {
+  "at": 186.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Is to kind of look at the conditions of opacity that are"
+  }
+ },
+ {
+  "at": 186.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Is to kind of look at the conditions of opacity that are put upon the"
+  }
+ },
+ {
+  "at": 187.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Is to kind of look at the conditions of opacity that are put upon the digital and"
+  }
+ },
+ {
+  "at": 188.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Is to kind of look at the conditions of opacity that are put upon the digital and technological"
+  }
+ },
+ {
+  "at": 188.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Is to kind of look at the conditions of opacity that are put upon the digital and technological structures"
+  }
+ },
+ {
+  "at": 189.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Is to kind of look at the conditions of opacity that are put upon the digital and technological structures and"
+  }
+ },
+ {
+  "at": 190.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Is to kind of look at the conditions of opacity that are put upon the digital and technological structures and history"
+  }
+ },
+ {
+  "at": 190.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Is to kind of look at the conditions of opacity that are put upon the digital and technological structures and history that build the internet"
+  }
+ },
+ {
+  "at": 191.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Is to kind of look at the conditions of opacity that are put upon the digital and technological structures and history that build the internet."
+  }
+ },
+ {
+  "at": 191.4,
+  "m": {
+   "event": "transcript.final",
+   "text": "is to kind of look at the conditions of opacity that are put upon the digital and technological structures and history that build the internet.",
+   "start_s": 182.2,
+   "end_s": 191.1
+  },
+  "prism": [
+   0.8858557939529419,
+   0.029459768906235695
+  ],
+  "prism_s": 0.11
+ },
+ {
+  "at": 192.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Hence, even"
+  }
+ },
+ {
+  "at": 193.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Hence, even when there is a"
+  }
+ },
+ {
+  "at": 193.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Hence, even when there is a technocent"
+  }
+ },
+ {
+  "at": 194.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Hence, even when there is a technocentric discourse"
+  }
+ },
+ {
+  "at": 195.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Hence, even when there is a technocentric discourse about the"
+  }
+ },
+ {
+  "at": 195.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Hence, even when there is a technocentric discourse about the internet"
+  }
+ },
+ {
+  "at": 196.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Hence, even when there is a technocentric discourse about the internet, it"
+  }
+ },
+ {
+  "at": 197.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Hence, even when there is a technocentric discourse about the internet, it concentrates on how"
+  }
+ },
+ {
+  "at": 197.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Hence, even when there is a technocentric discourse about the internet, it concentrates on how to build"
+  }
+ },
+ {
+  "at": 198.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Hence, even when there is a technocentric discourse about the internet, it concentrates on how to build a stronger internet"
+  }
+ },
+ {
+  "at": 199.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Hence, even when there is a technocentric discourse about the internet, it concentrates on how to build a stronger internet, a more robust"
+  }
+ },
+ {
+  "at": 200.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Hence, even when there is a technocentric discourse about the internet, it concentrates on how to build a stronger internet, a more robust internet"
+  }
+ },
+ {
+  "at": 200.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Hence, even when there is a technocentric discourse about the internet, it concentrates on how to build a stronger internet, a more robust internet, a more"
+  }
+ },
+ {
+  "at": 201.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Hence, even when there is a technocentric discourse about the internet, it concentrates on how to build a stronger internet, a more robust internet, a more pervasive internet"
+  }
+ },
+ {
+  "at": 202.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Hence, even when there is a technocentric discourse about the internet, it concentrates on how to build a stronger internet, a more robust internet, a more pervasive internet, a"
+  }
+ },
+ {
+  "at": 202.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Hence, even when there is a technocentric discourse about the internet, it concentrates on how to build a stronger internet, a more robust internet, a more pervasive internet, a more ubiqui"
+  }
+ },
+ {
+  "at": 203.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Hence, even when there is a technocentric discourse about the internet, it concentrates on how to build a stronger internet, a more robust internet, a more pervasive internet, a more ubiquitous internet"
+  }
+ },
+ {
+  "at": 204.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Hence, even when there is a technocentric discourse about the internet, it concentrates on how to build a stronger internet, a more robust internet, a more pervasive internet, a more ubiquitous internet with better"
+  }
+ },
+ {
+  "at": 204.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Hence, even when there is a technocentric discourse about the internet, it concentrates on how to build a stronger internet, a more robust internet, a more pervasive internet, a more ubiquitous internet with better access"
+  }
+ },
+ {
+  "at": 205.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Hence, even when there is a technocentric discourse about the internet, it concentrates on how to build a stronger internet, a more robust internet, a more pervasive internet, a more ubiquitous internet with better access, with fast"
+  }
+ },
+ {
+  "at": 205.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Hence, even when there is a technocentric discourse about the internet, it concentrates on how to build a stronger internet, a more robust internet, a more pervasive internet, a more ubiquitous internet with better access, with faster speeds, with"
+  }
+ },
+ {
+  "at": 206.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Hence, even when there is a technocentric discourse about the internet, it concentrates on how to build a stronger internet, a more robust internet, a more pervasive internet, a more ubiquitous internet with better access, with faster speeds, with new interfa"
+  }
+ },
+ {
+  "at": 207.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Hence, even when there is a technocentric discourse about the internet, it concentrates on how to build a stronger internet, a more robust internet, a more pervasive internet, a more ubiquitous internet with better access, with faster speeds, with new interfaces and"
+  }
+ },
+ {
+  "at": 207.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Hence, even when there is a technocentric discourse about the internet, it concentrates on how to build a stronger internet, a more robust internet, a more pervasive internet, a more ubiquitous internet with better access, with faster speeds, with new interfaces and gadgets"
+  }
+ },
+ {
+  "at": 208.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Hence, even when there is a technocentric discourse about the internet, it concentrates on how to build a stronger internet, a more robust internet, a more pervasive internet, a more ubiquitous internet with better access, with faster speeds, with new interfaces and gadgets."
+  }
+ },
+ {
+  "at": 208.6,
+  "m": {
+   "event": "transcript.final",
+   "text": "Hence, even when there is a technocentric discourse about the internet, it concentrates on how to build a stronger internet, a more robust internet, a more pervasive internet, a more ubiquitous internet with better access, with faster speeds, with new interfaces and gadgets.",
+   "start_s": 191.1,
+   "end_s": 208.2
+  },
+  "prism": [
+   0.8881293535232544,
+   0.028881389647722244
+  ],
+  "prism_s": 0.12
+ },
+ {
+  "at": 209.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "O"
+  }
+ },
+ {
+  "at": 210.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "O Runson, who"
+  }
+ },
+ {
+  "at": 211.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "O Runson, who writes"
+  }
+ },
+ {
+  "at": 211.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "O Runson, who writes this really quirky"
+  }
+ },
+ {
+  "at": 212.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "O Runson, who writes this really quirky book called"
+  }
+ },
+ {
+  "at": 213.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "O Runson, who writes this really quirky book called The"
+  }
+ },
+ {
+  "at": 213.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "O Runson, who writes this really quirky book called The Newst"
+  }
+ },
+ {
+  "at": 214.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "O Runson, who writes this really quirky book called The Newst on the Night Shi"
+  }
+ },
+ {
+  "at": 214.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "O Runson, who writes this really quirky book called The Newst on the Night Shift."
+  }
+ },
+ {
+  "at": 215.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "Yeah. Paul Brunson, who writes this really quirky book called The Nudist on the Night Shift.",
+   "start_s": 207.9,
+   "end_s": 214.8
+  },
+  "prism": [
+   0.10238040238618851,
+   0.033307336270809174
+  ],
+  "prism_s": 0.11
+ },
+ {
+  "at": 215.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which is"
+  }
+ },
+ {
+  "at": 216.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which is a collection of"
+  }
+ },
+ {
+  "at": 216.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which is a collection of lies"
+  }
+ },
+ {
+  "at": 217.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which is a collection of lies which are told"
+  }
+ },
+ {
+  "at": 218.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which is a collection of lies which are told around Silic"
+  }
+ },
+ {
+  "at": 218.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which is a collection of lies which are told around Silicon Valley"
+  }
+ },
+ {
+  "at": 219.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which is a collection of lies which are told around Silicon Valley to give it"
+  }
+ },
+ {
+  "at": 219.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which is a collection of lies which are told around Silicon Valley to give it value and"
+  }
+ },
+ {
+  "at": 220.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which is a collection of lies which are told around Silicon Valley to give it value and worth"
+  }
+ },
+ {
+  "at": 221.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which is a collection of lies which are told around Silicon Valley to give it value and worth because code"
+  }
+ },
+ {
+  "at": 221.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which is a collection of lies which are told around Silicon Valley to give it value and worth because code in itself was"
+  }
+ },
+ {
+  "at": 222.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which is a collection of lies which are told around Silicon Valley to give it value and worth because code in itself was hidden and was"
+  }
+ },
+ {
+  "at": 223.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which is a collection of lies which are told around Silicon Valley to give it value and worth because code in itself was hidden and was not available as"
+  }
+ },
+ {
+  "at": 223.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which is a collection of lies which are told around Silicon Valley to give it value and worth because code in itself was hidden and was not available as a commodity"
+  }
+ },
+ {
+  "at": 224.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which is a collection of lies which are told around Silicon Valley to give it value and worth because code in itself was hidden and was not available as a commodity to be sold"
+  }
+ },
+ {
+  "at": 225.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which is a collection of lies which are told around Silicon Valley to give it value and worth because code in itself was hidden and was not available as a commodity to be sold basically suggest"
+  }
+ },
+ {
+  "at": 226.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which is a collection of lies which are told around Silicon Valley to give it value and worth because code in itself was hidden and was not available as a commodity to be sold basically suggests"
+  }
+ },
+ {
+  "at": 227.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which is a collection of lies which are told around Silicon Valley to give it value and worth because code in itself was hidden and was not available as a commodity to be sold basically suggests that the real"
+  }
+ },
+ {
+  "at": 227.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which is a collection of lies which are told around Silicon Valley to give it value and worth because code in itself was hidden and was not available as a commodity to be sold basically suggests that the real invention"
+  }
+ },
+ {
+  "at": 228.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which is a collection of lies which are told around Silicon Valley to give it value and worth because code in itself was hidden and was not available as a commodity to be sold basically suggests that the real invention."
+  }
+ },
+ {
+  "at": 228.2,
+  "m": {
+   "event": "transcript.final",
+   "text": "Which is a collection of lies which are told around Silicon Valley to give it value and worth because code in itself was hidden and was not available as a commodity to be sold, basically suggests that the real invention.",
+   "start_s": 214.8,
+   "end_s": 227.9
+  },
+  "prism": [
+   0.4149136543273926,
+   0.038881734013557434
+  ],
+  "prism_s": 0.11
+ },
+ {
+  "at": 228.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which"
+  }
+ },
+ {
+  "at": 229.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which is at the level"
+  }
+ },
+ {
+  "at": 229.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which is at the level of architec"
+  }
+ },
+ {
+  "at": 230.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which is at the level of architecture philosophy"
+  }
+ },
+ {
+  "at": 231.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which is at the level of architecture philosophy, standards of"
+  }
+ },
+ {
+  "at": 232.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which is at the level of architecture philosophy, standards of protocols"
+  }
+ },
+ {
+  "at": 232.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which is at the level of architecture philosophy, standards of protocols,"
+  }
+ },
+ {
+  "at": 233.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which is at the level of architecture philosophy, standards of protocols, structures of"
+  }
+ },
+ {
+  "at": 234.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which is at the level of architecture philosophy, standards of protocols, structures of interoperabil"
+  }
+ },
+ {
+  "at": 234.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which is at the level of architecture philosophy, standards of protocols, structures of interoperability"
+  }
+ },
+ {
+  "at": 235.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which is at the level of architecture philosophy, standards of protocols, structures of interoperability remain"
+  }
+ },
+ {
+  "at": 235.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which is at the level of architecture philosophy, standards of protocols, structures of interoperability remain hidden and"
+  }
+ },
+ {
+  "at": 236.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which is at the level of architecture philosophy, standards of protocols, structures of interoperability remain hidden and are determined by the"
+  }
+ },
+ {
+  "at": 237.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which is at the level of architecture philosophy, standards of protocols, structures of interoperability remain hidden and are determined by the very few"
+  }
+ },
+ {
+  "at": 237.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which is at the level of architecture philosophy, standards of protocols, structures of interoperability remain hidden and are determined by the very few who actually"
+  }
+ },
+ {
+  "at": 238.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which is at the level of architecture philosophy, standards of protocols, structures of interoperability remain hidden and are determined by the very few who actually have a"
+  }
+ },
+ {
+  "at": 239.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which is at the level of architecture philosophy, standards of protocols, structures of interoperability remain hidden and are determined by the very few who actually have a say and"
+  }
+ },
+ {
+  "at": 239.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which is at the level of architecture philosophy, standards of protocols, structures of interoperability remain hidden and are determined by the very few who actually have a say and a stake"
+  }
+ },
+ {
+  "at": 240.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which is at the level of architecture philosophy, standards of protocols, structures of interoperability remain hidden and are determined by the very few who actually have a say and a stake in the production"
+  }
+ },
+ {
+  "at": 241.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which is at the level of architecture philosophy, standards of protocols, structures of interoperability remain hidden and are determined by the very few who actually have a say and a stake in the production and governance of"
+  }
+ },
+ {
+  "at": 242.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which is at the level of architecture philosophy, standards of protocols, structures of interoperability remain hidden and are determined by the very few who actually have a say and a stake in the production and governance of what constitutes"
+  }
+ },
+ {
+  "at": 242.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which is at the level of architecture philosophy, standards of protocols, structures of interoperability remain hidden and are determined by the very few who actually have a say and a stake in the production and governance of what constitutes it."
+  }
+ },
+ {
+  "at": 243.2,
+  "m": {
+   "event": "transcript.final",
+   "text": "Which is at the level of architectural philosophy, standards of protocols, structures of interoperability, remain hidden and are determined by the very few who actually have a say and stake in the production and governance of what constitutes it.",
+   "start_s": 227.6,
+   "end_s": 242.8
+  },
+  "prism": [
+   0.7895609140396118,
+   0.043158017098903656
+  ],
+  "prism_s": 0.36
+ },
+ {
+  "at": 244.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And that's what"
+  }
+ },
+ {
+  "at": 244.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And that's what I'm kind of right now"
+  }
+ },
+ {
+  "at": 246.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And that's what I'm kind of right now, that"
+  }
+ },
+ {
+  "at": 246.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And that's what I'm kind of right now, that having kind of"
+  }
+ },
+ {
+  "at": 247.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And that's what I'm kind of right now, that having kind of worked hard"
+  }
+ },
+ {
+  "at": 248.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And that's what I'm kind of right now, that having kind of worked hard at thinking about"
+  }
+ },
+ {
+  "at": 248.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And that's what I'm kind of right now, that having kind of worked hard at thinking about how"
+  }
+ },
+ {
+  "at": 249.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And that's what I'm kind of right now, that having kind of worked hard at thinking about how to uncover"
+  }
+ },
+ {
+  "at": 249.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And that's what I'm kind of right now, that having kind of worked hard at thinking about how to uncover the social"
+  }
+ },
+ {
+  "at": 250.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And that's what I'm kind of right now, that having kind of worked hard at thinking about how to uncover the social, the cultural"
+  }
+ },
+ {
+  "at": 251.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And that's what I'm kind of right now, that having kind of worked hard at thinking about how to uncover the social, the cultural, the political"
+  }
+ },
+ {
+  "at": 251.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And that's what I'm kind of right now, that having kind of worked hard at thinking about how to uncover the social, the cultural, the political, and the economi"
+  }
+ },
+ {
+  "at": 252.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And that's what I'm kind of right now, that having kind of worked hard at thinking about how to uncover the social, the cultural, the political, and the economic aspects of"
+  }
+ },
+ {
+  "at": 253.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And that's what I'm kind of right now, that having kind of worked hard at thinking about how to uncover the social, the cultural, the political, and the economic aspects of the internet"
+  }
+ },
+ {
+  "at": 254.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And that's what I'm kind of right now, that having kind of worked hard at thinking about how to uncover the social, the cultural, the political, and the economic aspects of the internet by not looking at"
+  }
+ },
+ {
+  "at": 255.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And that's what I'm kind of right now, that having kind of worked hard at thinking about how to uncover the social, the cultural, the political, and the economic aspects of the internet by not looking at it"
+  }
+ },
+ {
+  "at": 255.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And that's what I'm kind of right now, that having kind of worked hard at thinking about how to uncover the social, the cultural, the political, and the economic aspects of the internet by not looking at it full frontal"
+  }
+ },
+ {
+  "at": 256.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And that's what I'm kind of right now, that having kind of worked hard at thinking about how to uncover the social, the cultural, the political, and the economic aspects of the internet by not looking at it full frontal, but looking at"
+  }
+ },
+ {
+  "at": 257.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And that's what I'm kind of right now, that having kind of worked hard at thinking about how to uncover the social, the cultural, the political, and the economic aspects of the internet by not looking at it full frontal, but looking at it sideways"
+  }
+ },
+ {
+  "at": 257.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And that's what I'm kind of right now, that having kind of worked hard at thinking about how to uncover the social, the cultural, the political, and the economic aspects of the internet by not looking at it full frontal, but looking at it sideways as"
+  }
+ },
+ {
+  "at": 258.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And that's what I'm kind of right now, that having kind of worked hard at thinking about how to uncover the social, the cultural, the political, and the economic aspects of the internet by not looking at it full frontal, but looking at it sideways as something that's in the"
+  }
+ },
+ {
+  "at": 258.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And that's what I'm kind of right now, that having kind of worked hard at thinking about how to uncover the social, the cultural, the political, and the economic aspects of the internet by not looking at it full frontal, but looking at it sideways as something that's in the background"
+  }
+ },
+ {
+  "at": 259.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And that's what I'm kind of right now, that having kind of worked hard at thinking about how to uncover the social, the cultural, the political, and the economic aspects of the internet by not looking at it full frontal, but looking at it sideways as something that's in the background and kind of"
+  }
+ },
+ {
+  "at": 260.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And that's what I'm kind of right now, that having kind of worked hard at thinking about how to uncover the social, the cultural, the political, and the economic aspects of the internet by not looking at it full frontal, but looking at it sideways as something that's in the background and kind of operating"
+  }
+ },
+ {
+  "at": 260.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And that's what I'm kind of right now, that having kind of worked hard at thinking about how to uncover the social, the cultural, the political, and the economic aspects of the internet by not looking at it full frontal, but looking at it sideways as something that's in the background and kind of operating and operationali"
+  }
+ },
+ {
+  "at": 261.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And that's what I'm kind of right now, that having kind of worked hard at thinking about how to uncover the social, the cultural, the political, and the economic aspects of the internet by not looking at it full frontal, but looking at it sideways as something that's in the background and kind of operating and operationalizing different things."
+  }
+ },
+ {
+  "at": 261.9,
+  "m": {
+   "event": "transcript.final",
+   "text": "Right? And that's where I'm kind of right now. That having kind of worked hard at thinking about how to uncover the social, the cultural, the political and the economic aspects of the internet by not looking at it full frontal but looking at it sideways as something that's in the background and kind of operating and operationalizing different things.",
+   "start_s": 242.8,
+   "end_s": 261.3
+  },
+  "prism": [
+   0.6344610452651978,
+   0.023315822705626488
+  ],
+  "prism_s": 0.11
+ },
+ {
+  "at": 262.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Maybe"
+  }
+ },
+ {
+  "at": 263.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Maybe the next"
+  }
+ },
+ {
+  "at": 263.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Maybe the next phase of"
+  }
+ },
+ {
+  "at": 264.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Maybe the next phase of the CI"
+  }
+ },
+ {
+  "at": 265.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Maybe the next phase of the CIA pro"
+  }
+ },
+ {
+  "at": 265.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Maybe the next phase of the CIA project would be to"
+  }
+ },
+ {
+  "at": 266.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Maybe the next phase of the CIA project would be to understand the"
+  }
+ },
+ {
+  "at": 267.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Maybe the next phase of the CIA project would be to understand the multiplicity"
+  }
+ },
+ {
+  "at": 267.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Maybe the next phase of the CIA project would be to understand the multiplicity of the"
+  }
+ },
+ {
+  "at": 268.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Maybe the next phase of the CIA project would be to understand the multiplicity of the internet through"
+  }
+ },
+ {
+  "at": 268.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Maybe the next phase of the CIA project would be to understand the multiplicity of the internet through the digital"
+  }
+ },
+ {
+  "at": 270.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Maybe the next phase of the CIA project would be to understand the multiplicity of the internet through the digital, looking at"
+  }
+ },
+ {
+  "at": 270.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Maybe the next phase of the CIA project would be to understand the multiplicity of the internet through the digital, looking at architecture"
+  }
+ },
+ {
+  "at": 271.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Maybe the next phase of the CIA project would be to understand the multiplicity of the internet through the digital, looking at architecture, met"
+  }
+ },
+ {
+  "at": 272.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Maybe the next phase of the CIA project would be to understand the multiplicity of the internet through the digital, looking at architecture, metaphors and system"
+  }
+ },
+ {
+  "at": 272.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Maybe the next phase of the CIA project would be to understand the multiplicity of the internet through the digital, looking at architecture, metaphors and systems of comput"
+  }
+ },
+ {
+  "at": 273.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Maybe the next phase of the CIA project would be to understand the multiplicity of the internet through the digital, looking at architecture, metaphors and systems of computation"
+  }
+ },
+ {
+  "at": 274.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Maybe the next phase of the CIA project would be to understand the multiplicity of the internet through the digital, looking at architecture, metaphors and systems of computation, which remain"
+  }
+ },
+ {
+  "at": 274.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Maybe the next phase of the CIA project would be to understand the multiplicity of the internet through the digital, looking at architecture, metaphors and systems of computation, which remain as"
+  }
+ },
+ {
+  "at": 275.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Maybe the next phase of the CIA project would be to understand the multiplicity of the internet through the digital, looking at architecture, metaphors and systems of computation, which remain as hidden and"
+  }
+ },
+ {
+  "at": 276.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Maybe the next phase of the CIA project would be to understand the multiplicity of the internet through the digital, looking at architecture, metaphors and systems of computation, which remain as hidden and controlled as the"
+  }
+ },
+ {
+  "at": 276.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Maybe the next phase of the CIA project would be to understand the multiplicity of the internet through the digital, looking at architecture, metaphors and systems of computation, which remain as hidden and controlled as the bodies and co"
+  }
+ },
+ {
+  "at": 277.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Maybe the next phase of the CIA project would be to understand the multiplicity of the internet through the digital, looking at architecture, metaphors and systems of computation, which remain as hidden and controlled as the bodies and collectives that"
+  }
+ },
+ {
+  "at": 277.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Maybe the next phase of the CIA project would be to understand the multiplicity of the internet through the digital, looking at architecture, metaphors and systems of computation, which remain as hidden and controlled as the bodies and collectives that we were seeking"
+  }
+ },
+ {
+  "at": 278.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Maybe the next phase of the CIA project would be to understand the multiplicity of the internet through the digital, looking at architecture, metaphors and systems of computation, which remain as hidden and controlled as the bodies and collectives that we were seeking to unpublish."
+  }
+ },
+ {
+  "at": 278.7,
+  "m": {
+   "event": "transcript.final",
+   "text": "Maybe the next phase of the CIS law project would be to understand the multiplicity of the internet through the digital. Looking at architecture, metaphors, and systems of computation, which remain as hidden and controlled as the bodies and collectives that we were seeking to uncover.",
+   "start_s": 261.2,
+   "end_s": 278.4
+  },
+  "prism": [
+   0.9189988970756531,
+   0.02602727897465229
+  ],
+  "prism_s": 0.2
+ },
+ {
+  "at": 279.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And maybe this is"
+  }
+ },
+ {
+  "at": 280.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And maybe this is where I should stop now"
+  }
+ },
+ {
+  "at": 281.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And maybe this is where I should stop now and maybe even"
+  }
+ },
+ {
+  "at": 281.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And maybe this is where I should stop now and maybe even have a conversation"
+  }
+ },
+ {
+  "at": 282.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And maybe this is where I should stop now and maybe even have a conversation around it"
+  }
+ },
+ {
+  "at": 282.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And maybe this is where I should stop now and maybe even have a conversation around it."
+  }
+ },
+ {
+  "at": 283.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And maybe this is where I should stop now and maybe even have a conversation around it. Triangula"
+  }
+ },
+ {
+  "at": 284.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And maybe this is where I should stop now and maybe even have a conversation around it. Triangulating our online"
+  }
+ },
+ {
+  "at": 284.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And maybe this is where I should stop now and maybe even have a conversation around it. Triangulating our online practices across"
+  }
+ },
+ {
+  "at": 285.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And maybe this is where I should stop now and maybe even have a conversation around it. Triangulating our online practices across these three"
+  }
+ },
+ {
+  "at": 286.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And maybe this is where I should stop now and maybe even have a conversation around it. Triangulating our online practices across these three touchstones"
+  }
+ },
+ {
+  "at": 286.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And maybe this is where I should stop now and maybe even have a conversation around it. Triangulating our online practices across these three touchstones, right? So"
+  }
+ },
+ {
+  "at": 287.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And maybe this is where I should stop now and maybe even have a conversation around it. Triangulating our online practices across these three touchstones, right? So on the"
+  }
+ },
+ {
+  "at": 288.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And maybe this is where I should stop now and maybe even have a conversation around it. Triangulating our online practices across these three touchstones, right? So on the user"
+  }
+ },
+ {
+  "at": 288.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And maybe this is where I should stop now and maybe even have a conversation around it. Triangulating our online practices across these three touchstones, right? So on the user and the"
+  }
+ },
+ {
+  "at": 289.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And maybe this is where I should stop now and maybe even have a conversation around it. Triangulating our online practices across these three touchstones, right? So on the user and the intersections of"
+  }
+ },
+ {
+  "at": 290.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And maybe this is where I should stop now and maybe even have a conversation around it. Triangulating our online practices across these three touchstones, right? So on the user and the intersections of social"
+  }
+ },
+ {
+  "at": 290.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And maybe this is where I should stop now and maybe even have a conversation around it. Triangulating our online practices across these three touchstones, right? So on the user and the intersections of social, cultural, political"
+  }
+ },
+ {
+  "at": 291.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And maybe this is where I should stop now and maybe even have a conversation around it. Triangulating our online practices across these three touchstones, right? So on the user and the intersections of social, cultural, political processes"
+  }
+ },
+ {
+  "at": 291.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And maybe this is where I should stop now and maybe even have a conversation around it. Triangulating our online practices across these three touchstones, right? So on the user and the intersections of social, cultural, political processes that the body of the"
+  }
+ },
+ {
+  "at": 292.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And maybe this is where I should stop now and maybe even have a conversation around it. Triangulating our online practices across these three touchstones, right? So on the user and the intersections of social, cultural, political processes that the body of the user"
+  }
+ },
+ {
+  "at": 293.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And maybe this is where I should stop now and maybe even have a conversation around it. Triangulating our online practices across these three touchstones, right? So on the user and the intersections of social, cultural, political processes that the body of the user manifests"
+  }
+ },
+ {
+  "at": 294.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And maybe this is where I should stop now and maybe even have a conversation around it. Triangulating our online practices across these three touchstones, right? So on the user and the intersections of social, cultural, political processes that the body of the user manifests, the internet"
+  }
+ },
+ {
+  "at": 295.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And maybe this is where I should stop now and maybe even have a conversation around it. Triangulating our online practices across these three touchstones, right? So on the user and the intersections of social, cultural, political processes that the body of the user manifests, the internet, is this structure"
+  }
+ },
+ {
+  "at": 296.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And maybe this is where I should stop now and maybe even have a conversation around it. Triangulating our online practices across these three touchstones, right? So on the user and the intersections of social, cultural, political processes that the body of the user manifests, the internet, is this structure of regulation"
+  }
+ },
+ {
+  "at": 297.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And maybe this is where I should stop now and maybe even have a conversation around it. Triangulating our online practices across these three touchstones, right? So on the user and the intersections of social, cultural, political processes that the body of the user manifests, the internet, is this structure of regulation, governance."
+  }
+ },
+ {
+  "at": 297.4,
+  "m": {
+   "event": "transcript.final",
+   "text": "And maybe this is where I shall stop now and maybe we can have a conversation around it. triangulating our online practices across these three touchstones, right? So, on the user and the intersections of social, cultural, political processes that the body of the user manifests. The internet as this structure of regulation, governance,",
+   "start_s": 278.4,
+   "end_s": 296.9
+  },
+  "prism": [
+   0.7566140294075012,
+   0.026556963101029396
+  ],
+  "prism_s": 0.13
+ },
+ {
+  "at": 298.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Distribution"
+  }
+ },
+ {
+  "at": 298.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Distribution access"
+  }
+ },
+ {
+  "at": 299.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Distribution access and penetration"
+  }
+ },
+ {
+  "at": 300.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Distribution access and penetration of technolo"
+  }
+ },
+ {
+  "at": 300.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Distribution access and penetration of technologies"
+  }
+ },
+ {
+  "at": 300.9,
+  "m": {
+   "event": "transcript.final",
+   "text": "Distribution, access and penetration of technologies.",
+   "start_s": 296.8,
+   "end_s": 300.8
+  },
+  "prism": [
+   0.9089739322662354,
+   0.054437004029750824
+  ],
+  "prism_s": 0.12
+ },
+ {
+  "at": 302.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "um and and"
+  }
+ },
+ {
+  "at": 303.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "um and and the digital"
+  }
+ },
+ {
+  "at": 304.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "um and and the digital, which is the"
+  }
+ },
+ {
+  "at": 304.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "um and and the digital, which is the code"
+  }
+ },
+ {
+  "at": 305.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "um and and the digital, which is the code, the protocol, the"
+  }
+ },
+ {
+  "at": 306.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "um and and the digital, which is the code, the protocol, the algorithm"
+  }
+ },
+ {
+  "at": 306.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "um and and the digital, which is the code, the protocol, the algorithm, and the co"
+  }
+ },
+ {
+  "at": 307.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "um and and the digital, which is the code, the protocol, the algorithm, and the core"
+  }
+ },
+ {
+  "at": 307.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "um and and the digital, which is the code, the protocol, the algorithm, and the core relational comp"
+  }
+ },
+ {
+  "at": 308.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "um and and the digital, which is the code, the protocol, the algorithm, and the core relational computational power"
+  }
+ },
+ {
+  "at": 309.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "um and and the digital, which is the code, the protocol, the algorithm, and the core relational computational power that"
+  }
+ },
+ {
+  "at": 310.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "um and and the digital, which is the code, the protocol, the algorithm, and the core relational computational power that determines what the act"
+  }
+ },
+ {
+  "at": 311.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "um and and the digital, which is the code, the protocol, the algorithm, and the core relational computational power that determines what the actual mechanic"
+  }
+ },
+ {
+  "at": 311.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "um and and the digital, which is the code, the protocol, the algorithm, and the core relational computational power that determines what the actual mechanics"
+  }
+ },
+ {
+  "at": 312.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "um and and the digital, which is the code, the protocol, the algorithm, and the core relational computational power that determines what the actual mechanics of our interface"
+  }
+ },
+ {
+  "at": 313.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "um and and the digital, which is the code, the protocol, the algorithm, and the core relational computational power that determines what the actual mechanics of our interface interactions"
+  }
+ },
+ {
+  "at": 313.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "um and and the digital, which is the code, the protocol, the algorithm, and the core relational computational power that determines what the actual mechanics of our interface interactions are going to be"
+  }
+ },
+ {
+  "at": 314.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "um and and the digital, which is the code, the protocol, the algorithm, and the core relational computational power that determines what the actual mechanics of our interface interactions are going to be."
+  }
+ },
+ {
+  "at": 314.3,
+  "m": {
+   "event": "transcript.final",
+   "text": "um, and and the digital, which is the code, the protocol, the algorithm, and the correlational computational power, are that determines what the actual mechanics of our interface interactions are going to be.",
+   "start_s": 300.8,
+   "end_s": 314.0
+  },
+  "prism": [
+   0.9092424511909485,
+   0.030416661873459816
+  ],
+  "prism_s": 0.13
+ },
+ {
+  "at": 315.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And I'm suggesting"
+  }
+ },
+ {
+  "at": 315.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And I'm suggesting then that"
+  }
+ },
+ {
+  "at": 316.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And I'm suggesting then that."
+  }
+ },
+ {
+  "at": 316.2,
+  "m": {
+   "event": "transcript.final",
+   "text": "And I'm suggesting then that, you know.",
+   "start_s": 313.7,
+   "end_s": 316.0
+  },
+  "prism": [
+   0.04798144847154617,
+   0.08919766545295715
+  ],
+  "prism_s": 0.12
+ },
+ {
+  "at": 316.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In order"
+  }
+ },
+ {
+  "at": 317.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In order to tell"
+  }
+ },
+ {
+  "at": 317.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In order to tell the stories and the histories"
+  }
+ },
+ {
+  "at": 318.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In order to tell the stories and the histories of the internet"
+  }
+ },
+ {
+  "at": 319.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In order to tell the stories and the histories of the internet."
+  }
+ },
+ {
+  "at": 319.3,
+  "m": {
+   "event": "transcript.final",
+   "text": "In order to tell the stories and the histories of the internet.",
+   "start_s": 316.0,
+   "end_s": 319.1
+  },
+  "prism": [
+   0.6247667074203491,
+   0.03426818177103996
+  ],
+  "prism_s": 0.1
+ },
+ {
+  "at": 320.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Need to be scheduled"
+  }
+ },
+ {
+  "at": 321.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Need to be scheduled across"
+  }
+ },
+ {
+  "at": 321.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Need to be scheduled across these points"
+  }
+ },
+ {
+  "at": 322.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Need to be scheduled across these points. We need to"
+  }
+ },
+ {
+  "at": 323.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Need to be scheduled across these points. We need to wean them together"
+  }
+ },
+ {
+  "at": 323.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Need to be scheduled across these points. We need to wean them together to form"
+  }
+ },
+ {
+  "at": 324.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Need to be scheduled across these points. We need to wean them together to form a tapestry of"
+  }
+ },
+ {
+  "at": 325.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Need to be scheduled across these points. We need to wean them together to form a tapestry of approaches"
+  }
+ },
+ {
+  "at": 326.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Need to be scheduled across these points. We need to wean them together to form a tapestry of approaches which looks at the"
+  }
+ },
+ {
+  "at": 326.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Need to be scheduled across these points. We need to wean them together to form a tapestry of approaches which looks at the internet as"
+  }
+ },
+ {
+  "at": 327.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Need to be scheduled across these points. We need to wean them together to form a tapestry of approaches which looks at the internet as this opa"
+  }
+ },
+ {
+  "at": 328.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Need to be scheduled across these points. We need to wean them together to form a tapestry of approaches which looks at the internet as this opaque thing"
+  }
+ },
+ {
+  "at": 329.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Need to be scheduled across these points. We need to wean them together to form a tapestry of approaches which looks at the internet as this opaque thing, which is con"
+  }
+ },
+ {
+  "at": 329.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Need to be scheduled across these points. We need to wean them together to form a tapestry of approaches which looks at the internet as this opaque thing, which is constantly"
+  }
+ },
+ {
+  "at": 330.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Need to be scheduled across these points. We need to wean them together to form a tapestry of approaches which looks at the internet as this opaque thing, which is constantly hiding"
+  }
+ },
+ {
+  "at": 330.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Need to be scheduled across these points. We need to wean them together to form a tapestry of approaches which looks at the internet as this opaque thing, which is constantly hiding. But it's not"
+  }
+ },
+ {
+  "at": 331.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Need to be scheduled across these points. We need to wean them together to form a tapestry of approaches which looks at the internet as this opaque thing, which is constantly hiding. But it's not merely hiding"
+  }
+ },
+ {
+  "at": 332.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Need to be scheduled across these points. We need to wean them together to form a tapestry of approaches which looks at the internet as this opaque thing, which is constantly hiding. But it's not merely hiding who we are and what we"
+  }
+ },
+ {
+  "at": 333.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Need to be scheduled across these points. We need to wean them together to form a tapestry of approaches which looks at the internet as this opaque thing, which is constantly hiding. But it's not merely hiding who we are and what we do on it"
+  }
+ },
+ {
+  "at": 334.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Need to be scheduled across these points. We need to wean them together to form a tapestry of approaches which looks at the internet as this opaque thing, which is constantly hiding. But it's not merely hiding who we are and what we do on it, but it's"
+  }
+ },
+ {
+  "at": 334.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Need to be scheduled across these points. We need to wean them together to form a tapestry of approaches which looks at the internet as this opaque thing, which is constantly hiding. But it's not merely hiding who we are and what we do on it, but it's also hiding"
+  }
+ },
+ {
+  "at": 335.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Need to be scheduled across these points. We need to wean them together to form a tapestry of approaches which looks at the internet as this opaque thing, which is constantly hiding. But it's not merely hiding who we are and what we do on it, but it's also hiding what it is"
+  }
+ },
+ {
+  "at": 335.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Need to be scheduled across these points. We need to wean them together to form a tapestry of approaches which looks at the internet as this opaque thing, which is constantly hiding. But it's not merely hiding who we are and what we do on it, but it's also hiding what it is and what"
+  }
+ },
+ {
+  "at": 336.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Need to be scheduled across these points. We need to wean them together to form a tapestry of approaches which looks at the internet as this opaque thing, which is constantly hiding. But it's not merely hiding who we are and what we do on it, but it's also hiding what it is and what it does"
+  }
+ },
+ {
+  "at": 337.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Need to be scheduled across these points. We need to wean them together to form a tapestry of approaches which looks at the internet as this opaque thing, which is constantly hiding. But it's not merely hiding who we are and what we do on it, but it's also hiding what it is and what it does in the in the"
+  }
+ },
+ {
+  "at": 337.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Need to be scheduled across these points. We need to wean them together to form a tapestry of approaches which looks at the internet as this opaque thing, which is constantly hiding. But it's not merely hiding who we are and what we do on it, but it's also hiding what it is and what it does in the in the in the nineties."
+  }
+ },
+ {
+  "at": 337.8,
+  "m": {
+   "event": "transcript.final",
+   "text": "Which need to be sketched across these points. We need to weave them together to form a tapestry of approaches, which looks at the internet as this opaque thing, which is constantly hiding. But it's not merely hiding who we are and what we do on it, but it's also hiding what it is and what it does in the in the in the dynamic.",
+   "start_s": 319.1,
+   "end_s": 337.4
+  },
+  "prism": [
+   0.736713707447052,
+   0.03217855095863342
+  ],
+  "prism_s": 0.11
+ },
+ {
+  "at": 339.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Interplay in relation"
+  }
+ },
+ {
+  "at": 340.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Interplay in relationships between"
+  }
+ }
+]

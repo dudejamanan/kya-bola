@@ -1,0 +1,3873 @@
+[
+ {
+  "at": 1.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Give it away to public"
+  }
+ },
+ {
+  "at": 1.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Give it away to public causes"
+  }
+ },
+ {
+  "at": 2.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Give it away to public causes."
+  }
+ },
+ {
+  "at": 2.4,
+  "m": {
+   "event": "transcript.final",
+   "text": "To public causes.",
+   "start_s": 0.148,
+   "end_s": 2.2
+  },
+  "prism": [
+   0.1251530647277832,
+   0.05525924637913704
+  ],
+  "prism_s": 0.12
+ },
+ {
+  "at": 2.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That's"
+  }
+ },
+ {
+  "at": 3.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That's a good idea"
+  }
+ },
+ {
+  "at": 4.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That's a good idea. So"
+  }
+ },
+ {
+  "at": 4.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That's a good idea. So accumulation"
+  }
+ },
+ {
+  "at": 6.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That's a good idea. So accumulation is"
+  }
+ },
+ {
+  "at": 6.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That's a good idea. So accumulation is is is"
+  }
+ },
+ {
+  "at": 7.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That's a good idea. So accumulation is is is inevitable"
+  }
+ },
+ {
+  "at": 8.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That's a good idea. So accumulation is is is inevitable, but accumulation"
+  }
+ },
+ {
+  "at": 9.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That's a good idea. So accumulation is is is inevitable, but accumulation not"
+  }
+ },
+ {
+  "at": 10.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That's a good idea. So accumulation is is is inevitable, but accumulation not should not result"
+  }
+ },
+ {
+  "at": 10.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That's a good idea. So accumulation is is is inevitable, but accumulation not should not result in"
+  }
+ },
+ {
+  "at": 11.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That's a good idea. So accumulation is is is inevitable, but accumulation not should not result in inheritance"
+  }
+ },
+ {
+  "at": 12.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That's a good idea. So accumulation is is is inevitable, but accumulation not should not result in inheritance, but it should"
+  }
+ },
+ {
+  "at": 13.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That's a good idea. So accumulation is is is inevitable, but accumulation not should not result in inheritance, but it should result in"
+  }
+ },
+ {
+  "at": 13.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That's a good idea. So accumulation is is is inevitable, but accumulation not should not result in inheritance, but it should result in giving a weight"
+  }
+ },
+ {
+  "at": 14.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That's a good idea. So accumulation is is is inevitable, but accumulation not should not result in inheritance, but it should result in giving a weight of public"
+  }
+ },
+ {
+  "at": 15.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That's a good idea. So accumulation is is is inevitable, but accumulation not should not result in inheritance, but it should result in giving a weight of public causes."
+  }
+ },
+ {
+  "at": 15.3,
+  "m": {
+   "event": "transcript.final",
+   "text": "That's a good idea. So accumulation is is is inevitable, but accumulation not should not result in inheritance, but it should result in giving away to public causes.",
+   "start_s": 2.2,
+   "end_s": 15.0
+  },
+  "prism": [
+   0.6506718993186951,
+   0.03277594968676567
+  ],
+  "prism_s": 0.16
+ },
+ {
+  "at": 17.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The third important point"
+  }
+ },
+ {
+  "at": 17.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The third important point which"
+  }
+ },
+ {
+  "at": 18.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The third important point which people tend to"
+  }
+ },
+ {
+  "at": 18.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The third important point which people tend to forget"
+  }
+ },
+ {
+  "at": 19.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The third important point which people tend to forget."
+  }
+ },
+ {
+  "at": 19.2,
+  "m": {
+   "event": "transcript.final",
+   "text": "The 3rd important point which people tend to forget.",
+   "start_s": 15.316,
+   "end_s": 19.1
+  },
+  "prism": [
+   0.5631518363952637,
+   0.34872138500213623
+  ],
+  "prism_s": 0.12
+ },
+ {
+  "at": 21.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "He says that"
+  }
+ },
+ {
+  "at": 21.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "He says that the same"
+  }
+ },
+ {
+  "at": 22.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "He says that the same talent"
+  }
+ },
+ {
+  "at": 22.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "He says that the same talent."
+  }
+ },
+ {
+  "at": 22.8,
+  "m": {
+   "event": "transcript.final",
+   "text": "Is he says that the same talent.",
+   "start_s": 19.22,
+   "end_s": 22.6
+  },
+  "prism": [
+   0.12114657461643219,
+   0.06884180754423141
+  ],
+  "prism_s": 0.12
+ },
+ {
+  "at": 24.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That the capitali"
+  }
+ },
+ {
+  "at": 25.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That the capitalist"
+  }
+ },
+ {
+  "at": 25.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That the capitalist used to produ"
+  }
+ },
+ {
+  "at": 26.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That the capitalist used to produce"
+  }
+ },
+ {
+  "at": 27.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That the capitalist used to produce wealth"
+  }
+ },
+ {
+  "at": 28.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That the capitalist used to produce wealth is the same"
+  }
+ },
+ {
+  "at": 28.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That the capitalist used to produce wealth is the same talent that"
+  }
+ },
+ {
+  "at": 29.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That the capitalist used to produce wealth is the same talent that must be"
+  }
+ },
+ {
+  "at": 29.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That the capitalist used to produce wealth is the same talent that must be leveraged"
+  }
+ },
+ {
+  "at": 30.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That the capitalist used to produce wealth is the same talent that must be leveraged."
+  }
+ },
+ {
+  "at": 30.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "That the capitalist used to produce wealth is the same talent that must be leveraged.",
+   "start_s": 22.6,
+   "end_s": 29.9
+  },
+  "prism": [
+   0.5504817962646484,
+   0.039990585297346115
+  ],
+  "prism_s": 0.11
+ },
+ {
+  "at": 31.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To manage"
+  }
+ },
+ {
+  "at": 31.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To manage the wealth"
+  }
+ },
+ {
+  "at": 32.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To manage the wealth of philanthro"
+  }
+ },
+ {
+  "at": 33.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To manage the wealth of philanthropy. So"
+  }
+ },
+ {
+  "at": 33.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To manage the wealth of philanthropy. So so"
+  }
+ },
+ {
+  "at": 34.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To manage the wealth of philanthropy. So so the same skill"
+  }
+ },
+ {
+  "at": 35.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To manage the wealth of philanthropy. So so the same skills that you have"
+  }
+ },
+ {
+  "at": 35.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To manage the wealth of philanthropy. So so the same skills that you have when you run"
+  }
+ },
+ {
+  "at": 36.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To manage the wealth of philanthropy. So so the same skills that you have when you run your company"
+  }
+ },
+ {
+  "at": 37.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To manage the wealth of philanthropy. So so the same skills that you have when you run your company must now be"
+  }
+ },
+ {
+  "at": 38.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To manage the wealth of philanthropy. So so the same skills that you have when you run your company must now be used when"
+  }
+ },
+ {
+  "at": 38.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To manage the wealth of philanthropy. So so the same skills that you have when you run your company must now be used when you run"
+  }
+ },
+ {
+  "at": 39.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To manage the wealth of philanthropy. So so the same skills that you have when you run your company must now be used when you run your"
+  }
+ },
+ {
+  "at": 40.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To manage the wealth of philanthropy. So so the same skills that you have when you run your company must now be used when you run your philanthropy"
+  }
+ },
+ {
+  "at": 40.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To manage the wealth of philanthropy. So so the same skills that you have when you run your company must now be used when you run your philanthropy organization"
+  }
+ },
+ {
+  "at": 41.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To manage the wealth of philanthropy. So so the same skills that you have when you run your company must now be used when you run your philanthropy organization."
+  }
+ },
+ {
+  "at": 41.3,
+  "m": {
+   "event": "transcript.final",
+   "text": "To manage the wealth of philanthropy. So, so the same skills that you have when you run your company must now be used when you run your philanthropy organization.",
+   "start_s": 29.9,
+   "end_s": 41.1
+  },
+  "prism": [
+   0.915931761264801,
+   0.03327565640211105
+  ],
+  "prism_s": 0.11
+ },
+ {
+  "at": 42.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because you have"
+  }
+ },
+ {
+  "at": 43.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because you have the skills"
+  }
+ },
+ {
+  "at": 44.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because you have the skills and and it is"
+  }
+ },
+ {
+  "at": 45.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because you have the skills and and it is those skills which"
+  }
+ },
+ {
+  "at": 45.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because you have the skills and and it is those skills which produce your weal"
+  }
+ },
+ {
+  "at": 46.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because you have the skills and and it is those skills which produce your wealth and those skills"
+  }
+ },
+ {
+  "at": 46.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because you have the skills and and it is those skills which produce your wealth and those skills which will allow you"
+  }
+ },
+ {
+  "at": 47.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because you have the skills and and it is those skills which produce your wealth and those skills which will allow you to"
+  }
+ },
+ {
+  "at": 48.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because you have the skills and and it is those skills which produce your wealth and those skills which will allow you to deploy that"
+  }
+ },
+ {
+  "at": 48.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because you have the skills and and it is those skills which produce your wealth and those skills which will allow you to deploy that wealth so that you"
+  }
+ },
+ {
+  "at": 49.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because you have the skills and and it is those skills which produce your wealth and those skills which will allow you to deploy that wealth so that you get a good re"
+  }
+ },
+ {
+  "at": 50.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because you have the skills and and it is those skills which produce your wealth and those skills which will allow you to deploy that wealth so that you get a good return"
+  }
+ },
+ {
+  "at": 50.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because you have the skills and and it is those skills which produce your wealth and those skills which will allow you to deploy that wealth so that you get a good return on"
+  }
+ },
+ {
+  "at": 51.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because you have the skills and and it is those skills which produce your wealth and those skills which will allow you to deploy that wealth so that you get a good return on uh."
+  }
+ },
+ {
+  "at": 51.5,
+  "m": {
+   "event": "transcript.final",
+   "text": "Because you have the skills and and it is those skills which produced your wealth and those skills which will allow you to deploy that wealth so that you get a good return on uh.",
+   "start_s": 41.3,
+   "end_s": 51.2
+  },
+  "prism": [
+   0.8174094557762146,
+   0.03249678760766983
+  ],
+  "prism_s": 0.13
+ },
+ {
+  "at": 52.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that you get the out"
+  }
+ },
+ {
+  "at": 53.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that you get the outcomes that you want"
+  }
+ },
+ {
+  "at": 53.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that you get the outcomes that you want because you have"
+  }
+ },
+ {
+  "at": 54.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that you get the outcomes that you want because you have a special"
+  }
+ },
+ {
+  "at": 55.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that you get the outcomes that you want because you have a special skill"
+  }
+ },
+ {
+  "at": 55.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that you get the outcomes that you want because you have a special skill. The phi"
+  }
+ },
+ {
+  "at": 56.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that you get the outcomes that you want because you have a special skill. The philanthropist has"
+  }
+ },
+ {
+  "at": 57.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that you get the outcomes that you want because you have a special skill. The philanthropist has a special skill"
+  }
+ },
+ {
+  "at": 57.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that you get the outcomes that you want because you have a special skill. The philanthropist has a special skill."
+  }
+ },
+ {
+  "at": 57.5,
+  "m": {
+   "event": "transcript.final",
+   "text": "So that you get the outcomes that you want because you have a special skill. The philanthropist has a special skill.",
+   "start_s": 51.2,
+   "end_s": 57.3
+  },
+  "prism": [
+   0.32182538509368896,
+   0.03786656633019447
+  ],
+  "prism_s": 0.09
+ },
+ {
+  "at": 60.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It says"
+  }
+ },
+ {
+  "at": 61.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It says, and there are a lot of"
+  }
+ },
+ {
+  "at": 61.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It says, and there are a lot of philanthropists"
+  }
+ },
+ {
+  "at": 62.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It says, and there are a lot of philanthropists who were not giving"
+  }
+ },
+ {
+  "at": 63.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It says, and there are a lot of philanthropists who were not giving away money"
+  }
+ },
+ {
+  "at": 63.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It says, and there are a lot of philanthropists who were not giving away money, so he actually make"
+  }
+ },
+ {
+  "at": 64.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It says, and there are a lot of philanthropists who were not giving away money, so he actually makes a very"
+  }
+ },
+ {
+  "at": 65.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It says, and there are a lot of philanthropists who were not giving away money, so he actually makes a very strong"
+  }
+ },
+ {
+  "at": 65.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It says, and there are a lot of philanthropists who were not giving away money, so he actually makes a very strong point"
+  }
+ },
+ {
+  "at": 66.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It says, and there are a lot of philanthropists who were not giving away money, so he actually makes a very strong point. He says,"
+  }
+ },
+ {
+  "at": 67.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It says, and there are a lot of philanthropists who were not giving away money, so he actually makes a very strong point. He says, men who do not"
+  }
+ },
+ {
+  "at": 67.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It says, and there are a lot of philanthropists who were not giving away money, so he actually makes a very strong point. He says, men who do not give it away"
+  }
+ },
+ {
+  "at": 68.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It says, and there are a lot of philanthropists who were not giving away money, so he actually makes a very strong point. He says, men who do not give it away will die"
+  }
+ },
+ {
+  "at": 68.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It says, and there are a lot of philanthropists who were not giving away money, so he actually makes a very strong point. He says, men who do not give it away will die a selfish"
+  }
+ },
+ {
+  "at": 69.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It says, and there are a lot of philanthropists who were not giving away money, so he actually makes a very strong point. He says, men who do not give it away will die a selfish millionaire"
+  }
+ },
+ {
+  "at": 70.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It says, and there are a lot of philanthropists who were not giving away money, so he actually makes a very strong point. He says, men who do not give it away will die a selfish millionaire's unworthy life"
+  }
+ },
+ {
+  "at": 71.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It says, and there are a lot of philanthropists who were not giving away money, so he actually makes a very strong point. He says, men who do not give it away will die a selfish millionaire's unworthy life."
+  }
+ },
+ {
+  "at": 71.7,
+  "m": {
+   "event": "transcript.final",
+   "text": "He says, and there are a lot of philanthropists who are not giving away money. So he actually makes a very strong point. He says, men who do not give it away will die a selfish millionaire's unworthy life. They",
+   "start_s": 58.42,
+   "end_s": 71.2
+  },
+  "prism": [
+   0.6531994938850403,
+   0.03683491423726082
+  ],
+  "prism_s": 0.21
+ },
+ {
+  "at": 72.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "They will"
+  }
+ },
+ {
+  "at": 72.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "They will die."
+  }
+ },
+ {
+  "at": 72.6,
+  "m": {
+   "event": "transcript.final",
+   "text": "They will die.",
+   "start_s": 70.9,
+   "end_s": 72.5
+  },
+  "prism": [
+   0.12544532120227814,
+   0.054658133536577225
+  ],
+  "prism_s": 0.12
+ },
+ {
+  "at": 73.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Unwept."
+  }
+ },
+ {
+  "at": 74.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "Unwept.",
+   "start_s": 72.5,
+   "end_s": 73.8
+  },
+  "prism": [
+   0.22494737803936005,
+   0.0798598974943161
+  ],
+  "prism_s": 0.09
+ },
+ {
+  "at": 75.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "On some."
+  }
+ },
+ {
+  "at": 75.3,
+  "m": {
+   "event": "transcript.final",
+   "text": "Unsum.",
+   "start_s": 73.8,
+   "end_s": 75.2
+  },
+  "prism": [
+   0.10868018120527267,
+   0.09376094490289688
+  ],
+  "prism_s": 0.13
+ },
+ {
+  "at": 76.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Unhono"
+  }
+ },
+ {
+  "at": 76.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Unhonored."
+  }
+ },
+ {
+  "at": 76.8,
+  "m": {
+   "event": "transcript.final",
+   "text": "Unhonored.",
+   "start_s": 75.2,
+   "end_s": 76.7
+  },
+  "prism": [
+   0.05336400493979454,
+   0.12919573485851288
+  ],
+  "prism_s": 0.12
+ },
+ {
+  "at": 78.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "A man who"
+  }
+ },
+ {
+  "at": 78.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "A man who dies rich"
+  }
+ },
+ {
+  "at": 80.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "A man who dies rich, die"
+  }
+ },
+ {
+  "at": 80.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "A man who dies rich, dies disgrace"
+  }
+ },
+ {
+  "at": 81.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "A man who dies rich, dies disgraced. I want"
+  }
+ },
+ {
+  "at": 81.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "A man who dies rich, dies disgraced. I want you to think about"
+  }
+ },
+ {
+  "at": 82.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "A man who dies rich, dies disgraced. I want you to think about this"
+  }
+ },
+ {
+  "at": 83.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "A man who dies rich, dies disgraced. I want you to think about this because"
+  }
+ },
+ {
+  "at": 83.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "A man who dies rich, dies disgraced. I want you to think about this because look at all the"
+  }
+ },
+ {
+  "at": 84.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "A man who dies rich, dies disgraced. I want you to think about this because look at all the millionaires"
+  }
+ },
+ {
+  "at": 85.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "A man who dies rich, dies disgraced. I want you to think about this because look at all the millionaires in our country"
+  }
+ },
+ {
+  "at": 85.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "A man who dies rich, dies disgraced. I want you to think about this because look at all the millionaires in our country, all the billion"
+  }
+ },
+ {
+  "at": 86.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "A man who dies rich, dies disgraced. I want you to think about this because look at all the millionaires in our country, all the billionaires. Remember"
+  }
+ },
+ {
+  "at": 87.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "A man who dies rich, dies disgraced. I want you to think about this because look at all the millionaires in our country, all the billionaires. Remember the number"
+  }
+ },
+ {
+  "at": 87.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "A man who dies rich, dies disgraced. I want you to think about this because look at all the millionaires in our country, all the billionaires. Remember the number of billionaires"
+  }
+ },
+ {
+  "at": 88.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "A man who dies rich, dies disgraced. I want you to think about this because look at all the millionaires in our country, all the billionaires. Remember the number of billionaires went from"
+  }
+ },
+ {
+  "at": 90.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "A man who dies rich, dies disgraced. I want you to think about this because look at all the millionaires in our country, all the billionaires. Remember the number of billionaires went from went up"
+  }
+ },
+ {
+  "at": 90.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "A man who dies rich, dies disgraced. I want you to think about this because look at all the millionaires in our country, all the billionaires. Remember the number of billionaires went from went up by thirty"
+  }
+ },
+ {
+  "at": 91.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "A man who dies rich, dies disgraced. I want you to think about this because look at all the millionaires in our country, all the billionaires. Remember the number of billionaires went from went up by thirty four last year"
+  }
+ },
+ {
+  "at": 92.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "A man who dies rich, dies disgraced. I want you to think about this because look at all the millionaires in our country, all the billionaires. Remember the number of billionaires went from went up by thirty four last year to one thirty eight"
+  }
+ },
+ {
+  "at": 93.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "A man who dies rich, dies disgraced. I want you to think about this because look at all the millionaires in our country, all the billionaires. Remember the number of billionaires went from went up by thirty four last year to one thirty eight and one of them"
+  }
+ },
+ {
+  "at": 94.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "A man who dies rich, dies disgraced. I want you to think about this because look at all the millionaires in our country, all the billionaires. Remember the number of billionaires went from went up by thirty four last year to one thirty eight and one of them is now"
+  }
+ },
+ {
+  "at": 95.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "A man who dies rich, dies disgraced. I want you to think about this because look at all the millionaires in our country, all the billionaires. Remember the number of billionaires went from went up by thirty four last year to one thirty eight and one of them is now uh"
+  }
+ },
+ {
+  "at": 95.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "A man who dies rich, dies disgraced. I want you to think about this because look at all the millionaires in our country, all the billionaires. Remember the number of billionaires went from went up by thirty four last year to one thirty eight and one of them is now uh the six richest."
+  }
+ },
+ {
+  "at": 95.8,
+  "m": {
+   "event": "transcript.final",
+   "text": "A man who dies rich, dies disgraced. I want you to think about this. Because look at all the millionaires in our country, all the billionaires. Remember the number of billionaires went from from went up by 34 last year to 138 and one of them is now the 6th richest man.",
+   "start_s": 76.7,
+   "end_s": 95.3
+  },
+  "prism": [
+   0.650522768497467,
+   0.07673242688179016
+  ],
+  "prism_s": 0.13
+ },
+ {
+  "at": 96.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In the world"
+  }
+ },
+ {
+  "at": 96.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In the world."
+  }
+ },
+ {
+  "at": 96.8,
+  "m": {
+   "event": "transcript.final",
+   "text": "Man in the world.",
+   "start_s": 95.2,
+   "end_s": 96.6
+  },
+  "prism": [
+   0.10001897066831589,
+   0.057604171335697174
+  ],
+  "prism_s": 0.14
+ },
+ {
+  "at": 97.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I think"
+  }
+ },
+ {
+  "at": 99.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I think Andrew Carnick"
+  }
+ },
+ {
+  "at": 99.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I think Andrew Carnick is costful or we"
+  }
+ },
+ {
+  "at": 100.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I think Andrew Carnick is costful or wealth in a sense speaks"
+  }
+ },
+ {
+  "at": 101.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I think Andrew Carnick is costful or wealth in a sense speaks to the"
+  }
+ },
+ {
+  "at": 101.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I think Andrew Carnick is costful or wealth in a sense speaks to the billionaires"
+  }
+ },
+ {
+  "at": 102.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I think Andrew Carnick is costful or wealth in a sense speaks to the billionaires in our country."
+  }
+ },
+ {
+  "at": 102.6,
+  "m": {
+   "event": "transcript.final",
+   "text": "I think Andrew Carnegie's Gospel of Wealth in a sense speaks to the billionaires in our country.",
+   "start_s": 96.884,
+   "end_s": 102.4
+  },
+  "prism": [
+   0.9314927458763123,
+   0.03900337219238281
+  ],
+  "prism_s": 0.14
+ },
+ {
+  "at": 103.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "A man who"
+  }
+ },
+ {
+  "at": 104.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "A man who dies"
+  }
+ },
+ {
+  "at": 105.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "A man who dies rich,"
+  }
+ },
+ {
+  "at": 105.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "A man who dies rich, dies disgra"
+  }
+ },
+ {
+  "at": 106.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "A man who dies rich, dies disgraced."
+  }
+ },
+ {
+  "at": 106.4,
+  "m": {
+   "event": "transcript.final",
+   "text": "A man who dies rich, dies disgraced.",
+   "start_s": 102.42,
+   "end_s": 106.2
+  },
+  "prism": [
+   0.20731565356254578,
+   0.1901606023311615
+  ],
+  "prism_s": 0.14
+ },
+ {
+  "at": 108.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But he's giving"
+  }
+ },
+ {
+  "at": 109.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But he's giving away, he's not"
+  }
+ },
+ {
+  "at": 110.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But he's giving away, he's not arms giving. Remember"
+  }
+ },
+ {
+  "at": 110.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But he's giving away, he's not arms giving. Remember, it's not"
+  }
+ },
+ {
+  "at": 111.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But he's giving away, he's not arms giving. Remember, it's not charity. So"
+  }
+ },
+ {
+  "at": 112.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But he's giving away, he's not arms giving. Remember, it's not charity. So so"
+  }
+ },
+ {
+  "at": 112.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But he's giving away, he's not arms giving. Remember, it's not charity. So so Andrew"
+  }
+ },
+ {
+  "at": 113.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But he's giving away, he's not arms giving. Remember, it's not charity. So so Andrew Carnegie is very"
+  }
+ },
+ {
+  "at": 114.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But he's giving away, he's not arms giving. Remember, it's not charity. So so Andrew Carnegie is very clear. If you give"
+  }
+ },
+ {
+  "at": 114.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But he's giving away, he's not arms giving. Remember, it's not charity. So so Andrew Carnegie is very clear. If you give away money to"
+  }
+ },
+ {
+  "at": 115.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But he's giving away, he's not arms giving. Remember, it's not charity. So so Andrew Carnegie is very clear. If you give away money to charity"
+  }
+ },
+ {
+  "at": 115.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But he's giving away, he's not arms giving. Remember, it's not charity. So so Andrew Carnegie is very clear. If you give away money to charity, to a"
+  }
+ },
+ {
+  "at": 116.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But he's giving away, he's not arms giving. Remember, it's not charity. So so Andrew Carnegie is very clear. If you give away money to charity, to a drunken man or"
+  }
+ },
+ {
+  "at": 117.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But he's giving away, he's not arms giving. Remember, it's not charity. So so Andrew Carnegie is very clear. If you give away money to charity, to a drunken man or to a destitu"
+  }
+ },
+ {
+  "at": 117.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But he's giving away, he's not arms giving. Remember, it's not charity. So so Andrew Carnegie is very clear. If you give away money to charity, to a drunken man or to a destitute person"
+  }
+ },
+ {
+  "at": 118.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But he's giving away, he's not arms giving. Remember, it's not charity. So so Andrew Carnegie is very clear. If you give away money to charity, to a drunken man or to a destitute person."
+  }
+ },
+ {
+  "at": 118.4,
+  "m": {
+   "event": "transcript.final",
+   "text": "Now, what he is giving away is not alms giving, remember, it's not charity. So, so Andrew Carnegie is very clear, if you give away money to charity, to a drunken man or to a destitute person.",
+   "start_s": 106.548,
+   "end_s": 118.1
+  },
+  "prism": [
+   0.7319658994674683,
+   0.061045996844768524
+  ],
+  "prism_s": 0.44
+ },
+ {
+  "at": 119.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That is the"
+  }
+ },
+ {
+  "at": 119.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That is the responsibil"
+  }
+ },
+ {
+  "at": 120.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That is the responsibility of the"
+  }
+ },
+ {
+  "at": 121.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That is the responsibility of the state"
+  }
+ },
+ {
+  "at": 121.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That is the responsibility of the state."
+  }
+ },
+ {
+  "at": 122.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That is the responsibility of the state. The philanthropi"
+  }
+ },
+ {
+  "at": 123.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That is the responsibility of the state. The philanthropist"
+  }
+ },
+ {
+  "at": 123.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That is the responsibility of the state. The philanthropist was"
+  }
+ },
+ {
+  "at": 124.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That is the responsibility of the state. The philanthropist was given."
+  }
+ },
+ {
+  "at": 124.2,
+  "m": {
+   "event": "transcript.final",
+   "text": "uh, that is the responsibility of the state. The philanthropist was given.",
+   "start_s": 117.8,
+   "end_s": 123.9
+  },
+  "prism": [
+   0.22423988580703735,
+   0.09401147812604904
+  ],
+  "prism_s": 0.76
+ },
+ {
+  "at": 125.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Monday."
+  }
+ },
+ {
+  "at": 125.3,
+  "m": {
+   "event": "transcript.final",
+   "text": "Monday.",
+   "start_s": 123.9,
+   "end_s": 125.1
+  },
+  "prism": [
+   0.039422452449798584,
+   0.03890112414956093
+  ],
+  "prism_s": 0.72
+ },
+ {
+  "at": 126.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that"
+  }
+ },
+ {
+  "at": 127.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that he must build"
+  }
+ },
+ {
+  "at": 128.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that he must build a ladder"
+  }
+ },
+ {
+  "at": 128.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that he must build a ladder, so somebody who"
+  }
+ },
+ {
+  "at": 129.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that he must build a ladder, so somebody who's stuck in a"
+  }
+ },
+ {
+  "at": 129.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that he must build a ladder, so somebody who's stuck in a hole"
+  }
+ },
+ {
+  "at": 130.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that he must build a ladder, so somebody who's stuck in a hole, build a"
+  }
+ },
+ {
+  "at": 131.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that he must build a ladder, so somebody who's stuck in a hole, build a ladder from which"
+  }
+ },
+ {
+  "at": 131.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that he must build a ladder, so somebody who's stuck in a hole, build a ladder from which to"
+  }
+ },
+ {
+  "at": 132.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that he must build a ladder, so somebody who's stuck in a hole, build a ladder from which to which they can climb out"
+  }
+ },
+ {
+  "at": 132.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that he must build a ladder, so somebody who's stuck in a hole, build a ladder from which to which they can climb out of that hole"
+  }
+ },
+ {
+  "at": 133.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that he must build a ladder, so somebody who's stuck in a hole, build a ladder from which to which they can climb out of that hole. They have talent"
+  }
+ },
+ {
+  "at": 135.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that he must build a ladder, so somebody who's stuck in a hole, build a ladder from which to which they can climb out of that hole. They have talent, they don't have"
+  }
+ },
+ {
+  "at": 135.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that he must build a ladder, so somebody who's stuck in a hole, build a ladder from which to which they can climb out of that hole. They have talent, they don't have opportunity,"
+  }
+ },
+ {
+  "at": 136.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that he must build a ladder, so somebody who's stuck in a hole, build a ladder from which to which they can climb out of that hole. They have talent, they don't have opportunity, give them that opportunity"
+  }
+ },
+ {
+  "at": 137.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that he must build a ladder, so somebody who's stuck in a hole, build a ladder from which to which they can climb out of that hole. They have talent, they don't have opportunity, give them that opportunity."
+  }
+ },
+ {
+  "at": 137.3,
+  "m": {
+   "event": "transcript.final",
+   "text": "So that he must build a ladder to somebody who's stuck in a hole. Build a ladder from which to which they can climb out of that hole. They have talent, they don't have opportunity, give them that opportunity.",
+   "start_s": 125.332,
+   "end_s": 137.0
+  },
+  "prism": [
+   0.21734076738357544,
+   0.03066038154065609
+  ],
+  "prism_s": 0.1
+ },
+ {
+  "at": 138.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Build a ladder"
+  }
+ },
+ {
+  "at": 138.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Build a ladder, your philanthro"
+  }
+ },
+ {
+  "at": 139.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Build a ladder, your philanthropic work should be"
+  }
+ },
+ {
+  "at": 140.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Build a ladder, your philanthropic work should be those people who"
+  }
+ },
+ {
+  "at": 141.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Build a ladder, your philanthropic work should be those people who can climb out"
+  }
+ },
+ {
+  "at": 142.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Build a ladder, your philanthropic work should be those people who can climb out of a hole"
+  }
+ },
+ {
+  "at": 142.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Build a ladder, your philanthropic work should be those people who can climb out of a hole."
+  }
+ },
+ {
+  "at": 142.7,
+  "m": {
+   "event": "transcript.final",
+   "text": "Build a ladder. Your philanthropic work should be to those people who can climb out of a hole.",
+   "start_s": 137.0,
+   "end_s": 142.5
+  },
+  "prism": [
+   0.14432542026042938,
+   0.03111644648015499
+  ],
+  "prism_s": 0.11
+ },
+ {
+  "at": 144.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And"
+  }
+ },
+ {
+  "at": 145.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And therefore he"
+  }
+ },
+ {
+  "at": 145.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And therefore he his phi"
+  }
+ },
+ {
+  "at": 146.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And therefore he his philanthropic"
+  }
+ },
+ {
+  "at": 147.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And therefore he his philanthropic work"
+  }
+ },
+ {
+  "at": 147.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And therefore he his philanthropic work is to increa"
+  }
+ },
+ {
+  "at": 148.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And therefore he his philanthropic work is to increase the"
+  }
+ },
+ {
+  "at": 149.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And therefore he his philanthropic work is to increase the social"
+  }
+ },
+ {
+  "at": 150.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And therefore he his philanthropic work is to increase the social uh opport"
+  }
+ },
+ {
+  "at": 151.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And therefore he his philanthropic work is to increase the social uh opportunity, the so"
+  }
+ },
+ {
+  "at": 152.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And therefore he his philanthropic work is to increase the social uh opportunity, the social resources"
+  }
+ },
+ {
+  "at": 152.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And therefore he his philanthropic work is to increase the social uh opportunity, the social resources, the social"
+  }
+ },
+ {
+  "at": 153.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And therefore he his philanthropic work is to increase the social uh opportunity, the social resources, the social wealth"
+  }
+ },
+ {
+  "at": 154.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And therefore he his philanthropic work is to increase the social uh opportunity, the social resources, the social wealth of the"
+  }
+ },
+ {
+  "at": 154.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And therefore he his philanthropic work is to increase the social uh opportunity, the social resources, the social wealth of the community"
+  }
+ },
+ {
+  "at": 155.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And therefore he his philanthropic work is to increase the social uh opportunity, the social resources, the social wealth of the community. He builds"
+  }
+ },
+ {
+  "at": 156.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And therefore he his philanthropic work is to increase the social uh opportunity, the social resources, the social wealth of the community. He builds parks"
+  }
+ },
+ {
+  "at": 156.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And therefore he his philanthropic work is to increase the social uh opportunity, the social resources, the social wealth of the community. He builds parks."
+  }
+ },
+ {
+  "at": 156.6,
+  "m": {
+   "event": "transcript.final",
+   "text": "And therefore he his philanthropic work is to increase the social uh opportunity, the social resources, the social wealth of the community. He builds parks, he",
+   "start_s": 143.7,
+   "end_s": 156.2
+  },
+  "prism": [
+   0.7411679029464722,
+   0.031107479706406593
+  ],
+  "prism_s": 0.17
+ },
+ {
+  "at": 157.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It builds"
+  }
+ },
+ {
+  "at": 158.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It builds libraries because"
+  }
+ },
+ {
+  "at": 158.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It builds libraries because he thinks libraries"
+  }
+ },
+ {
+  "at": 159.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It builds libraries because he thinks libraries he."
+  }
+ },
+ {
+  "at": 159.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "People's libraries because he thinks libraries he.",
+   "start_s": 155.9,
+   "end_s": 159.0
+  },
+  "prism": [
+   0.21078215539455414,
+   0.08340675383806229
+  ],
+  "prism_s": 0.11
+ },
+ {
+  "at": 160.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In his own days of"
+  }
+ },
+ {
+  "at": 161.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In his own days of poverty when"
+  }
+ },
+ {
+  "at": 161.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In his own days of poverty when he"
+  }
+ },
+ {
+  "at": 162.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In his own days of poverty when he when the family"
+  }
+ },
+ {
+  "at": 162.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In his own days of poverty when he when the family migrated from"
+  }
+ },
+ {
+  "at": 163.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In his own days of poverty when he when the family migrated from Scotland"
+  }
+ },
+ {
+  "at": 164.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In his own days of poverty when he when the family migrated from Scotland, he was"
+  }
+ },
+ {
+  "at": 164.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In his own days of poverty when he when the family migrated from Scotland, he was desperate for"
+  }
+ },
+ {
+  "at": 165.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In his own days of poverty when he when the family migrated from Scotland, he was desperate for books"
+  }
+ },
+ {
+  "at": 166.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In his own days of poverty when he when the family migrated from Scotland, he was desperate for books. So libraries"
+  }
+ },
+ {
+  "at": 166.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In his own days of poverty when he when the family migrated from Scotland, he was desperate for books. So libraries are a very"
+  }
+ },
+ {
+  "at": 167.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In his own days of poverty when he when the family migrated from Scotland, he was desperate for books. So libraries are a very important"
+  }
+ },
+ {
+  "at": 168.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In his own days of poverty when he when the family migrated from Scotland, he was desperate for books. So libraries are a very important investment"
+  }
+ },
+ {
+  "at": 168.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In his own days of poverty when he when the family migrated from Scotland, he was desperate for books. So libraries are a very important investment that he"
+  }
+ },
+ {
+  "at": 169.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In his own days of poverty when he when the family migrated from Scotland, he was desperate for books. So libraries are a very important investment that he makes"
+  }
+ },
+ {
+  "at": 169.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In his own days of poverty when he when the family migrated from Scotland, he was desperate for books. So libraries are a very important investment that he makes right across"
+  }
+ },
+ {
+  "at": 170.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In his own days of poverty when he when the family migrated from Scotland, he was desperate for books. So libraries are a very important investment that he makes right across. In fact, all"
+  }
+ },
+ {
+  "at": 171.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In his own days of poverty when he when the family migrated from Scotland, he was desperate for books. So libraries are a very important investment that he makes right across. In fact, all the major pub"
+  }
+ },
+ {
+  "at": 171.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In his own days of poverty when he when the family migrated from Scotland, he was desperate for books. So libraries are a very important investment that he makes right across. In fact, all the major public libra"
+  }
+ },
+ {
+  "at": 172.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In his own days of poverty when he when the family migrated from Scotland, he was desperate for books. So libraries are a very important investment that he makes right across. In fact, all the major public libraries in"
+  }
+ },
+ {
+  "at": 173.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In his own days of poverty when he when the family migrated from Scotland, he was desperate for books. So libraries are a very important investment that he makes right across. In fact, all the major public libraries in the US"
+  }
+ },
+ {
+  "at": 173.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In his own days of poverty when he when the family migrated from Scotland, he was desperate for books. So libraries are a very important investment that he makes right across. In fact, all the major public libraries in the US."
+  }
+ },
+ {
+  "at": 173.7,
+  "m": {
+   "event": "transcript.final",
+   "text": "In his own days of poverty when he when the family migrated from Scotland, he was desperate for books. So libraries are a very important investment that he makes. Right across, in fact, all the major public libraries in the US.",
+   "start_s": 159.0,
+   "end_s": 173.5
+  },
+  "prism": [
+   0.7935388088226318,
+   0.049769118428230286
+  ],
+  "prism_s": 0.13
+ },
+ {
+  "at": 174.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Have"
+  }
+ },
+ {
+  "at": 176.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Have investment from"
+  }
+ },
+ {
+  "at": 177.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Have investment from Andrew"
+  }
+ },
+ {
+  "at": 177.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Have investment from Andrew Carnegie."
+  }
+ },
+ {
+  "at": 177.9,
+  "m": {
+   "event": "transcript.final",
+   "text": "Have investment from Andrew Tanqueray.",
+   "start_s": 173.2,
+   "end_s": 177.7
+  },
+  "prism": [
+   0.03932390734553337,
+   0.09771616011857986
+  ],
+  "prism_s": 0.09
+ },
+ {
+  "at": 179.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Concer"
+  }
+ },
+ {
+  "at": 179.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Concert halls. He says"
+  }
+ },
+ {
+  "at": 180.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Concert halls. He says he must build"
+  }
+ },
+ {
+  "at": 180.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Concert halls. He says he must build up con"
+  }
+ },
+ {
+  "at": 181.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Concert halls. He says he must build up concert halls so"
+  }
+ },
+ {
+  "at": 182.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Concert halls. He says he must build up concert halls so that"
+  }
+ },
+ {
+  "at": 182.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Concert halls. He says he must build up concert halls so that these the"
+  }
+ },
+ {
+  "at": 183.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Concert halls. He says he must build up concert halls so that these the workers of"
+  }
+ },
+ {
+  "at": 184.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Concert halls. He says he must build up concert halls so that these the workers of his factories"
+  }
+ },
+ {
+  "at": 184.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Concert halls. He says he must build up concert halls so that these the workers of his factories and the workers"
+  }
+ },
+ {
+  "at": 185.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Concert halls. He says he must build up concert halls so that these the workers of his factories and the workers of other factories"
+  }
+ },
+ {
+  "at": 186.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Concert halls. He says he must build up concert halls so that these the workers of his factories and the workers of other factories can go and"
+  }
+ },
+ {
+  "at": 187.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Concert halls. He says he must build up concert halls so that these the workers of his factories and the workers of other factories can go and improve"
+  }
+ },
+ {
+  "at": 187.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Concert halls. He says he must build up concert halls so that these the workers of his factories and the workers of other factories can go and improve themselves"
+  }
+ },
+ {
+  "at": 188.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Concert halls. He says he must build up concert halls so that these the workers of his factories and the workers of other factories can go and improve themselves as human beings"
+  }
+ },
+ {
+  "at": 189.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Concert halls. He says he must build up concert halls so that these the workers of his factories and the workers of other factories can go and improve themselves as human beings by"
+  }
+ },
+ {
+  "at": 189.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Concert halls. He says he must build up concert halls so that these the workers of his factories and the workers of other factories can go and improve themselves as human beings by listening to musi"
+  }
+ },
+ {
+  "at": 190.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Concert halls. He says he must build up concert halls so that these the workers of his factories and the workers of other factories can go and improve themselves as human beings by listening to music, by watching"
+  }
+ },
+ {
+  "at": 191.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Concert halls. He says he must build up concert halls so that these the workers of his factories and the workers of other factories can go and improve themselves as human beings by listening to music, by watching plays"
+  }
+ },
+ {
+  "at": 191.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Concert halls. He says he must build up concert halls so that these the workers of his factories and the workers of other factories can go and improve themselves as human beings by listening to music, by watching plays."
+  }
+ },
+ {
+  "at": 191.7,
+  "m": {
+   "event": "transcript.final",
+   "text": "Concert halls. He says he must build up concert halls so that the these the workers of these factories and the workers of other factories can go and improve that themselves as human beings by listening to music, by watching plays.",
+   "start_s": 177.7,
+   "end_s": 191.4
+  },
+  "prism": [
+   0.6786772608757019,
+   0.029791392385959625
+  ],
+  "prism_s": 0.39
+ },
+ {
+  "at": 192.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "He built city"
+  }
+ },
+ {
+  "at": 193.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "He built city halls where"
+  }
+ },
+ {
+  "at": 194.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "He built city halls where they can meet"
+  }
+ },
+ {
+  "at": 195.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "He built city halls where they can meet people's hospital"
+  }
+ },
+ {
+  "at": 195.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "He built city halls where they can meet people's hospital labs"
+  }
+ },
+ {
+  "at": 196.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "He built city halls where they can meet people's hospital labs."
+  }
+ },
+ {
+  "at": 196.4,
+  "m": {
+   "event": "transcript.final",
+   "text": "He builds city halls where they can meet. He builds hospital labs.",
+   "start_s": 191.4,
+   "end_s": 196.1
+  },
+  "prism": [
+   0.7464380264282227,
+   0.0416187085211277
+  ],
+  "prism_s": 0.12
+ },
+ {
+  "at": 197.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "People's hospital"
+  }
+ },
+ {
+  "at": 198.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "People's hospital lab"
+  }
+ },
+ {
+  "at": 198.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "People's hospital labs"
+  }
+ },
+ {
+  "at": 199.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "People's hospital labs, uh so that"
+  }
+ },
+ {
+  "at": 200.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "People's hospital labs, uh so that uh"
+  }
+ },
+ {
+  "at": 200.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "People's hospital labs, uh so that uh universities can"
+  }
+ },
+ {
+  "at": 201.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "People's hospital labs, uh so that uh universities can do research"
+  }
+ },
+ {
+  "at": 201.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "People's hospital labs, uh so that uh universities can do research."
+  }
+ },
+ {
+  "at": 202.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "People's hospital labs, uh so that uh universities can do research.",
+   "start_s": 196.1,
+   "end_s": 201.8
+  },
+  "prism": [
+   0.8418291807174683,
+   0.029483336955308914
+  ],
+  "prism_s": 0.12
+ },
+ {
+  "at": 203.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And therefore he"
+  }
+ },
+ {
+  "at": 203.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And therefore he says if"
+  }
+ },
+ {
+  "at": 204.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And therefore he says if you do all this"
+  }
+ },
+ {
+  "at": 205.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And therefore he says if you do all this, the problem of"
+  }
+ },
+ {
+  "at": 205.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And therefore he says if you do all this, the problem of capitalism"
+  }
+ },
+ {
+  "at": 206.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And therefore he says if you do all this, the problem of capitalism gets sol"
+  }
+ },
+ {
+  "at": 207.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And therefore he says if you do all this, the problem of capitalism gets solved."
+  }
+ },
+ {
+  "at": 207.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "And therefore he says if you do all of this, the problem of capitalism gets solved.",
+   "start_s": 201.876,
+   "end_s": 206.9
+  },
+  "prism": [
+   0.8489639163017273,
+   0.0434231236577034
+  ],
+  "prism_s": 0.1
+ },
+ {
+  "at": 208.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Loss of accu"
+  }
+ },
+ {
+  "at": 208.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Loss of accumulation"
+  }
+ },
+ {
+  "at": 209.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Loss of accumulation remain free"
+  }
+ },
+ {
+  "at": 210.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Loss of accumulation remain free, so the"
+  }
+ },
+ {
+  "at": 210.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Loss of accumulation remain free, so the capitalists can ac"
+  }
+ },
+ {
+  "at": 211.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Loss of accumulation remain free, so the capitalists can accumulate"
+  }
+ },
+ {
+  "at": 212.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Loss of accumulation remain free, so the capitalists can accumulate wealth. And"
+  }
+ },
+ {
+  "at": 212.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Loss of accumulation remain free, so the capitalists can accumulate wealth. And the laws of distribu"
+  }
+ },
+ {
+  "at": 213.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Loss of accumulation remain free, so the capitalists can accumulate wealth. And the laws of distribution remain"
+  }
+ },
+ {
+  "at": 213.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Loss of accumulation remain free, so the capitalists can accumulate wealth. And the laws of distribution remain free"
+  }
+ },
+ {
+  "at": 214.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Loss of accumulation remain free, so the capitalists can accumulate wealth. And the laws of distribution remain free."
+  }
+ },
+ {
+  "at": 214.4,
+  "m": {
+   "event": "transcript.final",
+   "text": "The laws of accumulation remain free, so the capitalists can accumulate wealth, and the laws of distribution remain free.",
+   "start_s": 206.9,
+   "end_s": 214.2
+  },
+  "prism": [
+   0.9374837279319763,
+   0.032638128846883774
+  ],
+  "prism_s": 0.13
+ },
+ {
+  "at": 214.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Can"
+  }
+ },
+ {
+  "at": 215.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Can give away that"
+  }
+ },
+ {
+  "at": 215.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Can give away that one."
+  }
+ },
+ {
+  "at": 216.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "You can give away in that part.",
+   "start_s": 214.2,
+   "end_s": 215.8
+  },
+  "prism": [
+   0.08498683571815491,
+   0.11696480959653854
+  ],
+  "prism_s": 0.43
+ },
+ {
+  "at": 217.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And and"
+  }
+ },
+ {
+  "at": 217.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And and Andrew Kahnan"
+  }
+ },
+ {
+  "at": 218.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And and Andrew Kahnan is very clear"
+  }
+ },
+ {
+  "at": 218.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And and Andrew Kahnan is very clear."
+  }
+ },
+ {
+  "at": 218.6,
+  "m": {
+   "event": "transcript.final",
+   "text": "And and Andrew Carnegie is very clear.",
+   "start_s": 215.828,
+   "end_s": 218.5
+  },
+  "prism": [
+   0.7181228399276733,
+   0.0760943815112114
+  ],
+  "prism_s": 0.12
+ },
+ {
+  "at": 219.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That uh."
+  }
+ },
+ {
+  "at": 220.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "That.",
+   "start_s": 218.5,
+   "end_s": 219.9
+  },
+  "prism": [
+   0.03200176730751991,
+   0.05466483160853386
+  ],
+  "prism_s": 0.11
+ },
+ {
+  "at": 222.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It does"
+  }
+ },
+ {
+  "at": 222.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It does this, as"
+  }
+ },
+ {
+  "at": 223.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It does this, as he says, because"
+  }
+ },
+ {
+  "at": 224.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It does this, as he says, because as a good Christian"
+  }
+ },
+ {
+  "at": 224.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It does this, as he says, because as a good Christian."
+  }
+ },
+ {
+  "at": 225.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "He does this as he says because as a good Christian.",
+   "start_s": 220.692,
+   "end_s": 224.8
+  },
+  "prism": [
+   0.19802843034267426,
+   0.03532795235514641
+  ],
+  "prism_s": 0.1
+ },
+ {
+  "at": 226.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "He is worried"
+  }
+ },
+ {
+  "at": 226.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "He is worried that in the"
+  }
+ },
+ {
+  "at": 227.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "He is worried that in the Bible it says"
+  }
+ },
+ {
+  "at": 228.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "He is worried that in the Bible it says that"
+  }
+ },
+ {
+  "at": 228.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "He is worried that in the Bible it says that it is"
+  }
+ },
+ {
+  "at": 229.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "He is worried that in the Bible it says that it is easier for a"
+  }
+ },
+ {
+  "at": 229.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "He is worried that in the Bible it says that it is easier for a camel to enter"
+  }
+ },
+ {
+  "at": 231.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "He is worried that in the Bible it says that it is easier for a camel to enter the eye"
+  }
+ },
+ {
+  "at": 231.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "He is worried that in the Bible it says that it is easier for a camel to enter the eye for needle"
+  }
+ },
+ {
+  "at": 232.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "He is worried that in the Bible it says that it is easier for a camel to enter the eye for needle than for a rich man"
+  }
+ },
+ {
+  "at": 233.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "He is worried that in the Bible it says that it is easier for a camel to enter the eye for needle than for a rich man to enter the"
+  }
+ },
+ {
+  "at": 233.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "He is worried that in the Bible it says that it is easier for a camel to enter the eye for needle than for a rich man to enter the kingdom of hea"
+  }
+ },
+ {
+  "at": 234.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "He is worried that in the Bible it says that it is easier for a camel to enter the eye for needle than for a rich man to enter the kingdom of heaven"
+  }
+ },
+ {
+  "at": 235.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "He is worried that in the Bible it says that it is easier for a camel to enter the eye for needle than for a rich man to enter the kingdom of heaven. He says"
+  }
+ },
+ {
+  "at": 235.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "He is worried that in the Bible it says that it is easier for a camel to enter the eye for needle than for a rich man to enter the kingdom of heaven. He says there were rich."
+  }
+ },
+ {
+  "at": 235.8,
+  "m": {
+   "event": "transcript.final",
+   "text": "He is worried that in the Bible it says that it is easier for a camel to enter the eye of a needle than for a rich man to enter the kingdom of heaven. He says there were rich.",
+   "start_s": 224.8,
+   "end_s": 235.5
+  },
+  "prism": [
+   0.6506727933883667,
+   0.03744412586092949
+  ],
+  "prism_s": 0.09
+ },
+ {
+  "at": 236.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Man does"
+  }
+ },
+ {
+  "at": 237.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Man does all these things, it"
+  }
+ },
+ {
+  "at": 237.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Man does all these things, it'll be very difficult"
+  }
+ },
+ {
+  "at": 238.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Man does all these things, it'll be very difficult for heaven"
+  }
+ },
+ {
+  "at": 239.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Man does all these things, it'll be very difficult for heaven to keep him out"
+  }
+ },
+ {
+  "at": 239.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Man does all these things, it'll be very difficult for heaven to keep him out. So"
+  }
+ },
+ {
+  "at": 240.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Man does all these things, it'll be very difficult for heaven to keep him out. So therefore"
+  }
+ },
+ {
+  "at": 241.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Man does all these things, it'll be very difficult for heaven to keep him out. So therefore,"
+  }
+ },
+ {
+  "at": 241.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Man does all these things, it'll be very difficult for heaven to keep him out. So therefore, he"
+  }
+ },
+ {
+  "at": 242.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Man does all these things, it'll be very difficult for heaven to keep him out. So therefore, he makes this point"
+  }
+ },
+ {
+  "at": 242.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Man does all these things, it'll be very difficult for heaven to keep him out. So therefore, he makes this point."
+  }
+ },
+ {
+  "at": 242.7,
+  "m": {
+   "event": "transcript.final",
+   "text": "This man does all these things, it will be very difficult for heaven to keep him out. So therefore, he makes this point.",
+   "start_s": 235.2,
+   "end_s": 242.5
+  },
+  "prism": [
+   0.4380413591861725,
+   0.0406750924885273
+  ],
+  "prism_s": 0.12
+ },
+ {
+  "at": 244.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Now, now if you"
+  }
+ },
+ {
+  "at": 245.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Now, now if you look at"
+  }
+ },
+ {
+  "at": 247.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Now, now if you look at uh if"
+  }
+ },
+ {
+  "at": 247.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Now, now if you look at uh if you look at"
+  }
+ },
+ {
+  "at": 248.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Now, now if you look at uh if you look at uh."
+  }
+ },
+ {
+  "at": 249.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "Now now if you look at uh if you look at uh.",
+   "start_s": 243.124,
+   "end_s": 248.8
+  },
+  "prism": [
+   0.057189758867025375,
+   0.038011930882930756
+  ],
+  "prism_s": 0.1
+ },
+ {
+  "at": 250.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Modern"
+  }
+ },
+ {
+  "at": 250.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Modern way capitalism"
+  }
+ },
+ {
+  "at": 252.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Modern way capitalism. There is a"
+  }
+ },
+ {
+  "at": 252.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Modern way capitalism. There is a new guilted"
+  }
+ },
+ {
+  "at": 253.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Modern way capitalism. There is a new guilted age, particularly"
+  }
+ },
+ {
+  "at": 253.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Modern way capitalism. There is a new guilted age, particularly with"
+  }
+ },
+ {
+  "at": 254.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Modern way capitalism. There is a new guilted age, particularly with with information"
+  }
+ },
+ {
+  "at": 255.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Modern way capitalism. There is a new guilted age, particularly with with information technolo"
+  }
+ },
+ {
+  "at": 255.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Modern way capitalism. There is a new guilted age, particularly with with information technology"
+  }
+ },
+ {
+  "at": 256.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Modern way capitalism. There is a new guilted age, particularly with with information technology, with"
+  }
+ },
+ {
+  "at": 257.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Modern way capitalism. There is a new guilted age, particularly with with information technology, with finance, a lot of"
+  }
+ },
+ {
+  "at": 257.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Modern way capitalism. There is a new guilted age, particularly with with information technology, with finance, a lot of people have made"
+  }
+ },
+ {
+  "at": 258.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Modern way capitalism. There is a new guilted age, particularly with with information technology, with finance, a lot of people have made a lot of money"
+  }
+ },
+ {
+  "at": 258.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Modern way capitalism. There is a new guilted age, particularly with with information technology, with finance, a lot of people have made a lot of money."
+  }
+ },
+ {
+  "at": 259.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "Modern day capitalism, there is a new gilded age, particularly with with information technology, with finance, a lot of people have made a lot of money.",
+   "start_s": 248.8,
+   "end_s": 258.8
+  },
+  "prism": [
+   0.8646224141120911,
+   0.03725266084074974
+  ],
+  "prism_s": 0.14
+ },
+ {
+  "at": 260.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Pharmace"
+  }
+ },
+ {
+  "at": 260.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Pharmaceutical"
+  }
+ },
+ {
+  "at": 261.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Pharmaceutical information technolo"
+  }
+ },
+ {
+  "at": 262.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Pharmaceutical information technology"
+  }
+ },
+ {
+  "at": 263.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Pharmaceutical information technology and and and"
+  }
+ },
+ {
+  "at": 264.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Pharmaceutical information technology and and and finance"
+  }
+ },
+ {
+  "at": 264.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Pharmaceutical information technology and and and finance. And of course"
+  }
+ },
+ {
+  "at": 265.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Pharmaceutical information technology and and and finance. And of course, there's been a huge"
+  }
+ },
+ {
+  "at": 265.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Pharmaceutical information technology and and and finance. And of course, there's been a huge growth in"
+  }
+ },
+ {
+  "at": 266.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Pharmaceutical information technology and and and finance. And of course, there's been a huge growth in economies"
+  }
+ },
+ {
+  "at": 266.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Pharmaceutical information technology and and and finance. And of course, there's been a huge growth in economies."
+  }
+ },
+ {
+  "at": 267.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "Pharmaceutical, information technology, and and and finance. And of course, there's been a huge growth in economies.",
+   "start_s": 258.8,
+   "end_s": 266.9
+  },
+  "prism": [
+   0.8820672631263733,
+   0.03009365312755108
+  ],
+  "prism_s": 0.28
+ },
+ {
+  "at": 267.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So"
+  }
+ },
+ {
+  "at": 268.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So philanthro"
+  }
+ },
+ {
+  "at": 268.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So philanthropic capitalism"
+  }
+ },
+ {
+  "at": 269.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So philanthropic capitalism in today's world"
+  }
+ },
+ {
+  "at": 270.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So philanthropic capitalism in today's world."
+  }
+ },
+ {
+  "at": 270.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "So, philanthropic capitalism in today's world.",
+   "start_s": 266.9,
+   "end_s": 269.9
+  },
+  "prism": [
+   0.749861478805542,
+   0.0502479150891304
+  ],
+  "prism_s": 0.09
+ },
+ {
+  "at": 272.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Capitalism"
+  }
+ },
+ {
+  "at": 274.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Capitalism is now being described"
+  }
+ },
+ {
+  "at": 275.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Capitalism is now being described as phi"
+  }
+ },
+ {
+  "at": 275.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Capitalism is now being described as philanthro capitalism"
+  }
+ },
+ {
+  "at": 276.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Capitalism is now being described as philanthro capitalism. That means it"
+  }
+ },
+ {
+  "at": 276.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Capitalism is now being described as philanthro capitalism. That means it is capitalism"
+  }
+ },
+ {
+  "at": 277.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Capitalism is now being described as philanthro capitalism. That means it is capitalism which is"
+  }
+ },
+ {
+  "at": 278.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Capitalism is now being described as philanthro capitalism. That means it is capitalism which is addressing questions"
+  }
+ },
+ {
+  "at": 279.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Capitalism is now being described as philanthro capitalism. That means it is capitalism which is addressing questions of in"
+  }
+ },
+ {
+  "at": 279.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Capitalism is now being described as philanthro capitalism. That means it is capitalism which is addressing questions of inequality through"
+  }
+ },
+ {
+  "at": 280.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Capitalism is now being described as philanthro capitalism. That means it is capitalism which is addressing questions of inequality through philanthro"
+  }
+ },
+ {
+  "at": 280.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Capitalism is now being described as philanthro capitalism. That means it is capitalism which is addressing questions of inequality through philanthropy."
+  }
+ },
+ {
+  "at": 280.4,
+  "m": {
+   "event": "transcript.final",
+   "text": "uh, is is capitalism is now being described as philanthrocapitalism. That means it is capitalism which is addressing questions of inequality through.",
+   "start_s": 269.9,
+   "end_s": 280.2
+  },
+  "prism": [
+   0.9559351205825806,
+   0.04574861750006676
+  ],
+  "prism_s": 0.11
+ },
+ {
+  "at": 281.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And we have this"
+  }
+ },
+ {
+  "at": 282.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And we have this wonderful"
+  }
+ },
+ {
+  "at": 282.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And we have this wonderful example of"
+  }
+ },
+ {
+  "at": 283.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And we have this wonderful example of Ruth"
+  }
+ },
+ {
+  "at": 284.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And we have this wonderful example of Ruth Lilly, the heir"
+  }
+ },
+ {
+  "at": 284.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And we have this wonderful example of Ruth Lilly, the heir to the"
+  }
+ },
+ {
+  "at": 285.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And we have this wonderful example of Ruth Lilly, the heir to the major"
+  }
+ },
+ {
+  "at": 286.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And we have this wonderful example of Ruth Lilly, the heir to the major Ellie Lil"
+  }
+ },
+ {
+  "at": 286.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And we have this wonderful example of Ruth Lilly, the heir to the major Ellie Lilly"
+  }
+ },
+ {
+  "at": 287.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And we have this wonderful example of Ruth Lilly, the heir to the major Ellie Lilly pharmaceutical"
+  }
+ },
+ {
+  "at": 287.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And we have this wonderful example of Ruth Lilly, the heir to the major Ellie Lilly pharmaceutical company"
+  }
+ },
+ {
+  "at": 288.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And we have this wonderful example of Ruth Lilly, the heir to the major Ellie Lilly pharmaceutical company."
+  }
+ },
+ {
+  "at": 288.4,
+  "m": {
+   "event": "transcript.final",
+   "text": "And we have this wonderful example of Ruth Lilly, the heir to the major Eli Lilly pharmaceutical company.",
+   "start_s": 280.468,
+   "end_s": 288.2
+  },
+  "prism": [
+   0.4627784192562103,
+   0.035467322915792465
+  ],
+  "prism_s": 0.12
+ },
+ {
+  "at": 289.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Who inher"
+  }
+ },
+ {
+  "at": 290.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Who inherited"
+  }
+ },
+ {
+  "at": 290.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Who inherited an income of near"
+  }
+ },
+ {
+  "at": 291.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Who inherited an income of nearly one bil"
+  }
+ },
+ {
+  "at": 292.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Who inherited an income of nearly one billion"
+  }
+ },
+ {
+  "at": 292.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Who inherited an income of nearly one billion one billion"
+  }
+ },
+ {
+  "at": 293.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Who inherited an income of nearly one billion one billion."
+  }
+ },
+ {
+  "at": 293.4,
+  "m": {
+   "event": "transcript.final",
+   "text": "who inherited an income of nearly 1 billion, 1 billion.",
+   "start_s": 288.2,
+   "end_s": 293.3
+  },
+  "prism": [
+   0.28999727964401245,
+   0.07031332701444626
+  ],
+  "prism_s": 0.16
+ },
+ {
+  "at": 294.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Give away hundred"
+  }
+ },
+ {
+  "at": 295.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Give away hundred million to po"
+  }
+ },
+ {
+  "at": 295.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Give away hundred million to poetry magazin"
+  }
+ },
+ {
+  "at": 296.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Give away hundred million to poetry magazine"
+  }
+ },
+ {
+  "at": 297.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Give away hundred million to poetry magazine."
+  }
+ },
+ {
+  "at": 297.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Give away hundred million to poetry magazine. A magazine"
+  }
+ },
+ {
+  "at": 298.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Give away hundred million to poetry magazine. A magazine bring out poetry because"
+  }
+ },
+ {
+  "at": 299.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Give away hundred million to poetry magazine. A magazine bring out poetry because she thought poet"
+  }
+ },
+ {
+  "at": 299.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Give away hundred million to poetry magazine. A magazine bring out poetry because she thought poetry was"
+  }
+ },
+ {
+  "at": 300.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Give away hundred million to poetry magazine. A magazine bring out poetry because she thought poetry was important."
+  }
+ },
+ {
+  "at": 300.4,
+  "m": {
+   "event": "transcript.final",
+   "text": "Gave away 100 million to Poetry magazine, to a magazine bringing out poetry because she thought poetry was important.",
+   "start_s": 293.3,
+   "end_s": 300.2
+  },
+  "prism": [
+   0.43942689895629883,
+   0.07413129508495331
+  ],
+  "prism_s": 0.13
+ },
+ {
+  "at": 302.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Our own"
+  }
+ },
+ {
+  "at": 302.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Our own economi"
+  }
+ },
+ {
+  "at": 303.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Our own economic"
+  }
+ },
+ {
+  "at": 304.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Our own economic political"
+  }
+ },
+ {
+  "at": 304.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Our own economic political mean"
+  }
+ },
+ {
+  "at": 305.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Our own economic political means facing"
+  }
+ },
+ {
+  "at": 306.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Our own economic political means facing a financial"
+  }
+ },
+ {
+  "at": 306.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Our own economic political means facing a financial crisis, not a"
+  }
+ },
+ {
+  "at": 307.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Our own economic political means facing a financial crisis, not a single billionaire"
+  }
+ },
+ {
+  "at": 308.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Our own economic political means facing a financial crisis, not a single billionaire in India"
+  }
+ },
+ {
+  "at": 309.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Our own economic political means facing a financial crisis, not a single billionaire in India uh is available"
+  }
+ },
+ {
+  "at": 309.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Our own economic political means facing a financial crisis, not a single billionaire in India uh is available to"
+  }
+ },
+ {
+  "at": 310.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Our own economic political means facing a financial crisis, not a single billionaire in India uh is available to make this kind"
+  }
+ },
+ {
+  "at": 311.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Our own economic political means facing a financial crisis, not a single billionaire in India uh is available to make this kind of ge"
+  }
+ },
+ {
+  "at": 311.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Our own economic political means facing a financial crisis, not a single billionaire in India uh is available to make this kind of gesture."
+  }
+ },
+ {
+  "at": 312.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "Today our own economic political we are facing a financial crunch not a single billionaire in India is available to make this kind of a gesture.",
+   "start_s": 300.2,
+   "end_s": 311.7
+  },
+  "prism": [
+   0.29759034514427185,
+   0.05960245802998543
+  ],
+  "prism_s": 0.11
+ },
+ {
+  "at": 313.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Now, if"
+  }
+ },
+ {
+  "at": 313.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Now, if philan"
+  }
+ },
+ {
+  "at": 314.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Now, if philanthropy"
+  }
+ },
+ {
+  "at": 315.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Now, if philanthropy today."
+  }
+ },
+ {
+  "at": 315.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "Now philanthropy today has",
+   "start_s": 312.116,
+   "end_s": 314.9
+  },
+  "prism": [
+   0.5595532655715942,
+   0.038112495094537735
+  ],
+  "prism_s": 0.14
+ },
+ {
+  "at": 316.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Good philan"
+  }
+ },
+ {
+  "at": 316.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Good philanthropy and ba"
+  }
+ },
+ {
+  "at": 317.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Good philanthropy and bad philanthropist"
+  }
+ },
+ {
+  "at": 318.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Good philanthropy and bad philanthropists. There's a lovely"
+  }
+ },
+ {
+  "at": 318.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Good philanthropy and bad philanthropists. There's a lovely story"
+  }
+ },
+ {
+  "at": 319.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Good philanthropy and bad philanthropists. There's a lovely story of the"
+  }
+ },
+ {
+  "at": 320.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Good philanthropy and bad philanthropists. There's a lovely story of the man who"
+  }
+ },
+ {
+  "at": 321.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Good philanthropy and bad philanthropists. There's a lovely story of the man who respon"
+  }
+ },
+ {
+  "at": 322.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Good philanthropy and bad philanthropists. There's a lovely story of the man who responsible for"
+  }
+ },
+ {
+  "at": 323.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Good philanthropy and bad philanthropists. There's a lovely story of the man who responsible for north face"
+  }
+ },
+ {
+  "at": 324.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Good philanthropy and bad philanthropists. There's a lovely story of the man who responsible for north face garments"
+  }
+ },
+ {
+  "at": 325.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Good philanthropy and bad philanthropists. There's a lovely story of the man who responsible for north face garments and esquire gar"
+  }
+ },
+ {
+  "at": 325.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Good philanthropy and bad philanthropists. There's a lovely story of the man who responsible for north face garments and esquire garments."
+  }
+ },
+ {
+  "at": 326.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "There's good philanthropists and bad philanthropists. There's a lovely story of the man who is responsible for North Face garments and Esquire garments.",
+   "start_s": 314.9,
+   "end_s": 325.8
+  },
+  "prism": [
+   0.2311284989118576,
+   0.03815894573926926
+  ],
+  "prism_s": 0.12
+ },
+ {
+  "at": 327.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "uh Douglas"
+  }
+ },
+ {
+  "at": 329.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "uh Douglas Thumpkin and his"
+  }
+ },
+ {
+  "at": 329.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "uh Douglas Thumpkin and his wife."
+  }
+ },
+ {
+  "at": 329.2,
+  "m": {
+   "event": "transcript.final",
+   "text": "uh, Douglas Thumpin and his wife.",
+   "start_s": 325.8,
+   "end_s": 329.0
+  },
+  "prism": [
+   0.037507422268390656,
+   0.05401988700032234
+  ],
+  "prism_s": 0.12
+ },
+ {
+  "at": 330.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Bought two million"
+  }
+ },
+ {
+  "at": 331.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Bought two million of land"
+  }
+ },
+ {
+  "at": 332.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Bought two million of land in"
+  }
+ },
+ {
+  "at": 332.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Bought two million of land in Pata"
+  }
+ },
+ {
+  "at": 333.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Bought two million of land in Patagonia,"
+  }
+ },
+ {
+  "at": 334.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Bought two million of land in Patagonia, Chile and"
+  }
+ },
+ {
+  "at": 334.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Bought two million of land in Patagonia, Chile and Latina."
+  }
+ },
+ {
+  "at": 335.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "Bought two million acres of land in Patagonia, Chile and Argentina.",
+   "start_s": 329.0,
+   "end_s": 334.8
+  },
+  "prism": [
+   0.16850176453590393,
+   0.07863298058509827
+  ],
+  "prism_s": 0.15
+ },
+ {
+  "at": 335.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To"
+  }
+ },
+ {
+  "at": 336.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To set up a"
+  }
+ },
+ {
+  "at": 336.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To set up a nature trust"
+  }
+ },
+ {
+  "at": 337.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To set up a nature trust. Fantastic"
+  }
+ },
+ {
+  "at": 338.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To set up a nature trust. Fantastic. In"
+  }
+ },
+ {
+  "at": 338.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To set up a nature trust. Fantastic. In fact, the poor"
+  }
+ },
+ {
+  "at": 339.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To set up a nature trust. Fantastic. In fact, the poor man die"
+  }
+ },
+ {
+  "at": 340.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To set up a nature trust. Fantastic. In fact, the poor man died"
+  }
+ }
+]

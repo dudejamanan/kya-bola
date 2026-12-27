@@ -1,0 +1,12 @@
+{
+ "iitm03": {"item": "vehicledynamics_iit", "file": "vehicledynamics03.ogv", "start": 1200, "title": "Vehicle Dynamics 3", "by": "R. Krishnakumar, IIT Madras", "licence": "CC BY 3.0"},
+ "iitm12": {"item": "vehicledynamics_iit", "file": "vehicledynamics12.ogv", "start": 1200, "title": "Vehicle Dynamics 12", "by": "R. Krishnakumar, IIT Madras", "licence": "CC BY 3.0"},
+ "iitm20": {"item": "vehicledynamics_iit", "file": "vehicledynamics20.ogv", "start": 1200, "title": "Vehicle Dynamics 20", "by": "R. Krishnakumar, IIT Madras", "licence": "CC BY 3.0"},
+ "study": {"item": "2010July11_StudySkills_SriShirdiSaiBabaSansthan-Hyderabad", "file": "100711_000-StudySkills-SriShirdiSaiBabaSansthan-.mp3", "start": 1200, "title": "Study Skills", "by": "V. Viswanadham", "licence": "CC BY 3.0"},
+ "values": {"item": "20091112_Human_Values_Acad_Staff_College_JNTU", "file": "091112_000-HumanValues-Acad.StaffCollegeJntu-.mp3", "start": 1200, "title": "Human Values", "by": "V. Viswanadham, JNTU", "licence": "public domain"},
+ "scifi": {"item": "CISRAWLectureSeriesIIAnilMenon", "file": "CIS RAW Lecture Series - II (Anil Menon).ogv", "start": 1200, "title": "Science fiction", "by": "Anil Menon, CIS", "licence": "CC BY-SA 3.0"},
+ "internet": {"item": "CISRAWLectureSeriesIDr.NishantShah", "file": "CIS RAW Lecture Series - I (Dr. Nishant Shah).ogv", "start": 1200, "title": "Histories of the internet", "by": "Nishant Shah, CIS", "licence": "CC BY-SA 4.0"},
+ "trust": {"item": "trusteeship", "file": "00peter-rony-desouza.mp3", "start": 1200, "title": "Trusteeship and Philanthropy", "by": "Peter Ronald deSouza, Goa Business School", "licence": "CC BY 4.0"},
+ "persona": {"item": "PersonalityDevelopmenthindi001", "file": "PersDevelp_Hi_001.mp3", "start": 120, "title": "Personality Development (in Hindi)", "by": "Shastri JC Philip", "licence": "public domain"},
+ "markets": {"item": "BadriSeshadriS.GurumurthyonLifeafterMarxandMarkets", "file": "2007_09_01_Gurumurthy.mp3", "start": 1200, "title": "Life after Marx and Markets", "by": "S. Gurumurthy, recorded by Badri Seshadri", "licence": "CC BY 2.5"}
+}

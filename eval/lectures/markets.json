@@ -1,0 +1,3824 @@
+[
+ {
+  "at": 1.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Donald Re"
+  }
+ },
+ {
+  "at": 2.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Donald Regan was the Prime Mi"
+  }
+ },
+ {
+  "at": 3.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Donald Regan was the Prime Minister for the"
+  }
+ },
+ {
+  "at": 3.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Donald Regan was the Prime Minister for the President."
+  }
+ },
+ {
+  "at": 3.9,
+  "m": {
+   "event": "transcript.final",
+   "text": "Ronald Reagan was the Prime Minister for the President.",
+   "start_s": 0.308,
+   "end_s": 3.8
+  },
+  "prism": [
+   0.898060142993927,
+   0.23657824099063873
+  ],
+  "prism_s": 0.33
+ },
+ {
+  "at": 5.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "There was a debate"
+  }
+ },
+ {
+  "at": 5.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "There was a debate in America"
+  }
+ },
+ {
+  "at": 6.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "There was a debate in America."
+  }
+ },
+ {
+  "at": 6.4,
+  "m": {
+   "event": "transcript.final",
+   "text": "There was a debate in America.",
+   "start_s": 3.8,
+   "end_s": 6.3
+  },
+  "prism": [
+   0.46235737204551697,
+   0.06480960547924042
+  ],
+  "prism_s": 0.08
+ },
+ {
+  "at": 7.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "As to whether"
+  }
+ },
+ {
+  "at": 8.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "As to whether America"
+  }
+ },
+ {
+  "at": 9.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "As to whether America should go to the"
+  }
+ },
+ {
+  "at": 10.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "As to whether America should go to the aid of Russi"
+  }
+ },
+ {
+  "at": 10.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "As to whether America should go to the aid of Russia and say"
+  }
+ },
+ {
+  "at": 11.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "As to whether America should go to the aid of Russia and say,"
+  }
+ },
+ {
+  "at": 12.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "As to whether America should go to the aid of Russia and say, see communism"
+  }
+ },
+ {
+  "at": 12.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "As to whether America should go to the aid of Russia and say, see communism cannot survive"
+  }
+ },
+ {
+  "at": 13.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "As to whether America should go to the aid of Russia and say, see communism cannot survive without our"
+  }
+ },
+ {
+  "at": 13.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "As to whether America should go to the aid of Russia and say, see communism cannot survive without our help."
+  }
+ },
+ {
+  "at": 13.9,
+  "m": {
+   "event": "transcript.final",
+   "text": "As to whether America should go to the aid of Russia and say, see, communism cannot survive without our help.",
+   "start_s": 6.3,
+   "end_s": 13.7
+  },
+  "prism": [
+   0.33872362971305847,
+   0.07143617421388626
+  ],
+  "prism_s": 0.14
+ },
+ {
+  "at": 15.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "This would be a"
+  }
+ },
+ {
+  "at": 16.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "This would be a benevolent approach"
+  }
+ },
+ {
+  "at": 17.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "This would be a benevolent approach."
+  }
+ },
+ {
+  "at": 17.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "This would be a benevolent approach.",
+   "start_s": 14.228,
+   "end_s": 17.0
+  },
+  "prism": [
+   0.47626182436943054,
+   0.04408387094736099
+  ],
+  "prism_s": 0.12
+ },
+ {
+  "at": 18.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "At the same time we"
+  }
+ },
+ {
+  "at": 18.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "At the same time we can prove"
+  }
+ },
+ {
+  "at": 19.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "At the same time we can prove our point"
+  }
+ },
+ {
+  "at": 20.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "At the same time we can prove our point that."
+  }
+ },
+ {
+  "at": 20.5,
+  "m": {
+   "event": "transcript.final",
+   "text": "At the same time we can prove our point that.",
+   "start_s": 17.0,
+   "end_s": 20.4
+  },
+  "prism": [
+   0.15751512348651886,
+   0.03476549685001373
+  ],
+  "prism_s": 0.75
+ },
+ {
+  "at": 22.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "He are we."
+  }
+ },
+ {
+  "at": 22.3,
+  "m": {
+   "event": "transcript.final",
+   "text": "Clear me.",
+   "start_s": 20.532,
+   "end_s": 22.2
+  },
+  "prism": [
+   0.04424893483519554,
+   0.11563223600387573
+  ],
+  "prism_s": 1.01
+ },
+ {
+  "at": 23.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Pictures."
+  }
+ },
+ {
+  "at": 23.6,
+  "m": {
+   "event": "transcript.final",
+   "text": "Lectures.",
+   "start_s": 22.2,
+   "end_s": 23.5
+  },
+  "prism": [
+   0.225676491856575,
+   0.036109693348407745
+  ],
+  "prism_s": 0.43
+ },
+ {
+  "at": 24.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because if the"
+  }
+ },
+ {
+  "at": 25.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because if the flu who has been fight"
+  }
+ },
+ {
+  "at": 26.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because if the flu who has been fighting against"
+  }
+ },
+ {
+  "at": 26.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because if the flu who has been fighting against us, he's going to"
+  }
+ },
+ {
+  "at": 27.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because if the flu who has been fighting against us, he's going to come to us"
+  }
+ },
+ {
+  "at": 28.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because if the flu who has been fighting against us, he's going to come to us with the bagging bowl"
+  }
+ },
+ {
+  "at": 28.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because if the flu who has been fighting against us, he's going to come to us with the bagging bowl and giving"
+  }
+ },
+ {
+  "at": 29.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because if the flu who has been fighting against us, he's going to come to us with the bagging bowl and giving some money"
+  }
+ },
+ {
+  "at": 30.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because if the flu who has been fighting against us, he's going to come to us with the bagging bowl and giving some money, and that"
+  }
+ },
+ {
+  "at": 31.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because if the flu who has been fighting against us, he's going to come to us with the bagging bowl and giving some money, and that is an acknowledgement"
+  }
+ },
+ {
+  "at": 31.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because if the flu who has been fighting against us, he's going to come to us with the bagging bowl and giving some money, and that is an acknowledgement in us"
+  }
+ },
+ {
+  "at": 32.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because if the flu who has been fighting against us, he's going to come to us with the bagging bowl and giving some money, and that is an acknowledgement in us."
+  }
+ },
+ {
+  "at": 32.2,
+  "m": {
+   "event": "transcript.final",
+   "text": "Because if the fellow who has been fighting against us is going to come to us with a begging bowl and we put some money, and that is an acknowledgement enough.",
+   "start_s": 23.5,
+   "end_s": 32.0
+  },
+  "prism": [
+   0.06534621119499207,
+   0.04682905599474907
+  ],
+  "prism_s": 0.22
+ },
+ {
+  "at": 34.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But"
+  }
+ },
+ {
+  "at": 35.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But Ruth"
+  }
+ },
+ {
+  "at": 35.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But Ruthless as they are"
+  }
+ },
+ {
+  "at": 36.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But Ruthless as they are and rightly"
+  }
+ },
+ {
+  "at": 37.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But Ruthless as they are and rightly so"
+  }
+ },
+ {
+  "at": 37.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But Ruthless as they are and rightly so because bo"
+  }
+ },
+ {
+  "at": 38.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But Ruthless as they are and rightly so because both are ruth"
+  }
+ },
+ {
+  "at": 38.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But Ruthless as they are and rightly so because both are ruthless and you"
+  }
+ },
+ {
+  "at": 39.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But Ruthless as they are and rightly so because both are ruthless and you can't expect"
+  }
+ },
+ {
+  "at": 40.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But Ruthless as they are and rightly so because both are ruthless and you can't expect one to be"
+  }
+ },
+ {
+  "at": 40.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But Ruthless as they are and rightly so because both are ruthless and you can't expect one to be compassionate"
+  }
+ },
+ {
+  "at": 41.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But Ruthless as they are and rightly so because both are ruthless and you can't expect one to be compassionate."
+  }
+ },
+ {
+  "at": 41.3,
+  "m": {
+   "event": "transcript.final",
+   "text": "But ruthless as they are, and rightly so, because both are ruthless and you can't expect one to be compassionate.",
+   "start_s": 33.684,
+   "end_s": 41.1
+  },
+  "prism": [
+   0.32434070110321045,
+   0.04810706526041031
+  ],
+  "prism_s": 0.42
+ },
+ {
+  "at": 42.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Is it nothing do"
+  }
+ },
+ {
+  "at": 43.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Is it nothing doing? Let"
+  }
+ },
+ {
+  "at": 43.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Is it nothing doing? Let them collapse"
+  }
+ },
+ {
+  "at": 44.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Is it nothing doing? Let them collapse. Let them"
+  }
+ },
+ {
+  "at": 45.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Is it nothing doing? Let them collapse. Let them die and"
+  }
+ },
+ {
+  "at": 45.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Is it nothing doing? Let them collapse. Let them die and die at our"
+  }
+ },
+ {
+  "at": 45.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Is it nothing doing? Let them collapse. Let them die and die at our feet."
+  }
+ },
+ {
+  "at": 46.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "There is nothing doing. Let them collapse, let them die and die at our feet.",
+   "start_s": 41.1,
+   "end_s": 45.9
+  },
+  "prism": [
+   0.05560579150915146,
+   0.042741548269987106
+  ],
+  "prism_s": 0.11
+ },
+ {
+  "at": 47.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "This"
+  }
+ },
+ {
+  "at": 47.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "This was the de"
+  }
+ },
+ {
+  "at": 48.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "This was the debate that was going on"
+  }
+ },
+ {
+  "at": 49.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "This was the debate that was going on in America"
+  }
+ },
+ {
+  "at": 49.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "This was the debate that was going on in America."
+  }
+ },
+ {
+  "at": 49.7,
+  "m": {
+   "event": "transcript.final",
+   "text": "This was the debate that was going on in America.",
+   "start_s": 46.42,
+   "end_s": 49.6
+  },
+  "prism": [
+   0.7228679656982422,
+   0.07943598181009293
+  ],
+  "prism_s": 0.08
+ },
+ {
+  "at": 50.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "You know what was the"
+  }
+ },
+ {
+  "at": 51.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "You know what was the mechanism"
+  }
+ },
+ {
+  "at": 52.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "You know what was the mechanism they devised"
+  }
+ },
+ {
+  "at": 52.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "You know what was the mechanism they devised for this? If you"
+  }
+ },
+ {
+  "at": 53.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "You know what was the mechanism they devised for this? If you are already in difficul"
+  }
+ },
+ {
+  "at": 54.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "You know what was the mechanism they devised for this? If you are already in difficulties and"
+  }
+ },
+ {
+  "at": 55.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "You know what was the mechanism they devised for this? If you are already in difficulties and you are competing"
+  }
+ },
+ {
+  "at": 55.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "You know what was the mechanism they devised for this? If you are already in difficulties and you are competing with me"
+  }
+ },
+ {
+  "at": 55.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "You know what was the mechanism they devised for this? If you are already in difficulties and you are competing with me."
+  }
+ },
+ {
+  "at": 55.7,
+  "m": {
+   "event": "transcript.final",
+   "text": "You know what was the mechanism they devised for this? If you are already in difficulties and you are competing with me.",
+   "start_s": 49.684,
+   "end_s": 55.5
+  },
+  "prism": [
+   0.15388859808444977,
+   0.04485967010259628
+  ],
+  "prism_s": 0.16
+ },
+ {
+  "at": 56.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And you can't"
+  }
+ },
+ {
+  "at": 57.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And you can't compete with me."
+  }
+ },
+ {
+  "at": 58.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And you can't compete with me. You don't"
+  }
+ },
+ {
+  "at": 58.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And you can't compete with me. You don't have the financial"
+  }
+ },
+ {
+  "at": 59.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And you can't compete with me. You don't have the financial power to compete with"
+  }
+ },
+ {
+  "at": 60.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And you can't compete with me. You don't have the financial power to compete with me. I will"
+  }
+ },
+ {
+  "at": 60.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And you can't compete with me. You don't have the financial power to compete with me. I will make you spend"
+  }
+ },
+ {
+  "at": 61.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And you can't compete with me. You don't have the financial power to compete with me. I will make you spend more"
+  }
+ },
+ {
+  "at": 61.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And you can't compete with me. You don't have the financial power to compete with me. I will make you spend more. And so"
+  }
+ },
+ {
+  "at": 62.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And you can't compete with me. You don't have the financial power to compete with me. I will make you spend more. And so they con"
+  }
+ },
+ {
+  "at": 63.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And you can't compete with me. You don't have the financial power to compete with me. I will make you spend more. And so they conceive the idea"
+  }
+ },
+ {
+  "at": 63.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And you can't compete with me. You don't have the financial power to compete with me. I will make you spend more. And so they conceive the idea of Star"
+  }
+ },
+ {
+  "at": 64.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And you can't compete with me. You don't have the financial power to compete with me. I will make you spend more. And so they conceive the idea of Star Wars."
+  }
+ },
+ {
+  "at": 64.6,
+  "m": {
+   "event": "transcript.final",
+   "text": "And you can't compete with me. You don't have the financial power to compete with me. I will make you spend more. And so they conceived the idea of Star Wars.",
+   "start_s": 55.5,
+   "end_s": 64.4
+  },
+  "prism": [
+   0.3231247365474701,
+   0.04160623252391815
+  ],
+  "prism_s": 0.15
+ },
+ {
+  "at": 66.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "They did not"
+  }
+ },
+ {
+  "at": 67.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "They did not spend one rupee"
+  }
+ },
+ {
+  "at": 68.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "They did not spend one rupee on Star War"
+  }
+ },
+ {
+  "at": 68.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "They did not spend one rupee on Star War."
+  }
+ },
+ {
+  "at": 68.6,
+  "m": {
+   "event": "transcript.final",
+   "text": "They did not spend one rupee on Star Wars.",
+   "start_s": 65.492,
+   "end_s": 68.5
+  },
+  "prism": [
+   0.1436324268579483,
+   0.07444451749324799
+  ],
+  "prism_s": 0.06
+ },
+ {
+  "at": 69.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But they said"
+  }
+ },
+ {
+  "at": 70.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But they said we will commit"
+  }
+ },
+ {
+  "at": 71.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But they said we will commit one trill"
+  }
+ },
+ {
+  "at": 71.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But they said we will commit one trillion dollar"
+  }
+ },
+ {
+  "at": 72.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But they said we will commit one trillion dollar first"
+  }
+ },
+ {
+  "at": 72.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But they said we will commit one trillion dollar first hour."
+  }
+ },
+ {
+  "at": 72.9,
+  "m": {
+   "event": "transcript.final",
+   "text": "But they said we will commit one trillion dollar first.",
+   "start_s": 68.628,
+   "end_s": 72.7
+  },
+  "prism": [
+   0.1133965253829956,
+   0.08306501060724258
+  ],
+  "prism_s": 0.08
+ },
+ {
+  "at": 74.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "One"
+  }
+ },
+ {
+  "at": 74.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "One trillion dollar"
+  }
+ },
+ {
+  "at": 75.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "One trillion dollar twelve"
+  }
+ },
+ {
+  "at": 76.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "One trillion dollar twelve varsha"
+  }
+ },
+ {
+  "at": 76.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "One trillion dollar twelve varsha moof."
+  }
+ },
+ {
+  "at": 76.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "One trillion dollar? Where will Russia go?",
+   "start_s": 72.788,
+   "end_s": 76.0
+  },
+  "prism": [
+   0.20287469029426575,
+   0.06256643682718277
+  ],
+  "prism_s": 0.08
+ },
+ {
+  "at": 77.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So Russia"
+  }
+ },
+ {
+  "at": 77.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So Russia had to"
+  }
+ },
+ {
+  "at": 78.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So Russia had to mount its own"
+  }
+ },
+ {
+  "at": 79.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So Russia had to mount its own counter to"
+  }
+ },
+ {
+  "at": 79.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So Russia had to mount its own counter to Star War"
+  }
+ },
+ {
+  "at": 79.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So Russia had to mount its own counter to Star Wars."
+  }
+ },
+ {
+  "at": 80.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "So Russia had to mount its own counter to Star War.",
+   "start_s": 76.116,
+   "end_s": 79.9
+  },
+  "prism": [
+   0.855124831199646,
+   0.06279414892196655
+  ],
+  "prism_s": 1.21
+ },
+ {
+  "at": 82.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "With the result."
+  }
+ },
+ {
+  "at": 82.6,
+  "m": {
+   "event": "transcript.final",
+   "text": "In the self.",
+   "start_s": 81.076,
+   "end_s": 82.5
+  },
+  "prism": [
+   0.1576792299747467,
+   0.06065184995532036
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 84.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "All the Russians"
+  }
+ },
+ {
+  "at": 85.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "All the Russians could not do"
+  }
+ },
+ {
+  "at": 86.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "All the Russians could not do. They attempted"
+  }
+ },
+ {
+  "at": 87.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "All the Russians could not do. They attempted to do"
+  }
+ },
+ {
+  "at": 88.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "All the Russians could not do. They attempted to do. And"
+  }
+ },
+ {
+  "at": 88.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "All the Russians could not do. They attempted to do. And a person which would have"
+  }
+ },
+ {
+  "at": 89.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "All the Russians could not do. They attempted to do. And a person which would have taken place three"
+  }
+ },
+ {
+  "at": 90.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "All the Russians could not do. They attempted to do. And a person which would have taken place three decades from"
+  }
+ },
+ {
+  "at": 90.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "All the Russians could not do. They attempted to do. And a person which would have taken place three decades from now"
+  }
+ },
+ {
+  "at": 91.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "All the Russians could not do. They attempted to do. And a person which would have taken place three decades from now took place"
+  }
+ },
+ {
+  "at": 92.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "All the Russians could not do. They attempted to do. And a person which would have taken place three decades from now took place within a"
+  }
+ },
+ {
+  "at": 92.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "All the Russians could not do. They attempted to do. And a person which would have taken place three decades from now took place within a decade."
+  }
+ },
+ {
+  "at": 92.7,
+  "m": {
+   "event": "transcript.final",
+   "text": "What the Russians could not do, they attempted to do. And a collapse which would have taken place 3 decades from now, took place within a decade.",
+   "start_s": 82.868,
+   "end_s": 92.4
+  },
+  "prism": [
+   0.2525460422039032,
+   0.11736411601305008
+  ],
+  "prism_s": 0.15
+ },
+ {
+  "at": 93.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So"
+  }
+ },
+ {
+  "at": 94.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So you can understand how"
+  }
+ },
+ {
+  "at": 95.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So you can understand how global"
+  }
+ },
+ {
+  "at": 95.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So you can understand how global power"
+  }
+ },
+ {
+  "at": 96.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So you can understand how global powers target"
+  }
+ },
+ {
+  "at": 96.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So you can understand how global powers target each other because"
+  }
+ },
+ {
+  "at": 97.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So you can understand how global powers target each other because both are"
+  }
+ },
+ {
+  "at": 98.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So you can understand how global powers target each other because both are acuity powers"
+  }
+ },
+ {
+  "at": 98.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So you can understand how global powers target each other because both are acuity powers, strong powers"
+  }
+ },
+ {
+  "at": 100.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So you can understand how global powers target each other because both are acuity powers, strong powers, ruthless"
+  }
+ },
+ {
+  "at": 100.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So you can understand how global powers target each other because both are acuity powers, strong powers, ruthless powers"
+  }
+ },
+ {
+  "at": 100.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So you can understand how global powers target each other because both are acuity powers, strong powers, ruthless powers."
+  }
+ },
+ {
+  "at": 100.9,
+  "m": {
+   "event": "transcript.final",
+   "text": "So you can understand how global powers target each other because both are acuity powers, strong powers, ruthless powers.",
+   "start_s": 92.532,
+   "end_s": 100.8
+  },
+  "prism": [
+   0.8736685514450073,
+   0.03658374026417732
+  ],
+  "prism_s": 0.15
+ },
+ {
+  "at": 103.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And the fundamental"
+  }
+ },
+ {
+  "at": 104.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And the fundamental difference between"
+  }
+ },
+ {
+  "at": 104.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And the fundamental difference between the two is"
+  }
+ },
+ {
+  "at": 105.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And the fundamental difference between the two is."
+  }
+ },
+ {
+  "at": 105.6,
+  "m": {
+   "event": "transcript.final",
+   "text": "And the fundamental difference between the two is.",
+   "start_s": 102.164,
+   "end_s": 105.5
+  },
+  "prism": [
+   0.3348289728164673,
+   0.08999672532081604
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 106.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "One say"
+  }
+ },
+ {
+  "at": 107.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "One says there has to be"
+  }
+ },
+ {
+  "at": 108.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "One says there has to be individuali"
+  }
+ },
+ {
+  "at": 108.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "One says there has to be individualism but co"
+  }
+ },
+ {
+  "at": 109.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "One says there has to be individualism but collectivized"
+  }
+ },
+ {
+  "at": 110.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "One says there has to be individualism but collectivized under the state"
+  }
+ },
+ {
+  "at": 110.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "One says there has to be individualism but collectivized under the state where the state"
+  }
+ },
+ {
+  "at": 111.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "One says there has to be individualism but collectivized under the state where the state will disappear ul"
+  }
+ },
+ {
+  "at": 111.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "One says there has to be individualism but collectivized under the state where the state will disappear ultimately all"
+  }
+ },
+ {
+  "at": 112.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "One says there has to be individualism but collectivized under the state where the state will disappear ultimately all individuals"
+  }
+ },
+ {
+  "at": 113.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "One says there has to be individualism but collectivized under the state where the state will disappear ultimately all individuals geographically"
+  }
+ },
+ {
+  "at": 113.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "One says there has to be individualism but collectivized under the state where the state will disappear ultimately all individuals geographically. Like"
+  }
+ },
+ {
+  "at": 114.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "One says there has to be individualism but collectivized under the state where the state will disappear ultimately all individuals geographically. Like our"
+  }
+ },
+ {
+  "at": 115.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "One says there has to be individualism but collectivized under the state where the state will disappear ultimately all individuals geographically. Like our krita yuga"
+  }
+ },
+ {
+  "at": 115.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "One says there has to be individualism but collectivized under the state where the state will disappear ultimately all individuals geographically. Like our krita yuga."
+  }
+ },
+ {
+  "at": 115.4,
+  "m": {
+   "event": "transcript.final",
+   "text": "One says there has to be individualism but collectivized under the state where the state will disappear ultimately all individuals will happily like our Krita Yuga.",
+   "start_s": 105.5,
+   "end_s": 115.2
+  },
+  "prism": [
+   0.6300227642059326,
+   0.044844307005405426
+  ],
+  "prism_s": 0.16
+ },
+ {
+  "at": 117.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Communism"
+  }
+ },
+ {
+  "at": 118.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Communism began"
+  }
+ },
+ {
+  "at": 118.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Communism began."
+  }
+ },
+ {
+  "at": 118.5,
+  "m": {
+   "event": "transcript.final",
+   "text": "Communism began.",
+   "start_s": 116.18,
+   "end_s": 118.5
+  },
+  "prism": [
+   0.9123018980026245,
+   0.09997846186161041
+  ],
+  "prism_s": 0.32
+ },
+ {
+  "at": 120.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "With Kalu"
+  }
+ },
+ {
+  "at": 121.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "With Kaluga"
+  }
+ },
+ {
+  "at": 121.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "With Kaluga and try to"
+  }
+ },
+ {
+  "at": 122.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "With Kaluga and try to end up"
+  }
+ },
+ {
+  "at": 123.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "With Kaluga and try to end up in Kritu"
+  }
+ },
+ {
+  "at": 123.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "With Kaluga and try to end up in Krituga."
+  }
+ },
+ {
+  "at": 123.3,
+  "m": {
+   "event": "transcript.final",
+   "text": "with Kaliyuga and try to end up in Krita Yuga.",
+   "start_s": 118.676,
+   "end_s": 123.2
+  },
+  "prism": [
+   0.4737018942832947,
+   0.06182463839650154
+  ],
+  "prism_s": 0.1
+ },
+ {
+  "at": 125.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Estate"
+  }
+ },
+ {
+  "at": 125.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Estateless society"
+  }
+ },
+ {
+  "at": 126.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Estateless society where everybody"
+  }
+ },
+ {
+  "at": 127.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Estateless society where everybody is happy"
+  }
+ },
+ {
+  "at": 127.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Estateless society where everybody is happy, no police"
+  }
+ },
+ {
+  "at": 128.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Estateless society where everybody is happy, no policeman need"
+  }
+ },
+ {
+  "at": 129.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Estateless society where everybody is happy, no policeman needed, no prime minister"
+  }
+ },
+ {
+  "at": 129.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Estateless society where everybody is happy, no policeman needed, no prime minister is nigga"
+  }
+ },
+ {
+  "at": 131.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Estateless society where everybody is happy, no policeman needed, no prime minister is nigga. The world"
+  }
+ },
+ {
+  "at": 131.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Estateless society where everybody is happy, no policeman needed, no prime minister is nigga. The world doesn't"
+  }
+ },
+ {
+  "at": 132.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Estateless society where everybody is happy, no policeman needed, no prime minister is nigga. The world doesn't need a government"
+  }
+ },
+ {
+  "at": 132.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Estateless society where everybody is happy, no policeman needed, no prime minister is nigga. The world doesn't need a government. This is"
+  }
+ },
+ {
+  "at": 133.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Estateless society where everybody is happy, no policeman needed, no prime minister is nigga. The world doesn't need a government. This is the extent"
+  }
+ },
+ {
+  "at": 134.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Estateless society where everybody is happy, no policeman needed, no prime minister is nigga. The world doesn't need a government. This is the extent to which the the"
+  }
+ },
+ {
+  "at": 134.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Estateless society where everybody is happy, no policeman needed, no prime minister is nigga. The world doesn't need a government. This is the extent to which the theoretical exposition of"
+  }
+ },
+ {
+  "at": 135.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Estateless society where everybody is happy, no policeman needed, no prime minister is nigga. The world doesn't need a government. This is the extent to which the theoretical exposition of commun"
+  }
+ },
+ {
+  "at": 136.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Estateless society where everybody is happy, no policeman needed, no prime minister is nigga. The world doesn't need a government. This is the extent to which the theoretical exposition of communism took the"
+  }
+ },
+ {
+  "at": 136.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Estateless society where everybody is happy, no policeman needed, no prime minister is nigga. The world doesn't need a government. This is the extent to which the theoretical exposition of communism took the world to and made"
+  }
+ },
+ {
+  "at": 137.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Estateless society where everybody is happy, no policeman needed, no prime minister is nigga. The world doesn't need a government. This is the extent to which the theoretical exposition of communism took the world to and made the world be"
+  }
+ },
+ {
+  "at": 137.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Estateless society where everybody is happy, no policeman needed, no prime minister is nigga. The world doesn't need a government. This is the extent to which the theoretical exposition of communism took the world to and made the world believe."
+  }
+ },
+ {
+  "at": 138.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "A stateless society where everybody is happy, no policemen are needed, no prime minister is needed. The world doesn't need a government. This is the extent to which the theoretical exposition of communism took the world to and made the world believe.",
+   "start_s": 123.764,
+   "end_s": 137.7
+  },
+  "prism": [
+   0.8534510731697083,
+   0.03259311616420746
+  ],
+  "prism_s": 0.67
+ },
+ {
+  "at": 140.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "He knew from"
+  }
+ },
+ {
+  "at": 141.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "He knew from our experience"
+  }
+ },
+ {
+  "at": 141.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "He knew from our experience."
+  }
+ },
+ {
+  "at": 142.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "He knew from our experience.",
+   "start_s": 139.508,
+   "end_s": 141.9
+  },
+  "prism": [
+   0.09312177449464798,
+   0.05094423145055771
+  ],
+  "prism_s": 0.06
+ },
+ {
+  "at": 143.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That we"
+  }
+ },
+ {
+  "at": 143.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That we have moved away from"
+  }
+ },
+ {
+  "at": 144.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That we have moved away from Krishiyuga"
+  }
+ },
+ {
+  "at": 145.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That we have moved away from Krishiyuga into Kaliyuga"
+  }
+ },
+ {
+  "at": 145.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That we have moved away from Krishiyuga into Kaliyuga, you have to understand"
+  }
+ },
+ {
+  "at": 147.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That we have moved away from Krishiyuga into Kaliyuga, you have to understand with the world"
+  }
+ },
+ {
+  "at": 147.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That we have moved away from Krishiyuga into Kaliyuga, you have to understand with the world is a tough"
+  }
+ },
+ {
+  "at": 148.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That we have moved away from Krishiyuga into Kaliyuga, you have to understand with the world is a tough word."
+  }
+ },
+ {
+  "at": 148.2,
+  "m": {
+   "event": "transcript.final",
+   "text": "That we have moved away from Krita Yuga into Kali Yuga, you have to understand this, the world is a tough world.",
+   "start_s": 141.9,
+   "end_s": 148.0
+  },
+  "prism": [
+   0.5974381566047668,
+   0.04979546368122101
+  ],
+  "prism_s": 0.14
+ },
+ {
+  "at": 149.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So"
+  }
+ },
+ {
+  "at": 149.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So we may"
+  }
+ },
+ {
+  "at": 150.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So we may have people prac"
+  }
+ },
+ {
+  "at": 151.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So we may have people practical"
+  }
+ },
+ {
+  "at": 151.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So we may have people practical or people"
+  }
+ },
+ {
+  "at": 152.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So we may have people practical or people are in difficulties"
+  }
+ },
+ {
+  "at": 153.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So we may have people practical or people are in difficulties they know they"
+  }
+ },
+ {
+  "at": 153.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So we may have people practical or people are in difficulties they know they have to be in difficul"
+  }
+ },
+ {
+  "at": 154.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So we may have people practical or people are in difficulties they know they have to be in difficulties and they have"
+  }
+ },
+ {
+  "at": 155.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So we may have people practical or people are in difficulties they know they have to be in difficulties and they have to tackle"
+  }
+ },
+ {
+  "at": 155.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So we may have people practical or people are in difficulties they know they have to be in difficulties and they have to tackle those difficulties."
+  }
+ },
+ {
+  "at": 155.5,
+  "m": {
+   "event": "transcript.final",
+   "text": "So we made our people practical. If our people are in difficulties, they know they have to be in difficulties and they have to tackle the difficulties.",
+   "start_s": 148.34,
+   "end_s": 155.3
+  },
+  "prism": [
+   0.2869787812232971,
+   0.029782794415950775
+  ],
+  "prism_s": 0.14
+ },
+ {
+  "at": 156.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But"
+  }
+ },
+ {
+  "at": 157.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But communism will"
+  }
+ },
+ {
+  "at": 157.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But communism will reverse. You need"
+  }
+ },
+ {
+  "at": 158.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But communism will reverse. You need not have to be being"
+  }
+ },
+ {
+  "at": 159.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But communism will reverse. You need not have to be being difficulty"
+  }
+ },
+ {
+  "at": 159.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But communism will reverse. You need not have to be being difficulty. See"
+  }
+ },
+ {
+  "at": 160.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But communism will reverse. You need not have to be being difficulty. See the world"
+  }
+ },
+ {
+  "at": 161.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But communism will reverse. You need not have to be being difficulty. See the world we are projec"
+  }
+ },
+ {
+  "at": 161.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But communism will reverse. You need not have to be being difficulty. See the world we are projecting to"
+  }
+ },
+ {
+  "at": 161.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But communism will reverse. You need not have to be being difficulty. See the world we are projecting to."
+  }
+ },
+ {
+  "at": 162.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "But communism did the reverse. You need not have any difficulty. See the world we are projecting to.",
+   "start_s": 155.572,
+   "end_s": 161.8
+  },
+  "prism": [
+   0.8058961033821106,
+   0.06808348745107651
+  ],
+  "prism_s": 0.21
+ },
+ {
+  "at": 163.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "See"
+  }
+ },
+ {
+  "at": 163.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "See the consequence"
+  }
+ },
+ {
+  "at": 164.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "See the consequence of it."
+  }
+ },
+ {
+  "at": 164.4,
+  "m": {
+   "event": "transcript.final",
+   "text": "See the consequence of it.",
+   "start_s": 162.004,
+   "end_s": 164.3
+  },
+  "prism": [
+   0.07427962124347687,
+   0.12657837569713593
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 166.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The amount of"
+  }
+ },
+ {
+  "at": 167.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The amount of depth and destru"
+  }
+ },
+ {
+  "at": 168.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The amount of depth and destruction"
+  }
+ },
+ {
+  "at": 168.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The amount of depth and destruction this ideology"
+  }
+ },
+ {
+  "at": 169.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The amount of depth and destruction this ideology caused by"
+  }
+ },
+ {
+  "at": 170.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The amount of depth and destruction this ideology caused by binding the"
+  }
+ },
+ {
+  "at": 170.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The amount of depth and destruction this ideology caused by binding the world to believe"
+  }
+ },
+ {
+  "at": 171.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The amount of depth and destruction this ideology caused by binding the world to believe that it is tak"
+  }
+ },
+ {
+  "at": 172.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The amount of depth and destruction this ideology caused by binding the world to believe that it is taking them"
+  }
+ },
+ {
+  "at": 172.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The amount of depth and destruction this ideology caused by binding the world to believe that it is taking them to"
+  }
+ },
+ {
+  "at": 173.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The amount of depth and destruction this ideology caused by binding the world to believe that it is taking them to utopia"
+  }
+ },
+ {
+  "at": 173.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The amount of depth and destruction this ideology caused by binding the world to believe that it is taking them to utopia on this ear"
+  }
+ },
+ {
+  "at": 174.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The amount of depth and destruction this ideology caused by binding the world to believe that it is taking them to utopia on this earth."
+  }
+ },
+ {
+  "at": 174.5,
+  "m": {
+   "event": "transcript.final",
+   "text": "The amount of death and destruction this ideology caused by blinding the world to believe that it is taking them to utopia on this earth.",
+   "start_s": 164.628,
+   "end_s": 174.3
+  },
+  "prism": [
+   0.3669414520263672,
+   0.05549312010407448
+  ],
+  "prism_s": 0.13
+ },
+ {
+  "at": 178.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In that chapter"
+  }
+ },
+ {
+  "at": 179.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In that chapter oven"
+  }
+ },
+ {
+  "at": 179.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In that chapter oven and the"
+  }
+ },
+ {
+  "at": 180.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In that chapter oven and the victors climbing"
+  }
+ },
+ {
+  "at": 181.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In that chapter oven and the victors climbing yes we"
+  }
+ },
+ {
+  "at": 181.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In that chapter oven and the victors climbing yes we are one."
+  }
+ },
+ {
+  "at": 181.9,
+  "m": {
+   "event": "transcript.final",
+   "text": "With that chapter over, and the victors claiming yes we have won.",
+   "start_s": 177.236,
+   "end_s": 181.8
+  },
+  "prism": [
+   0.13898640871047974,
+   0.11351200938224792
+  ],
+  "prism_s": 0.41
+ },
+ {
+  "at": 183.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "What is the retrieval"
+  }
+ },
+ {
+  "at": 184.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "What is the retrieval that was claimed?"
+  }
+ },
+ {
+  "at": 184.5,
+  "m": {
+   "event": "transcript.final",
+   "text": "What is the victory that was claimed?",
+   "start_s": 182.196,
+   "end_s": 184.4
+  },
+  "prism": [
+   0.3411939740180969,
+   0.10031397640705109
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 186.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The victory was"
+  }
+ },
+ {
+  "at": 186.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The victory was."
+  }
+ },
+ {
+  "at": 186.7,
+  "m": {
+   "event": "transcript.final",
+   "text": "The victory was.",
+   "start_s": 184.852,
+   "end_s": 186.6
+  },
+  "prism": [
+   0.11315475404262543,
+   0.1327427476644516
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 188.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That"
+  }
+ },
+ {
+  "at": 189.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That liberal democracy"
+  }
+ },
+ {
+  "at": 190.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That liberal democracy and"
+  }
+ },
+ {
+  "at": 191.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That liberal democracy and market capi"
+  }
+ },
+ {
+  "at": 192.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That liberal democracy and market capitalism"
+  }
+ },
+ {
+  "at": 192.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That liberal democracy and market capitalism."
+  }
+ },
+ {
+  "at": 192.6,
+  "m": {
+   "event": "transcript.final",
+   "text": "That liberal democracy and market capitalism.",
+   "start_s": 187.508,
+   "end_s": 192.5
+  },
+  "prism": [
+   0.8578881621360779,
+   0.060232020914554596
+  ],
+  "prism_s": 0.16
+ },
+ {
+  "at": 194.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Have"
+  }
+ },
+ {
+  "at": 195.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Have won the"
+  }
+ },
+ {
+  "at": 195.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Have won the war again"
+  }
+ },
+ {
+  "at": 196.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Have won the war against."
+  }
+ },
+ {
+  "at": 196.2,
+  "m": {
+   "event": "transcript.final",
+   "text": "Have won the war against.",
+   "start_s": 192.5,
+   "end_s": 196.1
+  },
+  "prism": [
+   0.0645589753985405,
+   0.1464831382036209
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 197.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Autocra"
+  }
+ },
+ {
+  "at": 198.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Autocracy"
+  }
+ },
+ {
+  "at": 198.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Autocracy and econo"
+  }
+ },
+ {
+  "at": 199.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Autocracy and economic"
+  }
+ },
+ {
+  "at": 199.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Autocracy and economic dictator"
+  }
+ },
+ {
+  "at": 200.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Autocracy and economic dictatorship."
+  }
+ },
+ {
+  "at": 200.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "Autocracy and economic development.",
+   "start_s": 196.1,
+   "end_s": 200.0
+  },
+  "prism": [
+   0.9156057834625244,
+   0.045798275619745255
+  ],
+  "prism_s": 0.65
+ },
+ {
+  "at": 200.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Politi"
+  }
+ },
+ {
+  "at": 201.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Political autocra"
+  }
+ },
+ {
+  "at": 201.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Political autocracy and economic"
+  }
+ },
+ {
+  "at": 202.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Political autocracy and economic dictator"
+  }
+ },
+ {
+  "at": 203.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Political autocracy and economic dictatorship have been"
+  }
+ },
+ {
+  "at": 203.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Political autocracy and economic dictatorship have been defeated by"
+  }
+ },
+ {
+  "at": 204.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Political autocracy and economic dictatorship have been defeated by."
+  }
+ },
+ {
+  "at": 204.6,
+  "m": {
+   "event": "transcript.final",
+   "text": "Political autocracy and economic dictatorship have been defeated by.",
+   "start_s": 200.0,
+   "end_s": 204.3
+  },
+  "prism": [
+   0.8722458481788635,
+   0.13851092755794525
+  ],
+  "prism_s": 0.34
+ },
+ {
+  "at": 205.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Liberal democracy"
+  }
+ },
+ {
+  "at": 206.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Liberal democracy and mar"
+  }
+ },
+ {
+  "at": 206.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Liberal democracy and market capitali"
+  }
+ },
+ {
+  "at": 207.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Liberal democracy and market capitalists. This"
+  }
+ },
+ {
+  "at": 208.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Liberal democracy and market capitalists. This is the most"
+  }
+ },
+ {
+  "at": 208.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Liberal democracy and market capitalists. This is the most important"
+  }
+ },
+ {
+  "at": 209.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Liberal democracy and market capitalists. This is the most important part"
+  }
+ },
+ {
+  "at": 210.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Liberal democracy and market capitalists. This is the most important part of liberali"
+  }
+ },
+ {
+  "at": 210.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Liberal democracy and market capitalists. This is the most important part of liberalization."
+  }
+ },
+ {
+  "at": 210.5,
+  "m": {
+   "event": "transcript.final",
+   "text": "Liberal democracy and market capitalism. This is the most important part of globalization.",
+   "start_s": 204.3,
+   "end_s": 210.4
+  },
+  "prism": [
+   0.967228889465332,
+   0.09236682951450348
+  ],
+  "prism_s": 0.16
+ },
+ {
+  "at": 212.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "There is a theo"
+  }
+ },
+ {
+  "at": 213.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "There is a theoretical or philosop"
+  }
+ },
+ {
+  "at": 213.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "There is a theoretical or philosophic basis"
+  }
+ },
+ {
+  "at": 214.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "There is a theoretical or philosophic basis for the globalization"
+  }
+ },
+ {
+  "at": 215.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "There is a theoretical or philosophic basis for the globalization about which"
+  }
+ },
+ {
+  "at": 215.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "There is a theoretical or philosophic basis for the globalization about which we are all talking"
+  }
+ },
+ {
+  "at": 216.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "There is a theoretical or philosophic basis for the globalization about which we are all talking about media and tal"
+  }
+ },
+ {
+  "at": 217.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "There is a theoretical or philosophic basis for the globalization about which we are all talking about media and talking our econo"
+  }
+ },
+ {
+  "at": 217.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "There is a theoretical or philosophic basis for the globalization about which we are all talking about media and talking our economists are talking"
+  }
+ },
+ {
+  "at": 218.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "There is a theoretical or philosophic basis for the globalization about which we are all talking about media and talking our economists are talking about kind of"
+  }
+ },
+ {
+  "at": 218.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "There is a theoretical or philosophic basis for the globalization about which we are all talking about media and talking our economists are talking about kind of speed."
+  }
+ },
+ {
+  "at": 219.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "There is a theoretical or philosophic basis for the globalization about which we are all talking, our media is talking, our economists are talking, our philosophers are talking.",
+   "start_s": 211.22,
+   "end_s": 218.7
+  },
+  "prism": [
+   0.8466470837593079,
+   0.04226680099964142
+  ],
+  "prism_s": 0.17
+ },
+ {
+  "at": 220.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Or anywhere"
+  }
+ },
+ {
+  "at": 220.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Or anywhere else industry is"
+  }
+ },
+ {
+  "at": 221.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Or anywhere else industry is taught me. So"
+  }
+ },
+ {
+  "at": 221.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Or anywhere else industry is taught me. So understanding what"
+  }
+ },
+ {
+  "at": 222.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Or anywhere else industry is taught me. So understanding what is being"
+  }
+ },
+ {
+  "at": 223.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Or anywhere else industry is taught me. So understanding what is being taught."
+  }
+ },
+ {
+  "at": 223.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "Or anyone else to speak without understanding what is being talked.",
+   "start_s": 218.7,
+   "end_s": 223.0
+  },
+  "prism": [
+   0.0994623452425003,
+   0.029063833877444267
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 225.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When we are talking about"
+  }
+ },
+ {
+  "at": 226.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When we are talking about capitalism"
+  }
+ },
+ {
+  "at": 226.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When we are talking about capitalism, we are not talking about"
+  }
+ },
+ {
+  "at": 227.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When we are talking about capitalism, we are not talking about foreign"
+  }
+ },
+ {
+  "at": 227.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When we are talking about capitalism, we are not talking about foreign industry."
+  }
+ },
+ {
+  "at": 227.9,
+  "m": {
+   "event": "transcript.final",
+   "text": "When we are talking about capitalism, we are not talking about foreign investment.",
+   "start_s": 224.052,
+   "end_s": 227.8
+  },
+  "prism": [
+   0.9591088891029358,
+   0.058720868080854416
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 229.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When we are talking about"
+  }
+ },
+ {
+  "at": 230.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When we are talking about globalization"
+  }
+ },
+ {
+  "at": 231.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When we are talking about globalization, we are not talking about"
+  }
+ },
+ {
+  "at": 231.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When we are talking about globalization, we are not talking about exports"
+  }
+ },
+ {
+  "at": 232.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When we are talking about globalization, we are not talking about exports or foreign trade"
+  }
+ },
+ {
+  "at": 233.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When we are talking about globalization, we are not talking about exports or foreign trade."
+  }
+ },
+ {
+  "at": 233.4,
+  "m": {
+   "event": "transcript.final",
+   "text": "When we are talking about globalization, we are not talking about exports or foreign trade.",
+   "start_s": 228.212,
+   "end_s": 233.3
+  },
+  "prism": [
+   0.938318133354187,
+   0.044419772922992706
+  ],
+  "prism_s": 0.16
+ },
+ {
+  "at": 234.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "We are talking"
+  }
+ },
+ {
+  "at": 235.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "We are talking about something"
+  }
+ },
+ {
+  "at": 235.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "We are talking about something far"
+  }
+ },
+ {
+  "at": 236.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "We are talking about something far more seriou"
+  }
+ },
+ {
+  "at": 237.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "We are talking about something far more serious and pro"
+  }
+ },
+ {
+  "at": 237.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "We are talking about something far more serious and profound."
+  }
+ },
+ {
+  "at": 237.8,
+  "m": {
+   "event": "transcript.final",
+   "text": "We are talking about something far more serious and profound.",
+   "start_s": 233.492,
+   "end_s": 237.7
+  },
+  "prism": [
+   0.21920886635780334,
+   0.042929548770189285
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 239.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And unless you under"
+  }
+ },
+ {
+  "at": 240.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And unless you understand"
+  }
+ },
+ {
+  "at": 241.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And unless you understand the criticality of"
+  }
+ },
+ {
+  "at": 241.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And unless you understand the criticality of the situation"
+  }
+ },
+ {
+  "at": 242.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And unless you understand the criticality of the situation, you will"
+  }
+ },
+ {
+  "at": 242.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And unless you understand the criticality of the situation, you will not be able to"
+  }
+ },
+ {
+  "at": 243.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And unless you understand the criticality of the situation, you will not be able to appreciate"
+  }
+ },
+ {
+  "at": 244.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And unless you understand the criticality of the situation, you will not be able to appreciate the risk and the"
+  }
+ },
+ {
+  "at": 244.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And unless you understand the criticality of the situation, you will not be able to appreciate the risk and the dangers inherent"
+  }
+ },
+ {
+  "at": 245.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And unless you understand the criticality of the situation, you will not be able to appreciate the risk and the dangers inherent in the"
+  }
+ },
+ {
+  "at": 245.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And unless you understand the criticality of the situation, you will not be able to appreciate the risk and the dangers inherent in the doctor."
+  }
+ },
+ {
+  "at": 245.8,
+  "m": {
+   "event": "transcript.final",
+   "text": "And unless you understand the criticality of the situation, you will not be able to appreciate the risk and the dangers inherent in this option.",
+   "start_s": 238.196,
+   "end_s": 245.6
+  },
+  "prism": [
+   0.40343740582466125,
+   0.04207204654812813
+  ],
+  "prism_s": 0.15
+ },
+ {
+  "at": 249.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And they said"
+  }
+ },
+ {
+  "at": 250.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And they said that it is"
+  }
+ },
+ {
+  "at": 250.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And they said that it is end of history"
+  }
+ },
+ {
+  "at": 251.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And they said that it is end of history and the rest of"
+  }
+ },
+ {
+  "at": 252.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And they said that it is end of history and the rest of the world will have"
+  }
+ },
+ {
+  "at": 252.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And they said that it is end of history and the rest of the world will have to follow the"
+  }
+ },
+ {
+  "at": 253.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And they said that it is end of history and the rest of the world will have to follow the West."
+  }
+ },
+ {
+  "at": 253.4,
+  "m": {
+   "event": "transcript.final",
+   "text": "And when they said that it is end of history and the rest of the world will have to follow the West.",
+   "start_s": 247.476,
+   "end_s": 253.3
+  },
+  "prism": [
+   0.6869191527366638,
+   0.058460380882024765
+  ],
+  "prism_s": 0.13
+ },
+ {
+  "at": 255.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The entire world"
+  }
+ },
+ {
+  "at": 256.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The entire world was looking at"
+  }
+ },
+ {
+  "at": 257.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The entire world was looking at America"
+  }
+ },
+ {
+  "at": 257.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The entire world was looking at America."
+  }
+ },
+ {
+  "at": 257.6,
+  "m": {
+   "event": "transcript.final",
+   "text": "The entire world was looking at America.",
+   "start_s": 253.3,
+   "end_s": 257.4
+  },
+  "prism": [
+   0.3222160041332245,
+   0.13227355480194092
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 259.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "As the final"
+  }
+ },
+ {
+  "at": 260.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "As the final destination"
+  }
+ },
+ {
+  "at": 261.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "As the final destination."
+  }
+ },
+ {
+  "at": 261.2,
+  "m": {
+   "event": "transcript.final",
+   "text": "As the final destination.",
+   "start_s": 258.452,
+   "end_s": 261.1
+  },
+  "prism": [
+   0.1085808202624321,
+   0.062457796186208725
+  ],
+  "prism_s": 0.06
+ },
+ {
+  "at": 263.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And"
+  }
+ },
+ {
+  "at": 263.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And it was"
+  }
+ },
+ {
+  "at": 264.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And it was the beginning and it"
+  }
+ },
+ {
+  "at": 265.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And it was the beginning and it was the initia"
+  }
+ },
+ {
+  "at": 265.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And it was the beginning and it was the initiator it was"
+  }
+ },
+ {
+  "at": 266.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And it was the beginning and it was the initiator it was the."
+  }
+ },
+ {
+  "at": 266.6,
+  "m": {
+   "event": "transcript.final",
+   "text": "And it was the beginning and it was the initiator, it was the.",
+   "start_s": 261.876,
+   "end_s": 266.5
+  },
+  "prism": [
+   0.30327537655830383,
+   0.04040060564875603
+  ],
+  "prism_s": 0.42
+ },
+ {
+  "at": 267.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "He said a."
+  }
+ },
+ {
+  "at": 268.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "This is not.",
+   "start_s": 266.5,
+   "end_s": 267.9
+  },
+  "prism": [
+   0.09354595094919205,
+   0.11124798655509949
+  ],
+  "prism_s": 0.09
+ },
+ {
+  "at": 269.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And"
+  }
+ },
+ {
+  "at": 269.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And was the conclu"
+  }
+ },
+ {
+  "at": 270.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And was the concluder"
+  }
+ },
+ {
+  "at": 271.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And was the concluder of"
+  }
+ },
+ {
+  "at": 271.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And was the concluder of any mee"
+  }
+ },
+ {
+  "at": 272.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And was the concluder of any meeting"
+  }
+ },
+ {
+  "at": 272.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "And he was the concluder of any meeting.",
+   "start_s": 267.9,
+   "end_s": 271.9
+  },
+  "prism": [
+   0.15195800364017487,
+   0.04309253394603729
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 275.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And almost"
+  }
+ },
+ {
+  "at": 275.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And almost every nation"
+  }
+ },
+ {
+  "at": 276.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And almost every nation."
+  }
+ },
+ {
+  "at": 276.7,
+  "m": {
+   "event": "transcript.final",
+   "text": "And almost every nation.",
+   "start_s": 273.236,
+   "end_s": 276.6
+  },
+  "prism": [
+   0.7162333726882935,
+   0.04452189430594444
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 277.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which was"
+  }
+ },
+ {
+  "at": 278.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which was."
+  }
+ },
+ {
+  "at": 278.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "Which was.",
+   "start_s": 276.6,
+   "end_s": 278.0
+  },
+  "prism": [
+   0.0327068492770195,
+   0.10519043356180191
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 279.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Not in the"
+  }
+ },
+ {
+  "at": 279.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Not in the market"
+  }
+ },
+ {
+  "at": 280.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Not in the market capitalist"
+  }
+ },
+ {
+  "at": 281.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Not in the market capitalist orientation"
+  }
+ },
+ {
+  "at": 281.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Not in the market capitalist orientation had lost"
+  }
+ },
+ {
+  "at": 282.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Not in the market capitalist orientation had lost its confiden"
+  }
+ },
+ {
+  "at": 283.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Not in the market capitalist orientation had lost its confidence including"
+  }
+ },
+ {
+  "at": 283.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Not in the market capitalist orientation had lost its confidence including India."
+  }
+ },
+ {
+  "at": 283.6,
+  "m": {
+   "event": "transcript.final",
+   "text": "Not in the market capitalist orientation and lost its confidence in coordination.",
+   "start_s": 278.0,
+   "end_s": 283.4
+  },
+  "prism": [
+   0.3151741623878479,
+   0.1378975808620453
+  ],
+  "prism_s": 0.19
+ },
+ {
+  "at": 284.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "There"
+  }
+ },
+ {
+  "at": 285.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "There was a time when"
+  }
+ },
+ {
+  "at": 286.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "There was a time when I used to move with"
+  }
+ },
+ {
+  "at": 286.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "There was a time when I used to move with the top indus"
+  }
+ },
+ {
+  "at": 287.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "There was a time when I used to move with the top industrial families"
+  }
+ },
+ {
+  "at": 287.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "There was a time when I used to move with the top industrial families in this family"
+  }
+ },
+ {
+  "at": 289.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "There was a time when I used to move with the top industrial families in this family in in this country"
+  }
+ },
+ {
+  "at": 289.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "There was a time when I used to move with the top industrial families in this family in in this country. I used to"
+  }
+ },
+ {
+  "at": 290.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "There was a time when I used to move with the top industrial families in this family in in this country. I used to talk to them very"
+  }
+ },
+ {
+  "at": 291.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "There was a time when I used to move with the top industrial families in this family in in this country. I used to talk to them very closely about"
+  }
+ },
+ {
+  "at": 291.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "There was a time when I used to move with the top industrial families in this family in in this country. I used to talk to them very closely about what"
+  }
+ },
+ {
+  "at": 292.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "There was a time when I used to move with the top industrial families in this family in in this country. I used to talk to them very closely about what they were feeling."
+  }
+ },
+ {
+  "at": 292.7,
+  "m": {
+   "event": "transcript.final",
+   "text": "There was a time when I used to move with the top industrial families in this family in in this country. I used to talk to them very intensely about what they were feeling.",
+   "start_s": 283.668,
+   "end_s": 292.4
+  },
+  "prism": [
+   0.09884528070688248,
+   0.04089925065636635
+  ],
+  "prism_s": 0.43
+ },
+ {
+  "at": 293.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And we."
+  }
+ },
+ {
+  "at": 294.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "And the.",
+   "start_s": 292.4,
+   "end_s": 293.9
+  },
+  "prism": [
+   0.03578948974609375,
+   0.04617515951395035
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 295.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Finance Mi"
+  }
+ },
+ {
+  "at": 296.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Finance Ministry officials"
+  }
+ },
+ {
+  "at": 297.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Finance Ministry officials of the Government of India"
+  }
+ },
+ {
+  "at": 297.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Finance Ministry officials of the Government of India used to ad"
+  }
+ },
+ {
+  "at": 298.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Finance Ministry officials of the Government of India used to advise the Indian"
+  }
+ },
+ {
+  "at": 299.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Finance Ministry officials of the Government of India used to advise the Indian."
+  }
+ },
+ {
+  "at": 299.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "Finance Ministry officials of the Government of India used to advise the Indian.",
+   "start_s": 294.356,
+   "end_s": 299.0
+  },
+  "prism": [
+   0.6057489514350891,
+   0.1620306372642517
+  ],
+  "prism_s": 0.15
+ },
+ {
+  "at": 299.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Famil"
+  }
+ },
+ {
+  "at": 300.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Families"
+  }
+ },
+ {
+  "at": 300.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Families, large family"
+  }
+ },
+ {
+  "at": 301.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Families, large family, large"
+  }
+ },
+ {
+  "at": 302.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Families, large family, large industrial groups"
+  }
+ },
+ {
+  "at": 302.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Families, large family, large industrial groups, it"
+  }
+ },
+ {
+  "at": 303.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Families, large family, large industrial groups, it is better"
+  }
+ },
+ {
+  "at": 304.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Families, large family, large industrial groups, it is better for you"
+  }
+ },
+ {
+  "at": 304.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Families, large family, large industrial groups, it is better for you to"
+  }
+ },
+ {
+  "at": 305.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Families, large family, large industrial groups, it is better for you to sell your manufacturing"
+  }
+ },
+ {
+  "at": 306.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Families, large family, large industrial groups, it is better for you to sell your manufacturing units"
+  }
+ },
+ {
+  "at": 306.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Families, large family, large industrial groups, it is better for you to sell your manufacturing units today otherwise you"
+  }
+ },
+ {
+  "at": 307.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Families, large family, large industrial groups, it is better for you to sell your manufacturing units today otherwise you will have to sell"
+  }
+ },
+ {
+  "at": 308.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Families, large family, large industrial groups, it is better for you to sell your manufacturing units today otherwise you will have to sell it as cra"
+  }
+ },
+ {
+  "at": 308.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Families, large family, large industrial groups, it is better for you to sell your manufacturing units today otherwise you will have to sell it as crab tomorrow"
+  }
+ },
+ {
+  "at": 309.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Families, large family, large industrial groups, it is better for you to sell your manufacturing units today otherwise you will have to sell it as crab tomorrow. It is much"
+  }
+ },
+ {
+  "at": 309.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Families, large family, large industrial groups, it is better for you to sell your manufacturing units today otherwise you will have to sell it as crab tomorrow. It is much better"
+  }
+ },
+ {
+  "at": 310.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Families, large family, large industrial groups, it is better for you to sell your manufacturing units today otherwise you will have to sell it as crab tomorrow. It is much better you sell"
+  }
+ },
+ {
+  "at": 311.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Families, large family, large industrial groups, it is better for you to sell your manufacturing units today otherwise you will have to sell it as crab tomorrow. It is much better you sell them and be"
+  }
+ },
+ {
+  "at": 311.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Families, large family, large industrial groups, it is better for you to sell your manufacturing units today otherwise you will have to sell it as crab tomorrow. It is much better you sell them and become tra"
+  }
+ },
+ {
+  "at": 312.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Families, large family, large industrial groups, it is better for you to sell your manufacturing units today otherwise you will have to sell it as crab tomorrow. It is much better you sell them and become traders which is"
+  }
+ },
+ {
+  "at": 313.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Families, large family, large industrial groups, it is better for you to sell your manufacturing units today otherwise you will have to sell it as crab tomorrow. It is much better you sell them and become traders which is one of which"
+  }
+ },
+ {
+  "at": 313.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Families, large family, large industrial groups, it is better for you to sell your manufacturing units today otherwise you will have to sell it as crab tomorrow. It is much better you sell them and become traders which is one of which is our"
+  }
+ },
+ {
+  "at": 314.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Families, large family, large industrial groups, it is better for you to sell your manufacturing units today otherwise you will have to sell it as crab tomorrow. It is much better you sell them and become traders which is one of which is our prime"
+  }
+ },
+ {
+  "at": 315.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Families, large family, large industrial groups, it is better for you to sell your manufacturing units today otherwise you will have to sell it as crab tomorrow. It is much better you sell them and become traders which is one of which is our prime avocation three"
+  }
+ },
+ {
+  "at": 315.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Families, large family, large industrial groups, it is better for you to sell your manufacturing units today otherwise you will have to sell it as crab tomorrow. It is much better you sell them and become traders which is one of which is our prime avocation three hundred years"
+  }
+ },
+ {
+  "at": 316.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Families, large family, large industrial groups, it is better for you to sell your manufacturing units today otherwise you will have to sell it as crab tomorrow. It is much better you sell them and become traders which is one of which is our prime avocation three hundred years back. You"
+  }
+ },
+ {
+  "at": 316.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Families, large family, large industrial groups, it is better for you to sell your manufacturing units today otherwise you will have to sell it as crab tomorrow. It is much better you sell them and become traders which is one of which is our prime avocation three hundred years back. You were great traders"
+  }
+ },
+ {
+  "at": 317.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Families, large family, large industrial groups, it is better for you to sell your manufacturing units today otherwise you will have to sell it as crab tomorrow. It is much better you sell them and become traders which is one of which is our prime avocation three hundred years back. You were great traders. Let us go into."
+  }
+ },
+ {
+  "at": 317.7,
+  "m": {
+   "event": "transcript.final",
+   "text": "Families, large family, large industrial groups. It is better for you to sell your manufacturing units today, otherwise you will have to sell it as scrap tomorrow. It is much better you sell them and become traders, which is one of, which is our prime avocation 300 years back. We were great traders. Let us go into.",
+   "start_s": 299.0,
+   "end_s": 317.4
+  },
+  "prism": [
+   0.4158882200717926,
+   0.0339532233774662
+  ],
+  "prism_s": 0.15
+ },
+ {
+  "at": 318.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To trading led"
+  }
+ },
+ {
+  "at": 319.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To trading led American school"
+  }
+ },
+ {
+  "at": 319.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To trading led American school to manufacturing"
+  }
+ },
+ {
+  "at": 320.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To trading led American school to manufacturing. This was"
+  }
+ },
+ {
+  "at": 321.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To trading led American school to manufacturing. This was being"
+  }
+ },
+ {
+  "at": 321.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To trading led American school to manufacturing. This was being topped in the"
+  }
+ },
+ {
+  "at": 323.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To trading led American school to manufacturing. This was being topped in the south bloc and"
+  }
+ },
+ {
+  "at": 323.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To trading led American school to manufacturing. This was being topped in the south bloc and north bloc"
+  }
+ },
+ {
+  "at": 323.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To trading led American school to manufacturing. This was being topped in the south bloc and north bloc."
+  }
+ },
+ {
+  "at": 324.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "to trading like American manufacturing. This was being talked in the South Block and North Block.",
+   "start_s": 317.3,
+   "end_s": 323.9
+  },
+  "prism": [
+   0.09257107228040695,
+   0.0789913609623909
+  ],
+  "prism_s": 0.18
+ },
+ {
+  "at": 326.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So you can understand"
+  }
+ },
+ {
+  "at": 326.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So you can understand very."
+  }
+ },
+ {
+  "at": 326.8,
+  "m": {
+   "event": "transcript.final",
+   "text": "So you can understand that.",
+   "start_s": 324.596,
+   "end_s": 326.7
+  },
+  "prism": [
+   0.07036670297384262,
+   0.046935759484767914
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 329.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The depth"
+  }
+ },
+ {
+  "at": 330.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The depths to which our"
+  }
+ },
+ {
+  "at": 331.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The depths to which our confidence"
+  }
+ },
+ {
+  "at": 332.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The depths to which our confidence or any count"
+  }
+ },
+ {
+  "at": 333.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The depths to which our confidence or any country's confidence"
+  }
+ },
+ {
+  "at": 333.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The depths to which our confidence or any country's confidence of polynomi"
+  }
+ },
+ {
+  "at": 334.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The depths to which our confidence or any country's confidence of polynomists."
+  }
+ },
+ {
+  "at": 334.5,
+  "m": {
+   "event": "transcript.final",
+   "text": "The depths to which our confidence or any country's confidence has fallen in these days.",
+   "start_s": 328.436,
+   "end_s": 334.4
+  },
+  "prism": [
+   0.33296841382980347,
+   0.08418872952461243
+  ],
+  "prism_s": 0.14
+ },
+ {
+  "at": 337.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Wireless"
+  }
+ },
+ {
+  "at": 338.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Wireless internet communication"
+  }
+ },
+ {
+  "at": 338.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Wireless internet communication."
+  }
+ },
+ {
+  "at": 338.9,
+  "m": {
+   "event": "transcript.final",
+   "text": "Wireless internet communication.",
+   "start_s": 336.052,
+   "end_s": 338.9
+  },
+  "prism": [
+   0.8723189234733582,
+   0.043823860585689545
+  ],
+  "prism_s": 0.07
+ }
+]

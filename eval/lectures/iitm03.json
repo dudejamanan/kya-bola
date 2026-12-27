@@ -1,0 +1,3301 @@
+[
+ {
+  "at": 6.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Right"
+  }
+ },
+ {
+  "at": 6.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Right."
+  }
+ },
+ {
+  "at": 6.8,
+  "m": {
+   "event": "transcript.final",
+   "text": "Right?",
+   "start_s": 5.524,
+   "end_s": 6.7
+  },
+  "prism": [
+   0.0269843228161335,
+   0.05647369101643562
+  ],
+  "prism_s": 0.19
+ },
+ {
+  "at": 8.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Into"
+  }
+ },
+ {
+  "at": 8.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Into multiplied by"
+  }
+ },
+ {
+  "at": 9.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Into multiplied by."
+  }
+ },
+ {
+  "at": 9.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "Into multiplied by.",
+   "start_s": 6.932,
+   "end_s": 9.0
+  },
+  "prism": [
+   0.4395744204521179,
+   0.06424636393785477
+  ],
+  "prism_s": 0.1
+ },
+ {
+  "at": 10.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "L2."
+  }
+ },
+ {
+  "at": 10.7,
+  "m": {
+   "event": "transcript.final",
+   "text": "L2.",
+   "start_s": 9.172,
+   "end_s": 10.7
+  },
+  "prism": [
+   0.11832857131958008,
+   0.047395553439855576
+  ],
+  "prism_s": 0.08
+ },
+ {
+  "at": 13.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Is equal to zero"
+  }
+ },
+ {
+  "at": 13.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Is equal to zero."
+  }
+ },
+ {
+  "at": 13.5,
+  "m": {
+   "event": "transcript.final",
+   "text": "is equal to 0.",
+   "start_s": 11.636,
+   "end_s": 13.4
+  },
+  "prism": [
+   0.818509042263031,
+   0.05840832740068436
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 16.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Rearrange it"
+  }
+ },
+ {
+  "at": 17.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Rearrange it."
+  }
+ },
+ {
+  "at": 17.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "Rearrange it.",
+   "start_s": 15.348,
+   "end_s": 17.0
+  },
+  "prism": [
+   0.0773005336523056,
+   0.15269242227077484
+  ],
+  "prism_s": 0.06
+ },
+ {
+  "at": 18.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay"
+  }
+ },
+ {
+  "at": 18.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, but only"
+  }
+ },
+ {
+  "at": 19.5,
+  "m": {
+   "event": "transcript.final",
+   "text": "Okay, but only.",
+   "start_s": 17.0,
+   "end_s": 19.4
+  },
+  "prism": [
+   0.027900133281946182,
+   0.12507790327072144
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 20.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "A comment which I'm"
+  }
+ },
+ {
+  "at": 21.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "A comment which I'm going to make"
+  }
+ },
+ {
+  "at": 22.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "A comment which I'm going to make and which will"
+  }
+ },
+ {
+  "at": 22.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "A comment which I'm going to make and which will be valid for the next"
+  }
+ },
+ {
+  "at": 23.6,
+  "m": {
+   "event": "transcript.final",
+   "text": "A comment which I'm going to make and which will be valid for the next.",
+   "start_s": 19.4,
+   "end_s": 23.4
+  },
+  "prism": [
+   0.11433221399784088,
+   0.17269879579544067
+  ],
+  "prism_s": 0.09
+ },
+ {
+  "at": 24.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Next class"
+  }
+ },
+ {
+  "at": 25.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Next class, this class and next cla"
+  }
+ },
+ {
+  "at": 26.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Next class, this class and next class is that"
+  }
+ },
+ {
+  "at": 26.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Next class, this class and next class is that you have to be care"
+  }
+ },
+ {
+  "at": 27.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Next class, this class and next class is that you have to be careful with the"
+  }
+ },
+ {
+  "at": 27.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Next class, this class and next class is that you have to be careful with the sign."
+  }
+ },
+ {
+  "at": 28.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "Next class, this class and next class is that you have to be careful with the sign.",
+   "start_s": 23.4,
+   "end_s": 27.9
+  },
+  "prism": [
+   0.08257529884576797,
+   0.07997490465641022
+  ],
+  "prism_s": 0.09
+ },
+ {
+  "at": 28.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Here."
+  }
+ },
+ {
+  "at": 29.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "Here.",
+   "start_s": 27.9,
+   "end_s": 28.9
+  },
+  "prism": [
+   0.026314664632081985,
+   0.05338443070650101
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 31.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It would it"
+  }
+ },
+ {
+  "at": 31.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It would it would vary"
+  }
+ },
+ {
+  "at": 32.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It would it would vary whether"
+  }
+ },
+ {
+  "at": 33.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It would it would vary whether you are going"
+  }
+ },
+ {
+  "at": 33.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It would it would vary whether you are going uphill"
+  }
+ },
+ {
+  "at": 34.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It would it would vary whether you are going uphill or downh"
+  }
+ },
+ {
+  "at": 35.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It would it would vary whether you are going uphill or downhill"
+  }
+ },
+ {
+  "at": 35.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It would it would vary whether you are going uphill or downhill."
+  }
+ },
+ {
+  "at": 35.3,
+  "m": {
+   "event": "transcript.final",
+   "text": "It would it would vary whether you are going uphill or downhill.",
+   "start_s": 29.844,
+   "end_s": 35.2
+  },
+  "prism": [
+   0.7968531250953674,
+   0.034050457179546356
+  ],
+  "prism_s": 0.36
+ },
+ {
+  "at": 36.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so"
+  }
+ },
+ {
+  "at": 37.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so you have to"
+  }
+ },
+ {
+  "at": 37.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so you have to be."
+  }
+ },
+ {
+  "at": 37.6,
+  "m": {
+   "event": "transcript.final",
+   "text": "Okay, so you have to be.",
+   "start_s": 35.2,
+   "end_s": 37.5
+  },
+  "prism": [
+   0.03754737973213196,
+   0.06683706492185593
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 38.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Careful"
+  }
+ },
+ {
+  "at": 38.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Careful in that"
+  }
+ },
+ {
+  "at": 39.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Careful in that."
+  }
+ },
+ {
+  "at": 39.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "Careful in that.",
+   "start_s": 37.5,
+   "end_s": 39.0
+  },
+  "prism": [
+   0.09003578126430511,
+   0.1762624830007553
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 40.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So"
+  }
+ },
+ {
+  "at": 40.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So, right now"
+  }
+ },
+ {
+  "at": 41.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So, right now."
+  }
+ },
+ {
+  "at": 41.6,
+  "m": {
+   "event": "transcript.final",
+   "text": "So, right now.",
+   "start_s": 39.0,
+   "end_s": 41.4
+  },
+  "prism": [
+   0.0317261666059494,
+   0.05171623080968857
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 42.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "We're going"
+  }
+ },
+ {
+  "at": 43.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "We're going up hill."
+  }
+ },
+ {
+  "at": 43.4,
+  "m": {
+   "event": "transcript.final",
+   "text": "We're going Hubbell.",
+   "start_s": 41.524,
+   "end_s": 43.3
+  },
+  "prism": [
+   0.0322844497859478,
+   0.08667372912168503
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 43.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, and so"
+  }
+ },
+ {
+  "at": 44.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, and so it has the same"
+  }
+ },
+ {
+  "at": 45.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, and so it has the same, so"
+  }
+ },
+ {
+  "at": 45.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, and so it has the same, so it opposes"
+  }
+ },
+ {
+  "at": 46.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, and so it has the same, so it opposes, so it's the same"
+  }
+ },
+ {
+  "at": 48.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, and so it has the same, so it opposes, so it's the same direction as"
+  }
+ },
+ {
+  "at": 49.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, and so it has the same, so it opposes, so it's the same direction as that of"
+  }
+ },
+ {
+  "at": 49.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, and so it has the same, so it opposes, so it's the same direction as that of."
+  }
+ },
+ {
+  "at": 49.4,
+  "m": {
+   "event": "transcript.final",
+   "text": "Okay, and so it has the same, so it opposes, so it's the same direction as that of I.",
+   "start_s": 43.3,
+   "end_s": 49.2
+  },
+  "prism": [
+   0.38078680634498596,
+   0.032878413796424866
+  ],
+  "prism_s": 0.16
+ },
+ {
+  "at": 50.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Array, okay"
+  }
+ },
+ {
+  "at": 51.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Array, okay, if it's downh"
+  }
+ },
+ {
+  "at": 51.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Array, okay, if it's downhill, then"
+  }
+ },
+ {
+  "at": 52.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Array, okay, if it's downhill, then the direction will be"
+  }
+ },
+ {
+  "at": 52.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Array, okay, if it's downhill, then the direction will be."
+  }
+ },
+ {
+  "at": 53.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "A, okay, if it's downhill, then the direction will be.",
+   "start_s": 49.2,
+   "end_s": 52.9
+  },
+  "prism": [
+   0.16721230745315552,
+   0.03596815839409828
+  ],
+  "prism_s": 0.09
+ },
+ {
+  "at": 53.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Di"
+  }
+ },
+ {
+  "at": 54.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Different."
+  }
+ },
+ {
+  "at": 54.3,
+  "m": {
+   "event": "transcript.final",
+   "text": "Different.",
+   "start_s": 52.9,
+   "end_s": 54.2
+  },
+  "prism": [
+   0.07368741184473038,
+   0.06963857263326645
+  ],
+  "prism_s": 0.11
+ },
+ {
+  "at": 54.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay,"
+  }
+ },
+ {
+  "at": 55.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, will be opposite"
+  }
+ },
+ {
+  "at": 56.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, will be opposite to."
+  }
+ },
+ {
+  "at": 56.2,
+  "m": {
+   "event": "transcript.final",
+   "text": "Okay, will be opposite to.",
+   "start_s": 54.2,
+   "end_s": 56.1
+  },
+  "prism": [
+   0.08945832401514053,
+   0.07751057296991348
+  ],
+  "prism_s": 0.36
+ },
+ {
+  "at": 57.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So"
+  }
+ },
+ {
+  "at": 58.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So a good good"
+  }
+ },
+ {
+  "at": 58.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So a good good thing to do is"
+  }
+ },
+ {
+  "at": 59.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So a good good thing to do is to"
+  }
+ },
+ {
+  "at": 59.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So a good good thing to do is to look at"
+  }
+ },
+ {
+  "at": 60.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So a good good thing to do is to look at RA and where we stand"
+  }
+ },
+ {
+  "at": 61.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So a good good thing to do is to look at RA and where we stand, you know, what"
+  }
+ },
+ {
+  "at": 61.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So a good good thing to do is to look at RA and where we stand, you know, what's the direction"
+  }
+ },
+ {
+  "at": 62.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So a good good thing to do is to look at RA and where we stand, you know, what's the direction."
+  }
+ },
+ {
+  "at": 62.4,
+  "m": {
+   "event": "transcript.final",
+   "text": "So a good good thing to do is to look at RA and where we stand, you know, what's the direction.",
+   "start_s": 56.1,
+   "end_s": 62.2
+  },
+  "prism": [
+   0.11494705826044083,
+   0.04161597043275833
+  ],
+  "prism_s": 0.19
+ },
+ {
+  "at": 63.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Right. So"
+  }
+ },
+ {
+  "at": 64.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Right. So."
+  }
+ },
+ {
+  "at": 64.3,
+  "m": {
+   "event": "transcript.final",
+   "text": "Right. So.",
+   "start_s": 62.2,
+   "end_s": 64.2
+  },
+  "prism": [
+   0.02633187174797058,
+   0.03403038904070854
+  ],
+  "prism_s": 0.35
+ },
+ {
+  "at": 68.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Write down"
+  }
+ },
+ {
+  "at": 68.4,
+  "m": {
+   "event": "transcript.final",
+   "text": "Write down.",
+   "start_s": 66.708,
+   "end_s": 68.3
+  },
+  "prism": [
+   0.050853196531534195,
+   0.2672751843929291
+  ],
+  "prism_s": 0.09
+ },
+ {
+  "at": 70.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And other other"
+  }
+ },
+ {
+  "at": 71.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And other other thing which we"
+  }
+ },
+ {
+  "at": 72.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And other other thing which we said"
+  }
+ },
+ {
+  "at": 72.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And other other thing which we said is that we will"
+  }
+ },
+ {
+  "at": 73.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And other other thing which we said is that we will make this"
+  }
+ },
+ {
+  "at": 73.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And other other thing which we said is that we will make this."
+  }
+ },
+ {
+  "at": 73.9,
+  "m": {
+   "event": "transcript.final",
+   "text": "And other other thing which we said is that we will make this.",
+   "start_s": 69.396,
+   "end_s": 73.8
+  },
+  "prism": [
+   0.047380052506923676,
+   0.05589435622096062
+  ],
+  "prism_s": 0.16
+ },
+ {
+  "at": 74.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To be"
+  }
+ },
+ {
+  "at": 75.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To be equal to one"
+  }
+ },
+ {
+  "at": 75.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To be equal to one sine"
+  }
+ },
+ {
+  "at": 76.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To be equal to one sine theta will retain"
+  }
+ },
+ {
+  "at": 77.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To be equal to one sine theta will retain it."
+  }
+ },
+ {
+  "at": 77.2,
+  "m": {
+   "event": "transcript.final",
+   "text": "to be equal to 1, sin theta we'll retain it.",
+   "start_s": 73.8,
+   "end_s": 77.0
+  },
+  "prism": [
+   0.962090015411377,
+   0.05616189166903496
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 77.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay"
+  }
+ },
+ {
+  "at": 78.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so that"
+  }
+ },
+ {
+  "at": 78.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so that we will"
+  }
+ },
+ {
+  "at": 79.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so that we will get"
+  }
+ },
+ {
+  "at": 79.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so that we will get."
+  }
+ },
+ {
+  "at": 79.8,
+  "m": {
+   "event": "transcript.final",
+   "text": "Okay, so that we will get.",
+   "start_s": 77.0,
+   "end_s": 79.7
+  },
+  "prism": [
+   0.029309626668691635,
+   0.0616571269929409
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 81.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "W."
+  }
+ },
+ {
+  "at": 81.9,
+  "m": {
+   "event": "transcript.final",
+   "text": "W.",
+   "start_s": 80.116,
+   "end_s": 81.8
+  },
+  "prism": [
+   0.17759793996810913,
+   0.026899121701717377
+  ],
+  "prism_s": 0.08
+ },
+ {
+  "at": 83.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "One by"
+  }
+ },
+ {
+  "at": 84.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "One by L."
+  }
+ },
+ {
+  "at": 84.4,
+  "m": {
+   "event": "transcript.final",
+   "text": "1 by L.",
+   "start_s": 82.516,
+   "end_s": 84.3
+  },
+  "prism": [
+   0.13230594992637634,
+   0.09678780287504196
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 86.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Into."
+  }
+ },
+ {
+  "at": 86.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "into.",
+   "start_s": 84.532,
+   "end_s": 86.0
+  },
+  "prism": [
+   0.081788070499897,
+   0.047276854515075684
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 87.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "WL"
+  }
+ },
+ {
+  "at": 87.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "WL2."
+  }
+ },
+ {
+  "at": 87.9,
+  "m": {
+   "event": "transcript.final",
+   "text": "W L 2.",
+   "start_s": 86.0,
+   "end_s": 87.8
+  },
+  "prism": [
+   0.06799011677503586,
+   0.10779869556427002
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 89.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Minus"
+  }
+ },
+ {
+  "at": 89.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Minus the rest of the point of"
+  }
+ },
+ {
+  "at": 90.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Minus the rest of the point of two. I know you wri"
+  }
+ },
+ {
+  "at": 91.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Minus the rest of the point of two. I know you write that."
+  }
+ },
+ {
+  "at": 91.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "Minus the rest of the quantity. Why not you write that?",
+   "start_s": 87.892,
+   "end_s": 91.0
+  },
+  "prism": [
+   0.9531395435333252,
+   0.041994936764240265
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 93.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay"
+  }
+ },
+ {
+  "at": 94.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, minus"
+  }
+ },
+ {
+  "at": 94.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, minus."
+  }
+ },
+ {
+  "at": 94.8,
+  "m": {
+   "event": "transcript.final",
+   "text": "Okay, minus.",
+   "start_s": 92.212,
+   "end_s": 94.7
+  },
+  "prism": [
+   0.05916054546833038,
+   0.041134223341941833
+  ],
+  "prism_s": 0.4
+ },
+ {
+  "at": 97.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "RA in"
+  }
+ },
+ {
+  "at": 97.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "RA into H"
+  }
+ },
+ {
+  "at": 97.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "RA into H."
+  }
+ },
+ {
+  "at": 97.9,
+  "m": {
+   "event": "transcript.final",
+   "text": "R A into H.",
+   "start_s": 95.54,
+   "end_s": 97.8
+  },
+  "prism": [
+   0.3303724527359009,
+   0.0628170445561409
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 99.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Minus"
+  }
+ },
+ {
+  "at": 100.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Minus."
+  }
+ },
+ {
+  "at": 100.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "Minus.",
+   "start_s": 98.292,
+   "end_s": 100.0
+  },
+  "prism": [
+   0.6938920617103577,
+   0.03996218740940094
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 101.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "W sine"
+  }
+ },
+ {
+  "at": 102.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "W sine theta."
+  }
+ },
+ {
+  "at": 102.6,
+  "m": {
+   "event": "transcript.final",
+   "text": "W sin theta.",
+   "start_s": 100.0,
+   "end_s": 102.5
+  },
+  "prism": [
+   0.7539114356040955,
+   0.034596409648656845
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 103.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Into."
+  }
+ },
+ {
+  "at": 103.9,
+  "m": {
+   "event": "transcript.final",
+   "text": "into.",
+   "start_s": 102.5,
+   "end_s": 103.7
+  },
+  "prism": [
+   0.081788070499897,
+   0.047276854515075684
+  ],
+  "prism_s": 0.08
+ },
+ {
+  "at": 105.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "H."
+  }
+ },
+ {
+  "at": 105.3,
+  "m": {
+   "event": "transcript.final",
+   "text": "H.",
+   "start_s": 103.86,
+   "end_s": 105.2
+  },
+  "prism": [
+   0.5847399234771729,
+   0.03176204487681389
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 108.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Minus"
+  }
+ },
+ {
+  "at": 108.2,
+  "m": {
+   "event": "transcript.final",
+   "text": "Minus.",
+   "start_s": 106.516,
+   "end_s": 108.1
+  },
+  "prism": [
+   0.6938920617103577,
+   0.03996218740940094
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 109.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "W"
+  }
+ },
+ {
+  "at": 110.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "W by"
+  }
+ },
+ {
+  "at": 110.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "W by g."
+  }
+ },
+ {
+  "at": 110.2,
+  "m": {
+   "event": "transcript.final",
+   "text": "W bhai G.",
+   "start_s": 108.148,
+   "end_s": 110.1
+  },
+  "prism": [
+   0.0469883494079113,
+   0.09347674250602722
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 111.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Yeah."
+  }
+ },
+ {
+  "at": 111.2,
+  "m": {
+   "event": "transcript.final",
+   "text": "Yeah.",
+   "start_s": 110.1,
+   "end_s": 111.1
+  },
+  "prism": [
+   0.028733041137456894,
+   0.04305291175842285
+  ],
+  "prism_s": 0.09
+ },
+ {
+  "at": 113.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Into"
+  }
+ },
+ {
+  "at": 114.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Into hedge."
+  }
+ },
+ {
+  "at": 114.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "into H.",
+   "start_s": 112.276,
+   "end_s": 114.0
+  },
+  "prism": [
+   0.38555991649627686,
+   0.046126462519168854
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 114.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay"
+  }
+ },
+ {
+  "at": 115.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay."
+  }
+ },
+ {
+  "at": 115.3,
+  "m": {
+   "event": "transcript.final",
+   "text": "Okay.",
+   "start_s": 114.0,
+   "end_s": 115.2
+  },
+  "prism": [
+   0.02675054222345352,
+   0.02755950763821602
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 117.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So I'm just going to put"
+  }
+ },
+ {
+  "at": 119.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So I'm just going to put minus or plus"
+  }
+ },
+ {
+  "at": 119.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So I'm just going to put minus or plus here"
+  }
+ },
+ {
+  "at": 120.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So I'm just going to put minus or plus here."
+  }
+ },
+ {
+  "at": 120.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "So I'm just going to put minus or plus here.",
+   "start_s": 116.468,
+   "end_s": 120.0
+  },
+  "prism": [
+   0.677386462688446,
+   0.03351578116416931
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 122.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To"
+  }
+ },
+ {
+  "at": 122.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To take into account"
+  }
+ },
+ {
+  "at": 123.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To take into account whether it is"
+  }
+ },
+ {
+  "at": 124.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To take into account whether it is going"
+  }
+ },
+ {
+  "at": 124.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To take into account whether it is going uphill"
+  }
+ },
+ {
+  "at": 125.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To take into account whether it is going uphill or downhill"
+  }
+ },
+ {
+  "at": 126.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To take into account whether it is going uphill or downhill."
+  }
+ },
+ {
+  "at": 126.4,
+  "m": {
+   "event": "transcript.final",
+   "text": "To take into account whether it is going uphill or downhill.",
+   "start_s": 121.268,
+   "end_s": 126.3
+  },
+  "prism": [
+   0.9158862829208374,
+   0.038963641971349716
+  ],
+  "prism_s": 0.16
+ },
+ {
+  "at": 130.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Right"
+  }
+ },
+ {
+  "at": 131.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Right."
+  }
+ },
+ {
+  "at": 131.2,
+  "m": {
+   "event": "transcript.final",
+   "text": "Right?",
+   "start_s": 129.844,
+   "end_s": 131.1
+  },
+  "prism": [
+   0.0269843228161335,
+   0.05647369101643562
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 131.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Write"
+  }
+ },
+ {
+  "at": 132.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Write down for now"
+  }
+ },
+ {
+  "at": 132.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Write down for now."
+  }
+ },
+ {
+  "at": 132.9,
+  "m": {
+   "event": "transcript.final",
+   "text": "Write down for now.",
+   "start_s": 131.1,
+   "end_s": 132.8
+  },
+  "prism": [
+   0.06998537480831146,
+   0.12894786894321442
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 135.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "W"
+  }
+ },
+ {
+  "at": 136.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "WR."
+  }
+ },
+ {
+  "at": 136.2,
+  "m": {
+   "event": "transcript.final",
+   "text": "WR.",
+   "start_s": 134.42,
+   "end_s": 136.1
+  },
+  "prism": [
+   0.06337631493806839,
+   0.07183041423559189
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 136.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I'll give a"
+  }
+ },
+ {
+  "at": 137.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I'll give a minute"
+  }
+ },
+ {
+  "at": 137.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I'll give a minute."
+  }
+ },
+ {
+  "at": 137.6,
+  "m": {
+   "event": "transcript.final",
+   "text": "I'll give a minute.",
+   "start_s": 136.1,
+   "end_s": 137.5
+  },
+  "prism": [
+   0.02515338733792305,
+   0.04598032310605049
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 138.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Write"
+  }
+ },
+ {
+  "at": 138.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Write it down for"
+  }
+ },
+ {
+  "at": 139.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Write it down for WR."
+  }
+ },
+ {
+  "at": 139.5,
+  "m": {
+   "event": "transcript.final",
+   "text": "Write it down for WR.",
+   "start_s": 137.5,
+   "end_s": 139.4
+  },
+  "prism": [
+   0.0945117324590683,
+   0.2218283861875534
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 140.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "How will"
+  }
+ },
+ {
+  "at": 141.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "How will it be?"
+  }
+ },
+ {
+  "at": 141.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "How will it be?",
+   "start_s": 139.4,
+   "end_s": 140.9
+  },
+  "prism": [
+   0.06196816638112068,
+   0.06460367888212204
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 142.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Just take the moment"
+  }
+ },
+ {
+  "at": 142.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Just take the moment about"
+  }
+ },
+ {
+  "at": 143.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Just take the moment about be now"
+  }
+ },
+ {
+  "at": 143.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Just take the moment about be now."
+  }
+ },
+ {
+  "at": 143.8,
+  "m": {
+   "event": "transcript.final",
+   "text": "Just take the moment about B now.",
+   "start_s": 141.14,
+   "end_s": 143.7
+  },
+  "prism": [
+   0.14327430725097656,
+   0.06537090986967087
+  ],
+  "prism_s": 0.1
+ },
+ {
+  "at": 145.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay"
+  }
+ },
+ {
+  "at": 145.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay."
+  }
+ },
+ {
+  "at": 145.7,
+  "m": {
+   "event": "transcript.final",
+   "text": "Okay.",
+   "start_s": 144.18,
+   "end_s": 145.6
+  },
+  "prism": [
+   0.02675054222345352,
+   0.02755950763821602
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 150.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "One by"
+  }
+ },
+ {
+  "at": 150.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "One by L."
+  }
+ },
+ {
+  "at": 150.7,
+  "m": {
+   "event": "transcript.final",
+   "text": "1 by L.",
+   "start_s": 148.916,
+   "end_s": 150.6
+  },
+  "prism": [
+   0.13230551779270172,
+   0.09678780287504196
+  ],
+  "prism_s": 0.08
+ },
+ {
+  "at": 157.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "We'll have WL"
+  }
+ },
+ {
+  "at": 158.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "We'll have WL1."
+  }
+ },
+ {
+  "at": 158.4,
+  "m": {
+   "event": "transcript.final",
+   "text": "We'll have WL1.",
+   "start_s": 156.276,
+   "end_s": 158.3
+  },
+  "prism": [
+   0.08902735263109207,
+   0.04731157422065735
+  ],
+  "prism_s": 0.14
+ },
+ {
+  "at": 162.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Into."
+  }
+ },
+ {
+  "at": 162.3,
+  "m": {
+   "event": "transcript.final",
+   "text": "into.",
+   "start_s": 160.98,
+   "end_s": 162.2
+  },
+  "prism": [
+   0.081788070499897,
+   0.047276854515075684
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 163.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Cos the"
+  }
+ },
+ {
+  "at": 163.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Cos theta."
+  }
+ },
+ {
+  "at": 163.9,
+  "m": {
+   "event": "transcript.final",
+   "text": "Cos theta.",
+   "start_s": 162.2,
+   "end_s": 163.8
+  },
+  "prism": [
+   0.9206381440162659,
+   0.03373095765709877
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 166.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Ore will become"
+  }
+ },
+ {
+  "at": 166.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Ore will become now plus"
+  }
+ },
+ {
+  "at": 167.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Ore will become now plus."
+  }
+ },
+ {
+  "at": 167.3,
+  "m": {
+   "event": "transcript.final",
+   "text": "Or A will become now plus.",
+   "start_s": 164.82,
+   "end_s": 167.2
+  },
+  "prism": [
+   0.743808925151825,
+   0.05079431086778641
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 172.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "R into"
+  }
+ },
+ {
+  "at": 172.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "R into H."
+  }
+ },
+ {
+  "at": 172.9,
+  "m": {
+   "event": "transcript.final",
+   "text": "R A into H.",
+   "start_s": 170.868,
+   "end_s": 172.8
+  },
+  "prism": [
+   0.3303673565387726,
+   0.06281795352697372
+  ],
+  "prism_s": 0.16
+ },
+ {
+  "at": 174.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So"
+  }
+ },
+ {
+  "at": 175.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So all the directions"
+  }
+ },
+ {
+  "at": 175.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So all the directions will be different"
+  }
+ },
+ {
+  "at": 176.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So all the directions will be different plus."
+  }
+ },
+ {
+  "at": 176.8,
+  "m": {
+   "event": "transcript.final",
+   "text": "So all the directions will be different plus.",
+   "start_s": 173.684,
+   "end_s": 176.6
+  },
+  "prism": [
+   0.1609850525856018,
+   0.060100872069597244
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 178.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "minus."
+  }
+ },
+ {
+  "at": 178.4,
+  "m": {
+   "event": "transcript.final",
+   "text": "minus",
+   "start_s": 176.692,
+   "end_s": 178.3
+  },
+  "prism": [
+   0.16638526320457458,
+   0.0665336400270462
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 179.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "W."
+  }
+ },
+ {
+  "at": 179.7,
+  "m": {
+   "event": "transcript.final",
+   "text": "W.",
+   "start_s": 178.3,
+   "end_s": 179.6
+  },
+  "prism": [
+   0.17759793996810913,
+   0.026899121701717377
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 181.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Sine"
+  }
+ },
+ {
+  "at": 181.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Sine theta."
+  }
+ },
+ {
+  "at": 181.3,
+  "m": {
+   "event": "transcript.final",
+   "text": "Sine theta.",
+   "start_s": 179.6,
+   "end_s": 181.2
+  },
+  "prism": [
+   0.7993444204330444,
+   0.03562634810805321
+  ],
+  "prism_s": 0.09
+ },
+ {
+  "at": 182.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "H"
+  }
+ },
+ {
+  "at": 183.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "H plus"
+  }
+ },
+ {
+  "at": 183.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "H plus."
+  }
+ },
+ {
+  "at": 183.3,
+  "m": {
+   "event": "transcript.final",
+   "text": "H plus.",
+   "start_s": 181.2,
+   "end_s": 183.2
+  },
+  "prism": [
+   0.588566780090332,
+   0.045905422419309616
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 184.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "W by"
+  }
+ },
+ {
+  "at": 185.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "W by G"
+  }
+ },
+ {
+  "at": 185.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "W by G into A"
+  }
+ },
+ {
+  "at": 186.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "W by G into A into A."
+  }
+ },
+ {
+  "at": 186.5,
+  "m": {
+   "event": "transcript.final",
+   "text": "W by G into A into M.",
+   "start_s": 183.2,
+   "end_s": 186.4
+  },
+  "prism": [
+   0.7759173512458801,
+   0.135750412940979
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 187.5,
+  "m": {
+   "event": "transcript.final",
+   "text": "",
+   "start_s": 186.4,
+   "end_s": 187.4
+  }
+ },
+ {
+  "at": 192.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Let"
+  }
+ },
+ {
+  "at": 193.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Let me call this equation"
+  }
+ },
+ {
+  "at": 194.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Let me call this equation as one"
+  }
+ },
+ {
+  "at": 194.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Let me call this equation as one."
+  }
+ },
+ {
+  "at": 194.6,
+  "m": {
+   "event": "transcript.final",
+   "text": "Let me call this equation as one.",
+   "start_s": 191.988,
+   "end_s": 194.5
+  },
+  "prism": [
+   0.9029276967048645,
+   0.02185770496726036
+  ],
+  "prism_s": 0.14
+ },
+ {
+  "at": 196.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That equation is"
+  }
+ },
+ {
+  "at": 197.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That equation is two, equation"
+  }
+ },
+ {
+  "at": 198.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That equation is two, equations three."
+  }
+ },
+ {
+  "at": 199.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That equation is two, equations three. Simple equations"
+  }
+ },
+ {
+  "at": 199.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That equation is two, equations three. Simple equations."
+  }
+ },
+ {
+  "at": 199.4,
+  "m": {
+   "event": "transcript.final",
+   "text": "That equation is two, equation is three. Simple equations.",
+   "start_s": 194.9,
+   "end_s": 199.3
+  },
+  "prism": [
+   0.9654621481895447,
+   0.044422686100006104
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 200.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Nothing"
+  }
+ },
+ {
+  "at": 201.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Nothing, you know, all of you can"
+  }
+ },
+ {
+  "at": 201.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Nothing, you know, all of you can derive it"
+  }
+ },
+ {
+  "at": 202.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Nothing, you know, all of you can derive it very easily"
+  }
+ },
+ {
+  "at": 202.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Nothing, you know, all of you can derive it very easily."
+  }
+ },
+ {
+  "at": 202.9,
+  "m": {
+   "event": "transcript.final",
+   "text": "Nothing, you know, all of you can derive it very easily.",
+   "start_s": 199.38,
+   "end_s": 202.8
+  },
+  "prism": [
+   0.1115160807967186,
+   0.057681676000356674
+  ],
+  "prism_s": 0.09
+ },
+ {
+  "at": 205.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, let"
+  }
+ },
+ {
+  "at": 205.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, let's let's"
+  }
+ },
+ {
+  "at": 206.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, let's let's rearrange"
+  }
+ },
+ {
+  "at": 207.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, let's let's rearrange this equation"
+  }
+ },
+ {
+  "at": 208.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, let's let's rearrange this equation in a fashion that"
+  }
+ },
+ {
+  "at": 208.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, let's let's rearrange this equation in a fashion that will be easier for"
+  }
+ },
+ {
+  "at": 209.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, let's let's rearrange this equation in a fashion that will be easier for us to interrupt"
+  }
+ },
+ {
+  "at": 210.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, let's let's rearrange this equation in a fashion that will be easier for us to interrupt interpret"
+  }
+ },
+ {
+  "at": 210.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, let's let's rearrange this equation in a fashion that will be easier for us to interrupt interpret. Okay"
+  }
+ },
+ {
+  "at": 211.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, let's let's rearrange this equation in a fashion that will be easier for us to interrupt interpret. Okay, so"
+  }
+ },
+ {
+  "at": 212.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, let's let's rearrange this equation in a fashion that will be easier for us to interrupt interpret. Okay, so I'll write"
+  }
+ },
+ {
+  "at": 212.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, let's let's rearrange this equation in a fashion that will be easier for us to interrupt interpret. Okay, so I'll write down that as"
+  }
+ },
+ {
+  "at": 214.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, let's let's rearrange this equation in a fashion that will be easier for us to interrupt interpret. Okay, so I'll write down that as WL"
+  }
+ },
+ {
+  "at": 214.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, let's let's rearrange this equation in a fashion that will be easier for us to interrupt interpret. Okay, so I'll write down that as WLF."
+  }
+ },
+ {
+  "at": 214.5,
+  "m": {
+   "event": "transcript.final",
+   "text": "Okay, let's let's rearrange this equation in a fashion that will be easier for us to interpret, interpret. Okay. So, I'll write down that as WLF.",
+   "start_s": 204.244,
+   "end_s": 214.3
+  },
+  "prism": [
+   0.9206955432891846,
+   0.026791492477059364
+  ],
+  "prism_s": 0.52
+ },
+ {
+  "at": 216.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Is equal to"
+  }
+ },
+ {
+  "at": 217.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Is equal to, I'll take"
+  }
+ },
+ {
+  "at": 217.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Is equal to, I'll take the first term"
+  }
+ },
+ {
+  "at": 219.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Is equal to, I'll take the first term, okay,"
+  }
+ },
+ {
+  "at": 219.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Is equal to, I'll take the first term, okay, L two"
+  }
+ },
+ {
+  "at": 220.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Is equal to, I'll take the first term, okay, L two."
+  }
+ },
+ {
+  "at": 220.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "is equal to, I'll take the first term, okay, L two.",
+   "start_s": 215.028,
+   "end_s": 220.0
+  },
+  "prism": [
+   0.36719316244125366,
+   0.035328734666109085
+  ],
+  "prism_s": 0.18
+ },
+ {
+  "at": 221.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Pi"
+  }
+ },
+ {
+  "at": 222.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Pi L."
+  }
+ },
+ {
+  "at": 222.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "By L.",
+   "start_s": 220.5,
+   "end_s": 222.0
+  },
+  "prism": [
+   0.044959478080272675,
+   0.11798276752233505
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 224.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay,"
+  }
+ },
+ {
+  "at": 225.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, the first"
+  }
+ },
+ {
+  "at": 226.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, the first term."
+  }
+ },
+ {
+  "at": 226.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, the first term. So I'll take"
+  }
+ },
+ {
+  "at": 227.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, the first term. So I'll take I'll put a minus"
+  }
+ },
+ {
+  "at": 227.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, the first term. So I'll take I'll put a minus sign there"
+  }
+ },
+ {
+  "at": 228.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, the first term. So I'll take I'll put a minus sign there."
+  }
+ },
+ {
+  "at": 228.5,
+  "m": {
+   "event": "transcript.final",
+   "text": "Okay, the first term. So I'll take, I'll put a minus sign there.",
+   "start_s": 223.924,
+   "end_s": 228.3
+  },
+  "prism": [
+   0.6540122032165527,
+   0.029746880754828453
+  ],
+  "prism_s": 0.13
+ },
+ {
+  "at": 229.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "minus h"
+  }
+ },
+ {
+  "at": 230.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "minus h by L"
+  }
+ },
+ {
+  "at": 230.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "minus h by L."
+  }
+ },
+ {
+  "at": 230.5,
+  "m": {
+   "event": "transcript.final",
+   "text": "minus H by L.",
+   "start_s": 228.3,
+   "end_s": 230.3
+  },
+  "prism": [
+   0.8829358816146851,
+   0.04388304799795151
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 235.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Into."
+  }
+ },
+ {
+  "at": 235.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "into",
+   "start_s": 233.556,
+   "end_s": 235.0
+  },
+  "prism": [
+   0.0332476906478405,
+   0.11471516638994217
+  ],
+  "prism_s": 0.08
+ },
+ {
+  "at": 235.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Let"
+  }
+ },
+ {
+  "at": 236.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Let me write down"
+  }
+ },
+ {
+  "at": 236.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Let me write down the"
+  }
+ },
+ {
+  "at": 237.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Let me write down the rest of them"
+  }
+ },
+ {
+  "at": 238.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Let me write down the rest of them, R"
+  }
+ },
+ {
+  "at": 238.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Let me write down the rest of them, RA."
+  }
+ },
+ {
+  "at": 239.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "Let me write down the rest of them, RA.",
+   "start_s": 235.0,
+   "end_s": 238.9
+  },
+  "prism": [
+   0.08890615403652191,
+   0.03191915154457092
+  ],
+  "prism_s": 0.08
+ },
+ {
+  "at": 253.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Plus."
+  }
+ },
+ {
+  "at": 253.2,
+  "m": {
+   "event": "transcript.final",
+   "text": "Class.",
+   "start_s": 251.572,
+   "end_s": 253.1
+  },
+  "prism": [
+   0.02468843385577202,
+   0.03836473822593689
+  ],
+  "prism_s": 0.17
+ },
+ {
+  "at": 281.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So how should it be"
+  }
+ },
+ {
+  "at": 283.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So how should it be? Just the same thing"
+  }
+ },
+ {
+  "at": 283.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So how should it be? Just the same thing, but so that"
+  }
+ },
+ {
+  "at": 284.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So how should it be? Just the same thing, but so that the"
+  }
+ },
+ {
+  "at": 284.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So how should it be? Just the same thing, but so that the sum."
+  }
+ },
+ {
+  "at": 285.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "So how should it be? Just the same thing but so that the sum.",
+   "start_s": 280.532,
+   "end_s": 284.9
+  },
+  "prism": [
+   0.17257344722747803,
+   0.031000269576907158
+  ],
+  "prism_s": 0.2
+ },
+ {
+  "at": 286.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Has to"
+  }
+ },
+ {
+  "at": 287.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Has to be"
+  }
+ },
+ {
+  "at": 287.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Has to be."
+  }
+ },
+ {
+  "at": 287.2,
+  "m": {
+   "event": "transcript.final",
+   "text": "Has to be.",
+   "start_s": 285.46,
+   "end_s": 287.1
+  },
+  "prism": [
+   0.04191581532359123,
+   0.11321601271629333
+  ],
+  "prism_s": 0.09
+ },
+ {
+  "at": 293.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "We will"
+  }
+ },
+ {
+  "at": 294.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "We will consistently"
+  }
+ },
+ {
+  "at": 294.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "We will consistently use just"
+  }
+ },
+ {
+  "at": 295.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "We will consistently use just plus or minus"
+  }
+ },
+ {
+  "at": 296.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "We will consistently use just plus or minus."
+  }
+ },
+ {
+  "at": 296.2,
+  "m": {
+   "event": "transcript.final",
+   "text": "We will consistently use just plus or minus.",
+   "start_s": 292.82,
+   "end_s": 296.1
+  },
+  "prism": [
+   0.8519229888916016,
+   0.04503718391060829
+  ],
+  "prism_s": 0.19
+ },
+ {
+  "at": 297.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so"
+  }
+ },
+ {
+  "at": 298.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so that you will"
+  }
+ },
+ {
+  "at": 298.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so that you will know when"
+  }
+ },
+ {
+  "at": 299.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so that you will know when uphill do"
+  }
+ },
+ {
+  "at": 299.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so that you will know when uphill downhill"
+  }
+ },
+ {
+  "at": 300.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so that you will know when uphill downhill you will accordingly"
+  }
+ },
+ {
+  "at": 301.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so that you will know when uphill downhill you will accordingly, you know, you will do that"
+  }
+ },
+ {
+  "at": 302.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so that you will know when uphill downhill you will accordingly, you know, you will do that. So that"
+  }
+ },
+ {
+  "at": 303.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so that you will know when uphill downhill you will accordingly, you know, you will do that. So that minus plus"
+  }
+ },
+ {
+  "at": 303.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so that you will know when uphill downhill you will accordingly, you know, you will do that. So that minus plus minus"
+  }
+ },
+ {
+  "at": 304.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so that you will know when uphill downhill you will accordingly, you know, you will do that. So that minus plus minus there will"
+  }
+ },
+ {
+  "at": 305.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so that you will know when uphill downhill you will accordingly, you know, you will do that. So that minus plus minus there will be a confusion"
+  }
+ },
+ {
+  "at": 305.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so that you will know when uphill downhill you will accordingly, you know, you will do that. So that minus plus minus there will be a confusion. You can"
+  }
+ },
+ {
+  "at": 306.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so that you will know when uphill downhill you will accordingly, you know, you will do that. So that minus plus minus there will be a confusion. You can very easily"
+  }
+ },
+ {
+  "at": 307.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so that you will know when uphill downhill you will accordingly, you know, you will do that. So that minus plus minus there will be a confusion. You can very easily find out which is"
+  }
+ },
+ {
+  "at": 307.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so that you will know when uphill downhill you will accordingly, you know, you will do that. So that minus plus minus there will be a confusion. You can very easily find out which is plus which is min"
+  }
+ },
+ {
+  "at": 308.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so that you will know when uphill downhill you will accordingly, you know, you will do that. So that minus plus minus there will be a confusion. You can very easily find out which is plus which is minus. So"
+  }
+ },
+ {
+  "at": 308.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so that you will know when uphill downhill you will accordingly, you know, you will do that. So that minus plus minus there will be a confusion. You can very easily find out which is plus which is minus. So I'll consistently"
+  }
+ },
+ {
+  "at": 309.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so that you will know when uphill downhill you will accordingly, you know, you will do that. So that minus plus minus there will be a confusion. You can very easily find out which is plus which is minus. So I'll consistently use plus min"
+  }
+ },
+ {
+  "at": 310.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so that you will know when uphill downhill you will accordingly, you know, you will do that. So that minus plus minus there will be a confusion. You can very easily find out which is plus which is minus. So I'll consistently use plus minus"
+  }
+ },
+ {
+  "at": 310.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so that you will know when uphill downhill you will accordingly, you know, you will do that. So that minus plus minus there will be a confusion. You can very easily find out which is plus which is minus. So I'll consistently use plus minus. According to the situation"
+  }
+ },
+ {
+  "at": 312.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so that you will know when uphill downhill you will accordingly, you know, you will do that. So that minus plus minus there will be a confusion. You can very easily find out which is plus which is minus. So I'll consistently use plus minus. According to the situation, you will put"
+  }
+ },
+ {
+  "at": 312.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so that you will know when uphill downhill you will accordingly, you know, you will do that. So that minus plus minus there will be a confusion. You can very easily find out which is plus which is minus. So I'll consistently use plus minus. According to the situation, you will put plus and"
+  }
+ },
+ {
+  "at": 313.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so that you will know when uphill downhill you will accordingly, you know, you will do that. So that minus plus minus there will be a confusion. You can very easily find out which is plus which is minus. So I'll consistently use plus minus. According to the situation, you will put plus and minus"
+  }
+ },
+ {
+  "at": 313.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so that you will know when uphill downhill you will accordingly, you know, you will do that. So that minus plus minus there will be a confusion. You can very easily find out which is plus which is minus. So I'll consistently use plus minus. According to the situation, you will put plus and minus."
+  }
+ },
+ {
+  "at": 314.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "Okay, so that you will know when uphill, downhill, you will accordingly, you know, you will do that so that minus plus, plus minus, there will be a confusion. You can very easily find out which is plus, which is minus. So I'll consistently use plus minus. According to the situation, you will put plus and minus.",
+   "start_s": 296.148,
+   "end_s": 313.6
+  },
+  "prism": [
+   0.8059067726135254,
+   0.06549641489982605
+  ],
+  "prism_s": 0.13
+ },
+ {
+  "at": 314.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay,"
+  }
+ },
+ {
+  "at": 315.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, sine theta"
+  }
+ },
+ {
+  "at": 315.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, sine theta S."
+  }
+ },
+ {
+  "at": 316.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "Okay, sin theta S.",
+   "start_s": 313.3,
+   "end_s": 315.9
+  },
+  "prism": [
+   0.8368256688117981,
+   0.0817285031080246
+  ],
+  "prism_s": 0.06
+ },
+ {
+  "at": 317.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Plus w by"
+  }
+ },
+ {
+  "at": 318.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Plus w by g"
+  }
+ },
+ {
+  "at": 318.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Plus w by g."
+  }
+ },
+ {
+  "at": 318.7,
+  "m": {
+   "event": "transcript.final",
+   "text": "Plus W by G.",
+   "start_s": 316.308,
+   "end_s": 318.6
+  },
+  "prism": [
+   0.7111911773681641,
+   0.1162637397646904
+  ],
+  "prism_s": 0.06
+ },
+ {
+  "at": 320.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Into"
+  }
+ },
+ {
+  "at": 320.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Into."
+  }
+ },
+ {
+  "at": 320.7,
+  "m": {
+   "event": "transcript.final",
+   "text": "into",
+   "start_s": 319.188,
+   "end_s": 320.7
+  },
+  "prism": [
+   0.0332476906478405,
+   0.11471516638994217
+  ],
+  "prism_s": 0.08
+ },
+ {
+  "at": 322.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Yeah."
+  }
+ },
+ {
+  "at": 322.2,
+  "m": {
+   "event": "transcript.final",
+   "text": "Yeah.",
+   "start_s": 320.98,
+   "end_s": 322.1
+  },
+  "prism": [
+   0.028733041137456894,
+   0.04305291175842285
+  ],
+  "prism_s": 0.09
+ },
+ {
+  "at": 325.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Right"
+  }
+ },
+ {
+  "at": 325.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Right."
+  }
+ },
+ {
+  "at": 325.5,
+  "m": {
+   "event": "transcript.final",
+   "text": "Right.",
+   "start_s": 324.18,
+   "end_s": 325.5
+  },
+  "prism": [
+   0.032483115792274475,
+   0.029011350125074387
+  ],
+  "prism_s": 0.08
+ },
+ {
+  "at": 326.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay"
+  }
+ },
+ {
+  "at": 327.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay."
+  }
+ },
+ {
+  "at": 327.3,
+  "m": {
+   "event": "transcript.final",
+   "text": "Okay.",
+   "start_s": 325.876,
+   "end_s": 327.2
+  },
+  "prism": [
+   0.02675054222345352,
+   0.02755950763821602
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 327.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Now"
+  }
+ },
+ {
+  "at": 328.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Now."
+  }
+ },
+ {
+  "at": 328.5,
+  "m": {
+   "event": "transcript.final",
+   "text": "Now.",
+   "start_s": 327.2,
+   "end_s": 328.4
+  },
+  "prism": [
+   0.030221741646528244,
+   0.05743707716464996
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 329.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Let me"
+  }
+ },
+ {
+  "at": 329.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Let me call this as"
+  }
+ },
+ {
+  "at": 330.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Let me call this as four and five"
+  }
+ },
+ {
+  "at": 331.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Let me call this as four and five. I'll simpli"
+  }
+ },
+ {
+  "at": 331.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Let me call this as four and five. I'll simplify the"
+  }
+ },
+ {
+  "at": 332.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Let me call this as four and five. I'll simplify the four"
+  }
+ },
+ {
+  "at": 332.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Let me call this as four and five. I'll simplify the four and five equation"
+  }
+ },
+ {
+  "at": 333.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Let me call this as four and five. I'll simplify the four and five equation."
+  }
+ },
+ {
+  "at": 333.9,
+  "m": {
+   "event": "transcript.final",
+   "text": "Let me call this as 4 and 5. I'll simplify the 4 and 5 equation.",
+   "start_s": 328.4,
+   "end_s": 333.7
+  },
+  "prism": [
+   0.8594196438789368,
+   0.026023410260677338
+  ],
+  "prism_s": 0.45
+ },
+ {
+  "at": 337.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "By using"
+  }
+ },
+ {
+  "at": 337.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "By using equation one"
+  }
+ },
+ {
+  "at": 338.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "By using equation one."
+  }
+ },
+ {
+  "at": 338.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "By using equation 1.",
+   "start_s": 335.636,
+   "end_s": 338.0
+  },
+  "prism": [
+   0.7181661128997803,
+   0.04128887504339218
+  ],
+  "prism_s": 0.11
+ },
+ {
+  "at": 339.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Substi"
+  }
+ },
+ {
+  "at": 340.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Substitute that"
+  }
+ }
+]

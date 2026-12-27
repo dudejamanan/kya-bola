@@ -1,0 +1,422 @@
+{
+ "iitm03-30": [
+  {
+   "q": "What changes if the vehicle is going downhill instead of uphill?",
+   "a": "The direction (sign) of the term becomes opposite"
+  },
+  {
+   "q": "Which quantity does the teacher suggest looking at to work out the direction?",
+   "a": "RA (the aerodynamic resistance)"
+  }
+ ],
+ "iitm03-60": [
+  {
+   "q": "How does the teacher write the W sin theta term so that it covers both uphill and downhill?",
+   "a": "With a plus or minus sign"
+  },
+  {
+   "q": "Which quantity are students asked to write down for themselves?",
+   "a": "WR (the load on the rear wheels)"
+  },
+  {
+   "q": "About which point should the moment be taken to get it?",
+   "a": "About B"
+  }
+ ],
+ "iitm03-120": [
+  {
+   "q": "How many equations has the teacher numbered by this point?",
+   "a": "Three"
+  },
+  {
+   "q": "What does the teacher say about how hard these equations are?",
+   "a": "They are simple; anyone in class can derive them easily"
+  },
+  {
+   "q": "Why does the teacher rearrange the equation?",
+   "a": "To make it easier to interpret"
+  },
+  {
+   "q": "What is the first term when the front load is rewritten?",
+   "a": "L2 by L (times W)"
+  }
+ ],
+ "iitm12-30": [
+  {
+   "q": "Which quantity is usually plotted with a minus sign?",
+   "a": "My (the moment, also called Mz)"
+  },
+  {
+   "q": "What will the teacher derive instead of repeating this derivation?",
+   "a": "Combined slip"
+  }
+ ],
+ "iitm12-60": [
+  {
+   "q": "Is the part of the tyre being described moving or only deforming?",
+   "a": "Only deforming; it is sticking and not moving"
+  },
+  {
+   "q": "Which force was developed in the same way in the last class?",
+   "a": "The longitudinal force"
+  },
+  {
+   "q": "Why does a minus sign appear in the usual plot?",
+   "a": "Because Z points one way but the moment M is actually in the other direction"
+  }
+ ],
+ "iitm12-120": [
+  {
+   "q": "At what point should the curve come down to zero?",
+   "a": "At full (complete) sliding"
+  },
+  {
+   "q": "Which two forces will the simple mathematical model combine?",
+   "a": "Longitudinal and lateral force"
+  },
+  {
+   "q": "What everyday driving situation has both of these forces?",
+   "a": "Braking while cornering"
+  },
+  {
+   "q": "What doubt did a student raise about sliding?",
+   "a": "Whether you lose control of the vehicle when the tyre slides"
+  }
+ ],
+ "iitm20-30": [
+  {
+   "q": "What do alpha F and alpha R (C alpha) stand for?",
+   "a": "Lateral slip stiffness (cornering stiffness)"
+  },
+  {
+   "q": "Which tyre condition does the teacher say will affect handling if it is not maintained?",
+   "a": "Inflation pressure"
+  }
+ ],
+ "iitm20-60": [
+  {
+   "q": "For which engine position does the understeer gradient become extremely important?",
+   "a": "Rear engine vehicles"
+  },
+  {
+   "q": "Why may a bus be less affected?",
+   "a": "Its passengers can be distributed"
+  },
+  {
+   "q": "What handling behaviour does a small rear engine car end up with?",
+   "a": "Oversteer"
+  }
+ ],
+ "iitm20-120": [
+  {
+   "q": "Which two kinds of tyre do Indian trucks mix?",
+   "a": "Radial and bias tyres"
+  },
+  {
+   "q": "How does the stiffness of radial tyres compare with the other kind?",
+   "a": "About 2 times more"
+  },
+  {
+   "q": "Why does this mixing not matter for cars?",
+   "a": "No one uses bias tyres on cars"
+  },
+  {
+   "q": "In the student's survey, about what share of trucks had radial tyres in front?",
+   "a": "About 6 percent"
+  }
+ ],
+ "study-30": [
+  {
+   "q": "According to the teacher, what special gift do humans have that animals do not?",
+   "a": "Intelligence (intellect)"
+  },
+  {
+   "q": "If addition is climbing steps slowly, what is climbing them fast?",
+   "a": "Multiplication"
+  }
+ ],
+ "study-60": [
+  {
+   "q": "What does 3 to the power of 8 mean, as the teacher explains it?",
+   "a": "3 multiplied by itself 8 times"
+  },
+  {
+   "q": "What mistake about 3 to the power of 8 does the teacher correct?",
+   "a": "Treating it as 3 into 8, which is 24"
+  },
+  {
+   "q": "Up to which table did the girl say she knew?",
+   "a": "Up to 15"
+  }
+ ],
+ "study-120": [
+  {
+   "q": "Up to which table does the teacher tell students to learn?",
+   "a": "Up to 20"
+  },
+  {
+   "q": "Why are there far fewer than 400 entries to learn?",
+   "a": "They repeat (3 times 12 is the same as 12 times 3)"
+  },
+  {
+   "q": "Which numbers' tables does the teacher call hard?",
+   "a": "7, 13 and 17"
+  },
+  {
+   "q": "Why can students read a 3rd class book fast but not their 10th class book?",
+   "a": "They have not read the 10th class book many (10) times"
+  }
+ ],
+ "values-30": [
+  {
+   "q": "What can you not tell about a table or chair in darkness?",
+   "a": "Its colour"
+  },
+  {
+   "q": "What does the mischievous person do after signing the peace agreement?",
+   "a": "Breaks it and attacks the weaker side"
+  }
+ ],
+ "values-60": [
+  {
+   "q": "Who suffers after thousands of people die in the war?",
+   "a": "Their families: orphaned children and spouses"
+  },
+  {
+   "q": "What happens to you if you do not have values?",
+   "a": "It creates a vacuum"
+  },
+  {
+   "q": "Why need students not write down what is on the screen?",
+   "a": "The teacher will leave the presentation with them"
+  }
+ ],
+ "values-120": [
+  {
+   "q": "What does the human mind always want, according to the teacher?",
+   "a": "Variety (more; it is never satisfied)"
+  },
+  {
+   "q": "Which food does the teacher use as the first example?",
+   "a": "Puri"
+  },
+  {
+   "q": "What amounts of money does the teacher use to make the same point?",
+   "a": "10 lakhs and then 10 crores"
+  },
+  {
+   "q": "What must you control in order to respect values?",
+   "a": "Your desires"
+  }
+ ],
+ "scifi-30": [
+  {
+   "q": "Where do the people keep the angel?",
+   "a": "In a chicken coop"
+  },
+  {
+   "q": "How do they make money from the angel?",
+   "a": "They charge for tickets to see it"
+  }
+ ],
+ "scifi-60": [
+  {
+   "q": "What small change makes each line of the poem sensible?",
+   "a": "Moving the comma (shifting where each line breaks)"
+  },
+  {
+   "q": "In the normal reading, what has a fiery tail?",
+   "a": "A blazing comet"
+  },
+  {
+   "q": "What is the man in the poem really looking at?",
+   "a": "A mirror (himself)"
+  }
+ ],
+ "scifi-120": [
+  {
+   "q": "Who decides whether a story is speculative or realist?",
+   "a": "The reader"
+  },
+  {
+   "q": "What is the name of the anthropologist's book?",
+   "a": "Mediated"
+  },
+  {
+   "q": "According to that book, what does the media put between us and the world?",
+   "a": "A layer"
+  },
+  {
+   "q": "In the desert example, what do you realise about the world around you?",
+   "a": "That none of it is there for you"
+  }
+ ],
+ "internet-30": [
+  {
+   "q": "What false idea about women has come back in the 21st century?",
+   "a": "That women are bad at maths and physics"
+  },
+  {
+   "q": "Between which two things do these stories show a chasm?",
+   "a": "Invention and innovation"
+  }
+ ],
+ "internet-60": [
+  {
+   "q": "If the internet is a story of innovation, what is the digital a story of?",
+   "a": "Invention"
+  },
+  {
+   "q": "Whose idea of a control society is mentioned?",
+   "a": "Alexander Galloway"
+  },
+  {
+   "q": "Where does the real power to control lie, rather than in firewalls and blackouts?",
+   "a": "In the codes and protocols (digital architecture)"
+  }
+ ],
+ "internet-120": [
+  {
+   "q": "What do technology-centred discussions of the internet concentrate on?",
+   "a": "Building a stronger, faster, better internet"
+  },
+  {
+   "q": "What is the book The Nudist on the Night (Late) Shift a collection of?",
+   "a": "Lies told around Silicon Valley"
+  },
+  {
+   "q": "Who decides the hidden standards and protocols?",
+   "a": "A very few people with a stake in it"
+  },
+  {
+   "q": "What might the next phase of the project study?",
+   "a": "The internet through the digital (its architecture, metaphors and systems of computation)"
+  }
+ ],
+ "trust-30": [
+  {
+   "q": "Which skills should be used to run a philanthropy?",
+   "a": "The same skills used to run the company"
+  },
+  {
+   "q": "How does he describe the life of rich men who do not give money away?",
+   "a": "A selfish millionaire's unworthy life"
+  }
+ ],
+ "trust-60": [
+  {
+   "q": "What does Carnegie say about a man who dies rich?",
+   "a": "He dies disgraced"
+  },
+  {
+   "q": "Whose job is it to help the destitute with charity?",
+   "a": "The state's"
+  },
+  {
+   "q": "What image is used for what a philanthropist should build?",
+   "a": "A ladder to climb out of a hole"
+  }
+ ],
+ "trust-120": [
+  {
+   "q": "Why were libraries so important to Carnegie?",
+   "a": "He was poor and desperate for books when young"
+  },
+  {
+   "q": "Why should there be concert halls?",
+   "a": "So that workers can improve themselves as human beings through music and plays"
+  },
+  {
+   "q": "Which Bible saying worried Carnegie?",
+   "a": "It is easier for a camel to go through the eye of a needle than for a rich man to enter heaven"
+  },
+  {
+   "q": "Whose heir is given as an example of modern philanthropy?",
+   "a": "Eli Lilly, the pharmaceutical company (Ruth Lilly)"
+  }
+ ],
+ "persona-30": [
+  {
+   "q": "What are the three kinds of elements in a personality?",
+   "a": "Good, neither good nor bad, and very sharp (harsh) ones"
+  },
+  {
+   "q": "What happens if you put one of the garam masala spices on your tongue alone?",
+   "a": "It is far too sharp; it stings"
+  }
+ ],
+ "persona-60": [
+  {
+   "q": "What do other people actually see in us?",
+   "a": "A mixture of all the elements together"
+  },
+  {
+   "q": "Whose pickle is used as the example of a good mix?",
+   "a": "Grandmother's"
+  },
+  {
+   "q": "What happens when an unskilled person mixes the same ingredients?",
+   "a": "The pickle does not get the right taste"
+  }
+ ],
+ "persona-120": [
+  {
+   "q": "What are the two main categories of qualities?",
+   "a": "Those we are born with and those acquired or learned after birth"
+  },
+  {
+   "q": "Is there anyone who has only good qualities or only bad ones?",
+   "a": "No, everyone has a mix"
+  },
+  {
+   "q": "What decides whether the personality becomes attractive or bad?",
+   "a": "How the mixture is managed"
+  },
+  {
+   "q": "Which two things should personality not be confused with?",
+   "a": "Looks (complexion) and clear speech"
+  }
+ ],
+ "markets-30": [
+  {
+   "q": "Which American plan was meant to exhaust the rival financially?",
+   "a": "Star Wars"
+  },
+  {
+   "q": "How did it hurt the rival?",
+   "a": "It forced them to spend more, which they could not afford"
+  }
+ ],
+ "markets-60": [
+  {
+   "q": "How much sooner did the collapse come?",
+   "a": "Within a decade instead of three decades"
+  },
+  {
+   "q": "What kind of society did communism promise in the end?",
+   "a": "A stateless society where everyone is happy"
+  },
+  {
+   "q": "Which two Hindu ages does the speaker use to compare?",
+   "a": "Krita Yuga and Kali Yuga"
+  }
+ ],
+ "markets-120": [
+  {
+   "q": "What two things were said to have won?",
+   "a": "Liberal democracy and market capitalism"
+  },
+  {
+   "q": "What does the speaker say globalisation is not about?",
+   "a": "Exports or foreign trade"
+  },
+  {
+   "q": "What did the claim of the end of history mean for the rest of the world?",
+   "a": "It would have to follow the West"
+  },
+  {
+   "q": "Which country was seen as the final destination?",
+   "a": "America"
+  }
+ ]
+}

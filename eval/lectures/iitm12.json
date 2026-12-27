@@ -1,0 +1,3749 @@
+[
+ {
+  "at": 1.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That"
+  }
+ },
+ {
+  "at": 2.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That will be my"
+  }
+ },
+ {
+  "at": 2.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That will be my FY"
+  }
+ },
+ {
+  "at": 3.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That will be my FY."
+  }
+ },
+ {
+  "at": 3.2,
+  "m": {
+   "event": "transcript.final",
+   "text": "That will be my FY.",
+   "start_s": 0.788,
+   "end_s": 3.1
+  },
+  "prism": [
+   0.04872800409793854,
+   0.10122792422771454
+  ],
+  "prism_s": 0.19
+ },
+ {
+  "at": 8.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And what do"
+  }
+ },
+ {
+  "at": 8.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And what do I plot"
+  }
+ },
+ {
+  "at": 9.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And what do I plot it against"
+  }
+ },
+ {
+  "at": 9.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And what do I plot it against?"
+  }
+ },
+ {
+  "at": 9.7,
+  "m": {
+   "event": "transcript.final",
+   "text": "And what do I plot it against?",
+   "start_s": 7.092,
+   "end_s": 9.6
+  },
+  "prism": [
+   0.2301098108291626,
+   0.03969929367303848
+  ],
+  "prism_s": 0.34
+ },
+ {
+  "at": 11.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "What"
+  }
+ },
+ {
+  "at": 12.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "What is x"
+  }
+ },
+ {
+  "at": 12.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "What is x?"
+  }
+ },
+ {
+  "at": 12.9,
+  "m": {
+   "event": "transcript.final",
+   "text": "What is X? X.",
+   "start_s": 10.804,
+   "end_s": 12.8
+  },
+  "prism": [
+   0.5098015666007996,
+   0.10941029340028763
+  ],
+  "prism_s": 0.33
+ },
+ {
+  "at": 13.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It"
+  }
+ },
+ {
+  "at": 14.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It should be"
+  }
+ },
+ {
+  "at": 14.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It should be."
+  }
+ },
+ {
+  "at": 14.5,
+  "m": {
+   "event": "transcript.final",
+   "text": "It should be.",
+   "start_s": 12.8,
+   "end_s": 14.4
+  },
+  "prism": [
+   0.04311078414320946,
+   0.08160547912120819
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 15.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Slip"
+  }
+ },
+ {
+  "at": 16.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Slip angle."
+  }
+ },
+ {
+  "at": 16.4,
+  "m": {
+   "event": "transcript.final",
+   "text": "Slip angle.",
+   "start_s": 14.548,
+   "end_s": 16.3
+  },
+  "prism": [
+   0.7265279293060303,
+   0.03939443826675415
+  ],
+  "prism_s": 0.08
+ },
+ {
+  "at": 21.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which I"
+  }
+ },
+ {
+  "at": 21.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which I would call a"
+  }
+ },
+ {
+  "at": 22.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which I would call a sigma y."
+  }
+ },
+ {
+  "at": 23.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which I would call a sigma y. I'm not going to derive"
+  }
+ },
+ {
+  "at": 23.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which I would call a sigma y. I'm not going to derive this"
+  }
+ },
+ {
+  "at": 24.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which I would call a sigma y. I'm not going to derive this. This is exactly the same"
+  }
+ },
+ {
+  "at": 25.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which I would call a sigma y. I'm not going to derive this. This is exactly the same. The deformations"
+  }
+ },
+ {
+  "at": 25.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which I would call a sigma y. I'm not going to derive this. This is exactly the same. The deformations are exactly the same"
+  }
+ },
+ {
+  "at": 26.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which I would call a sigma y. I'm not going to derive this. This is exactly the same. The deformations are exactly the same. Derive that"
+  }
+ },
+ {
+  "at": 27.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which I would call a sigma y. I'm not going to derive this. This is exactly the same. The deformations are exactly the same. Derive that. So"
+  }
+ },
+ {
+  "at": 28.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which I would call a sigma y. I'm not going to derive this. This is exactly the same. The deformations are exactly the same. Derive that. So it just repla"
+  }
+ },
+ {
+  "at": 28.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which I would call a sigma y. I'm not going to derive this. This is exactly the same. The deformations are exactly the same. Derive that. So it just replace it. I'm I"
+  }
+ },
+ {
+  "at": 29.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which I would call a sigma y. I'm not going to derive this. This is exactly the same. The deformations are exactly the same. Derive that. So it just replace it. I'm I'm going to derive"
+  }
+ },
+ {
+  "at": 30.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which I would call a sigma y. I'm not going to derive this. This is exactly the same. The deformations are exactly the same. Derive that. So it just replace it. I'm I'm going to derive a combined"
+  }
+ },
+ {
+  "at": 30.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which I would call a sigma y. I'm not going to derive this. This is exactly the same. The deformations are exactly the same. Derive that. So it just replace it. I'm I'm going to derive a combined slip"
+  }
+ },
+ {
+  "at": 31.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which I would call a sigma y. I'm not going to derive this. This is exactly the same. The deformations are exactly the same. Derive that. So it just replace it. I'm I'm going to derive a combined slip, in which case"
+  }
+ },
+ {
+  "at": 32.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which I would call a sigma y. I'm not going to derive this. This is exactly the same. The deformations are exactly the same. Derive that. So it just replace it. I'm I'm going to derive a combined slip, in which case you will understand"
+  }
+ },
+ {
+  "at": 32.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which I would call a sigma y. I'm not going to derive this. This is exactly the same. The deformations are exactly the same. Derive that. So it just replace it. I'm I'm going to derive a combined slip, in which case you will understand what's going to happen"
+  }
+ },
+ {
+  "at": 34.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which I would call a sigma y. I'm not going to derive this. This is exactly the same. The deformations are exactly the same. Derive that. So it just replace it. I'm I'm going to derive a combined slip, in which case you will understand what's going to happen. Okay"
+  }
+ },
+ {
+  "at": 34.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which I would call a sigma y. I'm not going to derive this. This is exactly the same. The deformations are exactly the same. Derive that. So it just replace it. I'm I'm going to derive a combined slip, in which case you will understand what's going to happen. Okay."
+  }
+ },
+ {
+  "at": 34.5,
+  "m": {
+   "event": "transcript.final",
+   "text": "which I would call as sigma y. I'm not going to derive this. This is exactly the same. The deformations are exactly the same. Derive that. So just replace it. I'm going to derive a combined slip in which case you will understand what's going to happen. Okay.",
+   "start_s": 20.404,
+   "end_s": 34.2
+  },
+  "prism": [
+   0.9152922034263611,
+   0.04196179285645485
+  ],
+  "prism_s": 0.2
+ },
+ {
+  "at": 36.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So"
+  }
+ },
+ {
+  "at": 37.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that's what happen"
+  }
+ },
+ {
+  "at": 37.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that's what happens."
+  }
+ },
+ {
+  "at": 38.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "So that's what happens.",
+   "start_s": 35.156,
+   "end_s": 37.9
+  },
+  "prism": [
+   0.1837623566389084,
+   0.04047076404094696
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 40.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Now."
+  }
+ },
+ {
+  "at": 40.6,
+  "m": {
+   "event": "transcript.final",
+   "text": "Now.",
+   "start_s": 38.964,
+   "end_s": 40.5
+  },
+  "prism": [
+   0.030221741646528244,
+   0.05743707716464996
+  ],
+  "prism_s": 0.33
+ },
+ {
+  "at": 41.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If I"
+  }
+ },
+ {
+  "at": 42.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If I plot"
+  }
+ },
+ {
+  "at": 42.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If I plot."
+  }
+ },
+ {
+  "at": 42.7,
+  "m": {
+   "event": "transcript.final",
+   "text": "If I plot.",
+   "start_s": 40.788,
+   "end_s": 42.6
+  },
+  "prism": [
+   0.09724864363670349,
+   0.03660149127244949
+  ],
+  "prism_s": 0.09
+ },
+ {
+  "at": 48.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Plot"
+  }
+ },
+ {
+  "at": 48.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Plot now."
+  }
+ },
+ {
+  "at": 48.4,
+  "m": {
+   "event": "transcript.final",
+   "text": "Plot now.",
+   "start_s": 46.612,
+   "end_s": 48.3
+  },
+  "prism": [
+   0.20514936745166779,
+   0.07010414451360703
+  ],
+  "prism_s": 0.14
+ },
+ {
+  "at": 50.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "MY, it's"
+  }
+ },
+ {
+  "at": 50.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "MY, it's a usual practice"
+  }
+ },
+ {
+  "at": 51.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "MY, it's a usual practice to plot"
+  }
+ },
+ {
+  "at": 52.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "MY, it's a usual practice to plot as minus M"
+  }
+ },
+ {
+  "at": 52.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "MY, it's a usual practice to plot as minus M Y."
+  }
+ },
+ {
+  "at": 52.9,
+  "m": {
+   "event": "transcript.final",
+   "text": "My, it's a usual practice to plot as minus My.",
+   "start_s": 48.436,
+   "end_s": 52.8
+  },
+  "prism": [
+   0.20178188383579254,
+   0.0650467649102211
+  ],
+  "prism_s": 0.08
+ },
+ {
+  "at": 57.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "For"
+  }
+ },
+ {
+  "at": 57.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "For the simple reason that"
+  }
+ },
+ {
+  "at": 59.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "For the simple reason that if this is"
+  }
+ },
+ {
+  "at": 59.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "For the simple reason that if this is positive"
+  }
+ },
+ {
+  "at": 61.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "For the simple reason that if this is positive, this is positive"
+  }
+ },
+ {
+  "at": 62.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "For the simple reason that if this is positive, this is positive."
+  }
+ },
+ {
+  "at": 62.2,
+  "m": {
+   "event": "transcript.final",
+   "text": "For the simple reason that if this is positive, this is positive.",
+   "start_s": 56.5,
+   "end_s": 62.0
+  },
+  "prism": [
+   0.28666046261787415,
+   0.0326484851539135
+  ],
+  "prism_s": 0.47
+ },
+ {
+  "at": 63.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay"
+  }
+ },
+ {
+  "at": 63.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay."
+  }
+ },
+ {
+  "at": 63.6,
+  "m": {
+   "event": "transcript.final",
+   "text": "Okay.",
+   "start_s": 62.132,
+   "end_s": 63.5
+  },
+  "prism": [
+   0.026750940829515457,
+   0.027559302747249603
+  ],
+  "prism_s": 0.08
+ },
+ {
+  "at": 64.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "X"
+  }
+ },
+ {
+  "at": 65.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "X, Y, Z"
+  }
+ },
+ {
+  "at": 66.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "X, Y, Z should be"
+  }
+ },
+ {
+  "at": 66.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "X, Y, Z should be."
+  }
+ },
+ {
+  "at": 66.3,
+  "m": {
+   "event": "transcript.final",
+   "text": "X, Y, Z should be.",
+   "start_s": 63.5,
+   "end_s": 66.2
+  },
+  "prism": [
+   0.3455304503440857,
+   0.15492157638072968
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 66.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Inside"
+  }
+ },
+ {
+  "at": 67.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Inside the ground"
+  }
+ },
+ {
+  "at": 67.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Inside the ground."
+  }
+ },
+ {
+  "at": 68.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "Inside the ground.",
+   "start_s": 66.2,
+   "end_s": 67.9
+  },
+  "prism": [
+   0.36097198724746704,
+   0.05868208035826683
+  ],
+  "prism_s": 0.55
+ },
+ {
+  "at": 69.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Yes"
+  }
+ },
+ {
+  "at": 70.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Yes."
+  }
+ },
+ {
+  "at": 70.2,
+  "m": {
+   "event": "transcript.final",
+   "text": "Yes.",
+   "start_s": 68.212,
+   "end_s": 70.1
+  },
+  "prism": [
+   0.029496876522898674,
+   0.039547454565763474
+  ],
+  "prism_s": 1.08
+ },
+ {
+  "at": 72.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Some results are sti"
+  }
+ },
+ {
+  "at": 73.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Some results are sticking and then"
+  }
+ },
+ {
+  "at": 74.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Some results are sticking and then they're moving and then"
+  }
+ },
+ {
+  "at": 75.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Some results are sticking and then they're moving and then after what"
+  }
+ },
+ {
+  "at": 76.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Some results are sticking and then they're moving and then after what is how what is"
+  }
+ },
+ {
+  "at": 76.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Some results are sticking and then they're moving and then after what is how what is the physical difference"
+  }
+ },
+ {
+  "at": 77.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Some results are sticking and then they're moving and then after what is how what is the physical difference between"
+  }
+ },
+ {
+  "at": 78.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Some results are sticking and then they're moving and then after what is how what is the physical difference between slipping"
+  }
+ },
+ {
+  "at": 79.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Some results are sticking and then they're moving and then after what is how what is the physical difference between slipping Brazil"
+  }
+ },
+ {
+  "at": 79.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Some results are sticking and then they're moving and then after what is how what is the physical difference between slipping Brazil and"
+  }
+ },
+ {
+  "at": 81.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Some results are sticking and then they're moving and then after what is how what is the physical difference between slipping Brazil and sliding sliding"
+  }
+ },
+ {
+  "at": 81.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Some results are sticking and then they're moving and then after what is how what is the physical difference between slipping Brazil and sliding sliding sliding Brazil"
+  }
+ },
+ {
+  "at": 82.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Some results are sticking and then they're moving and then after what is how what is the physical difference between slipping Brazil and sliding sliding sliding Brazil and"
+  }
+ },
+ {
+  "at": 83.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Some results are sticking and then they're moving and then after what is how what is the physical difference between slipping Brazil and sliding sliding sliding Brazil and a sticking Brazil"
+  }
+ },
+ {
+  "at": 83.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Some results are sticking and then they're moving and then after what is how what is the physical difference between slipping Brazil and sliding sliding sliding Brazil and a sticking Brazil. What"
+  }
+ },
+ {
+  "at": 84.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Some results are sticking and then they're moving and then after what is how what is the physical difference between slipping Brazil and sliding sliding sliding Brazil and a sticking Brazil. What is"
+  }
+ },
+ {
+  "at": 85.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Some results are sticking and then they're moving and then after what is how what is the physical difference between slipping Brazil and sliding sliding sliding Brazil and a sticking Brazil. What is the physical"
+  }
+ },
+ {
+  "at": 85.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Some results are sticking and then they're moving and then after what is how what is the physical difference between slipping Brazil and sliding sliding sliding Brazil and a sticking Brazil. What is the physical problem because even"
+  }
+ },
+ {
+  "at": 86.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Some results are sticking and then they're moving and then after what is how what is the physical difference between slipping Brazil and sliding sliding sliding Brazil and a sticking Brazil. What is the physical problem because even the sticking sti"
+  }
+ },
+ {
+  "at": 86.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Some results are sticking and then they're moving and then after what is how what is the physical difference between slipping Brazil and sliding sliding sliding Brazil and a sticking Brazil. What is the physical problem because even the sticking sticking Brizzle"
+  }
+ },
+ {
+  "at": 87.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Some results are sticking and then they're moving and then after what is how what is the physical difference between slipping Brazil and sliding sliding sliding Brazil and a sticking Brazil. What is the physical problem because even the sticking sticking Brizzle is moving"
+  }
+ },
+ {
+  "at": 88.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Some results are sticking and then they're moving and then after what is how what is the physical difference between slipping Brazil and sliding sliding sliding Brazil and a sticking Brazil. What is the physical problem because even the sticking sticking Brizzle is moving, right?"
+  }
+ },
+ {
+  "at": 88.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Some results are sticking and then they're moving and then after what is how what is the physical difference between slipping Brazil and sliding sliding sliding Brazil and a sticking Brazil. What is the physical problem because even the sticking sticking Brizzle is moving, right? No, it"
+  }
+ },
+ {
+  "at": 89.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Some results are sticking and then they're moving and then after what is how what is the physical difference between slipping Brazil and sliding sliding sliding Brazil and a sticking Brazil. What is the physical problem because even the sticking sticking Brizzle is moving, right? No, it is sticking"
+  }
+ },
+ {
+  "at": 90.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Some results are sticking and then they're moving and then after what is how what is the physical difference between slipping Brazil and sliding sliding sliding Brazil and a sticking Brazil. What is the physical problem because even the sticking sticking Brizzle is moving, right? No, it is sticking. That's exactly what."
+  }
+ },
+ {
+  "at": 90.4,
+  "m": {
+   "event": "transcript.final",
+   "text": "Some bristles are sticking and then they're moving and then after what is how what is the physical difference between slipping bristle and sliding sliding sliding bristle and a and a sticking bristle. What is the physical difference because even the sticking sticking bristle is moving right it's not no it is sticking that's exactly what we.",
+   "start_s": 71.38,
+   "end_s": 90.0
+  },
+  "prism": [
+   0.9341646432876587,
+   0.04119836911559105
+  ],
+  "prism_s": 0.18
+ },
+ {
+  "at": 90.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "He said"
+  }
+ },
+ {
+  "at": 91.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "He said, it is only"
+  }
+ },
+ {
+  "at": 91.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "He said, it is only deforming"
+  }
+ },
+ {
+  "at": 92.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "He said, it is only deforming."
+  }
+ },
+ {
+  "at": 92.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "We said it is only deforming.",
+   "start_s": 89.9,
+   "end_s": 92.0
+  },
+  "prism": [
+   0.2984897792339325,
+   0.04765491560101509
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 92.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It is not"
+  }
+ },
+ {
+  "at": 93.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It is not moving"
+  }
+ },
+ {
+  "at": 93.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It is not moving. This is not"
+  }
+ },
+ {
+  "at": 94.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It is not moving. This is not motion"
+  }
+ },
+ {
+  "at": 94.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It is not moving. This is not motion."
+  }
+ },
+ {
+  "at": 95.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "It is not moving. This is not motion.",
+   "start_s": 92.0,
+   "end_s": 94.9
+  },
+  "prism": [
+   0.7264354825019836,
+   0.03487652167677879
+  ],
+  "prism_s": 0.1
+ },
+ {
+  "at": 95.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "This is"
+  }
+ },
+ {
+  "at": 96.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "This is only"
+  }
+ },
+ {
+  "at": 96.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "This is only sticking here"
+  }
+ },
+ {
+  "at": 97.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "This is only sticking here and it's not"
+  }
+ },
+ {
+  "at": 98.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "This is only sticking here and it's not moving"
+  }
+ },
+ {
+  "at": 98.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "This is only sticking here and it's not moving."
+  }
+ },
+ {
+  "at": 98.6,
+  "m": {
+   "event": "transcript.final",
+   "text": "This is only sticking here and it's not moving.",
+   "start_s": 94.9,
+   "end_s": 98.5
+  },
+  "prism": [
+   0.25654885172843933,
+   0.03208032622933388
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 99.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay"
+  }
+ },
+ {
+  "at": 99.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, it is it"
+  }
+ },
+ {
+  "at": 100.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, it is it is"
+  }
+ },
+ {
+  "at": 100.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, it is it is."
+  }
+ },
+ {
+  "at": 100.6,
+  "m": {
+   "event": "transcript.final",
+   "text": "Okay? It is it is.",
+   "start_s": 98.5,
+   "end_s": 100.5
+  },
+  "prism": [
+   0.029861154034733772,
+   0.05833829566836357
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 101.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It is just"
+  }
+ },
+ {
+  "at": 102.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It is just."
+  }
+ },
+ {
+  "at": 102.4,
+  "m": {
+   "event": "transcript.final",
+   "text": "It is just.",
+   "start_s": 100.692,
+   "end_s": 102.3
+  },
+  "prism": [
+   0.06961904466152191,
+   0.06952150166034698
+  ],
+  "prism_s": 0.06
+ },
+ {
+  "at": 103.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The head is here"
+  }
+ },
+ {
+  "at": 103.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The head is here."
+  }
+ },
+ {
+  "at": 103.9,
+  "m": {
+   "event": "transcript.final",
+   "text": "The head is here.",
+   "start_s": 102.3,
+   "end_s": 103.9
+  },
+  "prism": [
+   0.07062967866659164,
+   0.07464241981506348
+  ],
+  "prism_s": 0.09
+ },
+ {
+  "at": 105.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "This is exactly how"
+  }
+ },
+ {
+  "at": 106.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "This is exactly how we developed in"
+  }
+ },
+ {
+  "at": 107.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "This is exactly how we developed in the last class"
+  }
+ },
+ {
+  "at": 107.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "This is exactly how we developed in the last class."
+  }
+ },
+ {
+  "at": 107.8,
+  "m": {
+   "event": "transcript.final",
+   "text": "This is exactly how we developed in the last class.",
+   "start_s": 104.308,
+   "end_s": 107.7
+  },
+  "prism": [
+   0.4870471954345703,
+   0.046225257217884064
+  ],
+  "prism_s": 0.08
+ },
+ {
+  "at": 108.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The."
+  }
+ },
+ {
+  "at": 108.8,
+  "m": {
+   "event": "transcript.final",
+   "text": "The.",
+   "start_s": 107.7,
+   "end_s": 108.8
+  },
+  "prism": [
+   0.03307133540511131,
+   0.05869641527533531
+  ],
+  "prism_s": 0.08
+ },
+ {
+  "at": 110.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Longitudin"
+  }
+ },
+ {
+  "at": 110.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Longitudinal force"
+  }
+ },
+ {
+  "at": 111.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Longitudinal force. Okay"
+  }
+ },
+ {
+  "at": 112.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Longitudinal force. Okay, so"
+  }
+ },
+ {
+  "at": 112.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Longitudinal force. Okay, so this is the guy"
+  }
+ },
+ {
+  "at": 113.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Longitudinal force. Okay, so this is the guy who is sitting"
+  }
+ },
+ {
+  "at": 113.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Longitudinal force. Okay, so this is the guy who is sitting in the carcass"
+  }
+ },
+ {
+  "at": 114.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Longitudinal force. Okay, so this is the guy who is sitting in the carcass and moving"
+  }
+ },
+ {
+  "at": 115.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Longitudinal force. Okay, so this is the guy who is sitting in the carcass and moving and this guy"
+  }
+ },
+ {
+  "at": 115.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Longitudinal force. Okay, so this is the guy who is sitting in the carcass and moving and this guy is"
+  }
+ },
+ {
+  "at": 116.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Longitudinal force. Okay, so this is the guy who is sitting in the carcass and moving and this guy is here is"
+  }
+ },
+ {
+  "at": 117.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Longitudinal force. Okay, so this is the guy who is sitting in the carcass and moving and this guy is here is ticking"
+  }
+ },
+ {
+  "at": 117.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Longitudinal force. Okay, so this is the guy who is sitting in the carcass and moving and this guy is here is ticking."
+  }
+ },
+ {
+  "at": 117.4,
+  "m": {
+   "event": "transcript.final",
+   "text": "Longitudinal force. Okay. So this is the guy who is sitting in the carcass and moving and this guy is here, he's sticking.",
+   "start_s": 108.8,
+   "end_s": 117.2
+  },
+  "prism": [
+   0.7239944934844971,
+   0.030205201357603073
+  ],
+  "prism_s": 0.14
+ },
+ {
+  "at": 118.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that is"
+  }
+ },
+ {
+  "at": 119.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that is what"
+  }
+ },
+ {
+  "at": 119.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that is what we"
+  }
+ },
+ {
+  "at": 120.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that is what we I mean"
+  }
+ },
+ {
+  "at": 121.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that is what we I mean the difference between"
+  }
+ },
+ {
+  "at": 121.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that is what we I mean the difference between that"
+  }
+ },
+ {
+  "at": 122.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that is what we I mean the difference between that."
+  }
+ },
+ {
+  "at": 122.4,
+  "m": {
+   "event": "transcript.final",
+   "text": "Okay, so that is what we call, I mean, the difference between that.",
+   "start_s": 117.2,
+   "end_s": 122.2
+  },
+  "prism": [
+   0.17238834500312805,
+   0.06625603139400482
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 122.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Is what"
+  }
+ },
+ {
+  "at": 123.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Is what cost the"
+  }
+ },
+ {
+  "at": 123.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Is what cost the."
+  }
+ },
+ {
+  "at": 124.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "Is what caused the.",
+   "start_s": 122.2,
+   "end_s": 123.9
+  },
+  "prism": [
+   0.09696702659130096,
+   0.07139217108488083
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 125.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Force."
+  }
+ },
+ {
+  "at": 125.8,
+  "m": {
+   "event": "transcript.final",
+   "text": "Force.",
+   "start_s": 124.34,
+   "end_s": 125.7
+  },
+  "prism": [
+   0.8285040259361267,
+   0.030565744265913963
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 126.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Clear"
+  }
+ },
+ {
+  "at": 127.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Clear? Okay"
+  }
+ },
+ {
+  "at": 127.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Clear? Okay. Go back and"
+  }
+ },
+ {
+  "at": 128.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Clear? Okay. Go back and look at last"
+  }
+ },
+ {
+  "at": 128.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Clear? Okay. Go back and look at last class. We did"
+  }
+ },
+ {
+  "at": 129.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Clear? Okay. Go back and look at last class. We did exactly that"
+  }
+ },
+ {
+  "at": 130.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Clear? Okay. Go back and look at last class. We did exactly that and that's"
+  }
+ },
+ {
+  "at": 130.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Clear? Okay. Go back and look at last class. We did exactly that and that's what it is"
+  }
+ },
+ {
+  "at": 131.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Clear? Okay. Go back and look at last class. We did exactly that and that's what it is."
+  }
+ },
+ {
+  "at": 131.4,
+  "m": {
+   "event": "transcript.final",
+   "text": "Clear? Okay. Go back and look at last class. We did exactly that and that's what it is.",
+   "start_s": 125.7,
+   "end_s": 131.2
+  },
+  "prism": [
+   0.28942975401878357,
+   0.042832162231206894
+  ],
+  "prism_s": 0.2
+ },
+ {
+  "at": 133.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Ha, so"
+  }
+ },
+ {
+  "at": 133.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Ha, so we'll come back here"
+  }
+ },
+ {
+  "at": 135.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Ha, so we'll come back here and usually"
+  }
+ },
+ {
+  "at": 135.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Ha, so we'll come back here and usually it is it"
+  }
+ },
+ {
+  "at": 136.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Ha, so we'll come back here and usually it is it is the min"
+  }
+ },
+ {
+  "at": 137.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Ha, so we'll come back here and usually it is it is the minus"
+  }
+ },
+ {
+  "at": 137.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Ha, so we'll come back here and usually it is it is the minus sign that becomes"
+  }
+ },
+ {
+  "at": 138.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Ha, so we'll come back here and usually it is it is the minus sign that becomes."
+  }
+ },
+ {
+  "at": 138.5,
+  "m": {
+   "event": "transcript.final",
+   "text": "Ha. So we'll come back here and usually it is it is the minus sign that becomes.",
+   "start_s": 131.636,
+   "end_s": 138.3
+  },
+  "prism": [
+   0.7726318836212158,
+   0.05903497338294983
+  ],
+  "prism_s": 0.21
+ },
+ {
+  "at": 139.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I mean, that's what"
+  }
+ },
+ {
+  "at": 140.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I mean, that's what is used because"
+  }
+ },
+ {
+  "at": 142.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I mean, that's what is used because is that it's in this direction"
+  }
+ },
+ {
+  "at": 143.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I mean, that's what is used because is that it's in this direction. But actually"
+  }
+ },
+ {
+  "at": 144.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I mean, that's what is used because is that it's in this direction. But actually, the"
+  }
+ },
+ {
+  "at": 146.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I mean, that's what is used because is that it's in this direction. But actually, the M is."
+  }
+ },
+ {
+  "at": 146.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "I mean that's what is used because Z is in this direction, but actually the M is.",
+   "start_s": 138.3,
+   "end_s": 145.9
+  },
+  "prism": [
+   0.7244310975074768,
+   0.03700391575694084
+  ],
+  "prism_s": 0.15
+ },
+ {
+  "at": 147.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Is in"
+  }
+ },
+ {
+  "at": 147.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Is in that direction"
+  }
+ },
+ {
+  "at": 149.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Is in that direction. So, this being"
+  }
+ },
+ {
+  "at": 149.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Is in that direction. So, this being positive"
+  }
+ },
+ {
+  "at": 150.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Is in that direction. So, this being positive, that being negative"
+  }
+ },
+ {
+  "at": 151.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Is in that direction. So, this being positive, that being negative. So usually"
+  }
+ },
+ {
+  "at": 152.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Is in that direction. So, this being positive, that being negative. So usually it is plotted"
+  }
+ },
+ {
+  "at": 152.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Is in that direction. So, this being positive, that being negative. So usually it is plotted as"
+  }
+ },
+ {
+  "at": 153.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Is in that direction. So, this being positive, that being negative. So usually it is plotted as like"
+  }
+ },
+ {
+  "at": 154.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Is in that direction. So, this being positive, that being negative. So usually it is plotted as like this"
+  }
+ },
+ {
+  "at": 154.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Is in that direction. So, this being positive, that being negative. So usually it is plotted as like this."
+  }
+ },
+ {
+  "at": 154.6,
+  "m": {
+   "event": "transcript.final",
+   "text": "is in that direction. So, this being positive, that being negative. So, usually it is plotted as like this.",
+   "start_s": 146.196,
+   "end_s": 154.4
+  },
+  "prism": [
+   0.8958121538162231,
+   0.03867612034082413
+  ],
+  "prism_s": 0.13
+ },
+ {
+  "at": 161.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So"
+  }
+ },
+ {
+  "at": 161.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So it should be"
+  }
+ },
+ {
+  "at": 162.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So it should be, should be"
+  }
+ },
+ {
+  "at": 163.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So it should be, should be something like"
+  }
+ },
+ {
+  "at": 163.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So it should be, should be something like this"
+  }
+ },
+ {
+  "at": 164.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So it should be, should be something like this."
+  }
+ },
+ {
+  "at": 164.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "So it should be, should be something like this.",
+   "start_s": 160.308,
+   "end_s": 164.0
+  },
+  "prism": [
+   0.16691556572914124,
+   0.06403616815805435
+  ],
+  "prism_s": 0.18
+ },
+ {
+  "at": 165.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So where should it"
+  }
+ },
+ {
+  "at": 165.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So where should it come to zero"
+  }
+ },
+ {
+  "at": 166.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So where should it come to zero?"
+  }
+ },
+ {
+  "at": 166.5,
+  "m": {
+   "event": "transcript.final",
+   "text": "So where should it come to zero?",
+   "start_s": 164.212,
+   "end_s": 166.4
+  },
+  "prism": [
+   0.20215816795825958,
+   0.03511355444788933
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 167.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And I think it's"
+  }
+ },
+ {
+  "at": 168.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And I think it's better that we plo"
+  }
+ },
+ {
+  "at": 169.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And I think it's better that we plot here"
+  }
+ },
+ {
+  "at": 169.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And I think it's better that we plot here."
+  }
+ },
+ {
+  "at": 169.4,
+  "m": {
+   "event": "transcript.final",
+   "text": "And I think it's better that we plot here.",
+   "start_s": 166.452,
+   "end_s": 169.3
+  },
+  "prism": [
+   0.11695890128612518,
+   0.038793161511421204
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 175.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Eventually it come"
+  }
+ },
+ {
+  "at": 176.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Eventually it come to zero."
+  }
+ },
+ {
+  "at": 176.5,
+  "m": {
+   "event": "transcript.final",
+   "text": "Where should it come to zero?",
+   "start_s": 174.388,
+   "end_s": 176.4
+  },
+  "prism": [
+   0.2831476032733917,
+   0.04575894773006439
+  ],
+  "prism_s": 0.14
+ },
+ {
+  "at": 179.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Full sliding."
+  }
+ },
+ {
+  "at": 179.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Full sliding. So, when you"
+  }
+ },
+ {
+  "at": 180.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Full sliding. So, when you reach this point"
+  }
+ },
+ {
+  "at": 181.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Full sliding. So, when you reach this point, that"
+  }
+ },
+ {
+  "at": 182.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Full sliding. So, when you reach this point, that should be zero"
+  }
+ },
+ {
+  "at": 182.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Full sliding. So, when you reach this point, that should be zero."
+  }
+ },
+ {
+  "at": 182.5,
+  "m": {
+   "event": "transcript.final",
+   "text": "Full sliding. So, when you reach this point, that should be 0.",
+   "start_s": 177.588,
+   "end_s": 182.4
+  },
+  "prism": [
+   0.6007512211799622,
+   0.04439063370227814
+  ],
+  "prism_s": 0.15
+ },
+ {
+  "at": 185.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Right."
+  }
+ },
+ {
+  "at": 185.6,
+  "m": {
+   "event": "transcript.final",
+   "text": "Right.",
+   "start_s": 184.308,
+   "end_s": 185.6
+  },
+  "prism": [
+   0.032483115792274475,
+   0.029011350125074387
+  ],
+  "prism_s": 0.1
+ },
+ {
+  "at": 188.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that"
+  }
+ },
+ {
+  "at": 189.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that's the reason"
+  }
+ },
+ {
+  "at": 189.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that's the reason."
+  }
+ },
+ {
+  "at": 190.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "So that's the region.",
+   "start_s": 188.148,
+   "end_s": 189.9
+  },
+  "prism": [
+   0.545585572719574,
+   0.02934741973876953
+  ],
+  "prism_s": 0.11
+ },
+ {
+  "at": 192.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Where"
+  }
+ },
+ {
+  "at": 192.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Where sticking."
+  }
+ },
+ {
+  "at": 192.5,
+  "m": {
+   "event": "transcript.final",
+   "text": "We're sticking.",
+   "start_s": 190.548,
+   "end_s": 192.5
+  },
+  "prism": [
+   0.08131833374500275,
+   0.10422205179929733
+  ],
+  "prism_s": 0.06
+ },
+ {
+  "at": 193.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Sliding."
+  }
+ },
+ {
+  "at": 193.9,
+  "m": {
+   "event": "transcript.final",
+   "text": "Q sliding.",
+   "start_s": 192.5,
+   "end_s": 193.8
+  },
+  "prism": [
+   0.295304536819458,
+   0.08424463123083115
+  ],
+  "prism_s": 0.08
+ },
+ {
+  "at": 195.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Complete sli"
+  }
+ },
+ {
+  "at": 195.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Complete sliding."
+  }
+ },
+ {
+  "at": 195.4,
+  "m": {
+   "event": "transcript.final",
+   "text": "In complete sliding.",
+   "start_s": 193.8,
+   "end_s": 195.3
+  },
+  "prism": [
+   0.08506845682859421,
+   0.06978996843099594
+  ],
+  "prism_s": 0.08
+ },
+ {
+  "at": 198.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay"
+  }
+ },
+ {
+  "at": 198.8,
+  "m": {
+   "event": "transcript.final",
+   "text": "Okay.",
+   "start_s": 197.428,
+   "end_s": 198.7
+  },
+  "prism": [
+   0.02675054222345352,
+   0.02755950763821602
+  ],
+  "prism_s": 0.06
+ },
+ {
+  "at": 201.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Fine."
+  }
+ },
+ {
+  "at": 201.5,
+  "m": {
+   "event": "transcript.final",
+   "text": "Fine.",
+   "start_s": 200.244,
+   "end_s": 201.4
+  },
+  "prism": [
+   0.02581115812063217,
+   0.04571466147899628
+  ],
+  "prism_s": 0.34
+ },
+ {
+  "at": 203.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "um, we will"
+  }
+ },
+ {
+  "at": 204.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "um, we will we will now"
+  }
+ },
+ {
+  "at": 204.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "um, we will we will now."
+  }
+ },
+ {
+  "at": 204.6,
+  "m": {
+   "event": "transcript.final",
+   "text": "uh, we will we will now.",
+   "start_s": 201.4,
+   "end_s": 204.5
+  },
+  "prism": [
+   0.029333513230085373,
+   0.03161012753844261
+  ],
+  "prism_s": 0.08
+ },
+ {
+  "at": 205.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Look"
+  }
+ },
+ {
+  "at": 205.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Look at a small"
+  }
+ },
+ {
+  "at": 207.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Look at a small, a simple mathemati"
+  }
+ },
+ {
+  "at": 207.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Look at a small, a simple mathematical model"
+  }
+ },
+ {
+  "at": 207.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Look at a small, a simple mathematical model."
+  }
+ },
+ {
+  "at": 208.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "Look at a small, a simple mathematical model.",
+   "start_s": 204.5,
+   "end_s": 207.9
+  },
+  "prism": [
+   0.771556556224823,
+   0.05143260210752487
+  ],
+  "prism_s": 0.06
+ },
+ {
+  "at": 209.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To understand"
+  }
+ },
+ {
+  "at": 209.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "To understand."
+  }
+ },
+ {
+  "at": 209.9,
+  "m": {
+   "event": "transcript.final",
+   "text": "To understand.",
+   "start_s": 208.052,
+   "end_s": 209.8
+  },
+  "prism": [
+   0.09460971504449844,
+   0.05661410838365555
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 212.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The deriv"
+  }
+ },
+ {
+  "at": 212.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The derivation for"
+  }
+ },
+ {
+  "at": 213.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The derivation for."
+  }
+ },
+ {
+  "at": 213.4,
+  "m": {
+   "event": "transcript.final",
+   "text": "The derivation for",
+   "start_s": 210.836,
+   "end_s": 213.3
+  },
+  "prism": [
+   0.5086356401443481,
+   0.16668282449245453
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 214.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "For FY"
+  }
+ },
+ {
+  "at": 215.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "For FY M"
+  }
+ },
+ {
+  "at": 215.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "For FY MZ"
+  }
+ },
+ {
+  "at": 216.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "For FY MZ as well as FX"
+  }
+ },
+ {
+  "at": 217.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "For FY MZ as well as FX. In other words"
+  }
+ },
+ {
+  "at": 217.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "For FY MZ as well as FX. In other words, let us"
+  }
+ },
+ {
+  "at": 218.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "For FY MZ as well as FX. In other words, let us look at a situation"
+  }
+ },
+ {
+  "at": 219.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "For FY MZ as well as FX. In other words, let us look at a situation where"
+  }
+ },
+ {
+  "at": 221.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "For FY MZ as well as FX. In other words, let us look at a situation where, just a second,"
+  }
+ },
+ {
+  "at": 222.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "For FY MZ as well as FX. In other words, let us look at a situation where, just a second, where we are going to"
+  }
+ },
+ {
+  "at": 223.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "For FY MZ as well as FX. In other words, let us look at a situation where, just a second, where we are going to have"
+  }
+ },
+ {
+  "at": 223.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "For FY MZ as well as FX. In other words, let us look at a situation where, just a second, where we are going to have."
+  }
+ },
+ {
+  "at": 223.2,
+  "m": {
+   "event": "transcript.final",
+   "text": "for FY, MZ as well as FX. In other words, let us look at a situation where, just a second, where we are going to have.",
+   "start_s": 213.3,
+   "end_s": 223.0
+  },
+  "prism": [
+   0.7278213500976562,
+   0.04540182277560234
+  ],
+  "prism_s": 0.14
+ },
+ {
+  "at": 223.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Both"
+  }
+ },
+ {
+  "at": 224.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Both a longitud"
+  }
+ },
+ {
+  "at": 224.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Both a longitudinal force"
+  }
+ },
+ {
+  "at": 225.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Both a longitudinal force."
+  }
+ },
+ {
+  "at": 225.3,
+  "m": {
+   "event": "transcript.final",
+   "text": "Both a longitudinal force.",
+   "start_s": 223.0,
+   "end_s": 225.2
+  },
+  "prism": [
+   0.8495245575904846,
+   0.04401736706495285
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 225.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "As well as"
+  }
+ },
+ {
+  "at": 226.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "As well as the lateral force"
+  }
+ },
+ {
+  "at": 227.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "As well as the lateral force. In other words"
+  }
+ },
+ {
+  "at": 228.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "As well as the lateral force. In other words,"
+  }
+ },
+ {
+  "at": 228.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "As well as the lateral force. In other words, you are breaking"
+  }
+ },
+ {
+  "at": 229.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "As well as the lateral force. In other words, you are breaking while"
+  }
+ },
+ {
+  "at": 229.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "As well as the lateral force. In other words, you are breaking while cornering"
+  }
+ },
+ {
+  "at": 230.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "As well as the lateral force. In other words, you are breaking while cornering. A common thing that"
+  }
+ },
+ {
+  "at": 231.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "As well as the lateral force. In other words, you are breaking while cornering. A common thing that would happen"
+  }
+ },
+ {
+  "at": 231.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "As well as the lateral force. In other words, you are breaking while cornering. A common thing that would happen, breaking"
+  }
+ },
+ {
+  "at": 232.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "As well as the lateral force. In other words, you are breaking while cornering. A common thing that would happen, breaking and"
+  }
+ },
+ {
+  "at": 232.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "As well as the lateral force. In other words, you are breaking while cornering. A common thing that would happen, breaking and cornering"
+  }
+ },
+ {
+  "at": 233.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "As well as the lateral force. In other words, you are breaking while cornering. A common thing that would happen, breaking and cornering."
+  }
+ },
+ {
+  "at": 233.3,
+  "m": {
+   "event": "transcript.final",
+   "text": "As well as the lateral force. In other words, you are breaking while cornering. A common thing that would happen, breaking and cornering.",
+   "start_s": 225.2,
+   "end_s": 233.1
+  },
+  "prism": [
+   0.936691164970398,
+   0.029806388542056084
+  ],
+  "prism_s": 0.15
+ },
+ {
+  "at": 233.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Yes"
+  }
+ },
+ {
+  "at": 234.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Yes."
+  }
+ },
+ {
+  "at": 234.5,
+  "m": {
+   "event": "transcript.final",
+   "text": "Yes.",
+   "start_s": 233.1,
+   "end_s": 234.5
+  },
+  "prism": [
+   0.030284414067864418,
+   0.04160258173942566
+  ],
+  "prism_s": 0.1
+ },
+ {
+  "at": 236.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When"
+  }
+ },
+ {
+  "at": 237.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When the IF"
+  }
+ },
+ {
+  "at": 237.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When the IF starts sliding"
+  }
+ },
+ {
+  "at": 238.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When the IF starts sliding, you"
+  }
+ },
+ {
+  "at": 239.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When the IF starts sliding, you lose the contro"
+  }
+ },
+ {
+  "at": 239.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When the IF starts sliding, you lose the control over the"
+  }
+ },
+ {
+  "at": 240.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When the IF starts sliding, you lose the control over the vehicle"
+  }
+ },
+ {
+  "at": 240.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When the IF starts sliding, you lose the control over the vehicle. No, we"
+  }
+ },
+ {
+  "at": 241.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When the IF starts sliding, you lose the control over the vehicle. No, we are not"
+  }
+ },
+ {
+  "at": 242.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When the IF starts sliding, you lose the control over the vehicle. No, we are not right now we"
+  }
+ },
+ {
+  "at": 242.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When the IF starts sliding, you lose the control over the vehicle. No, we are not right now we are"
+  }
+ },
+ {
+  "at": 244.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When the IF starts sliding, you lose the control over the vehicle. No, we are not right now we are when I say"
+  }
+ },
+ {
+  "at": 244.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When the IF starts sliding, you lose the control over the vehicle. No, we are not right now we are when I say sliding"
+  }
+ },
+ {
+  "at": 245.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When the IF starts sliding, you lose the control over the vehicle. No, we are not right now we are when I say sliding a part of it"
+  }
+ },
+ {
+  "at": 246.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When the IF starts sliding, you lose the control over the vehicle. No, we are not right now we are when I say sliding a part of it is sliding"
+  }
+ },
+ {
+  "at": 246.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When the IF starts sliding, you lose the control over the vehicle. No, we are not right now we are when I say sliding a part of it is sliding."
+  }
+ },
+ {
+  "at": 246.6,
+  "m": {
+   "event": "transcript.final",
+   "text": "When the tire starts sliding, you lose the control over the vehicle. No. We are not right now we are when I say sliding, a part of it is sliding.",
+   "start_s": 234.932,
+   "end_s": 246.4
+  },
+  "prism": [
+   0.8089006543159485,
+   0.03301941230893135
+  ],
+  "prism_s": 0.16
+ },
+ {
+  "at": 247.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay"
+  }
+ },
+ {
+  "at": 248.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay. Yes"
+  }
+ },
+ {
+  "at": 249.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay. Yes, that is in"
+  }
+ },
+ {
+  "at": 249.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay. Yes, that is in other words in"
+  }
+ },
+ {
+  "at": 250.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay. Yes, that is in other words in this region itself"
+  }
+ },
+ {
+  "at": 251.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay. Yes, that is in other words in this region itself there is some"
+  }
+ },
+ {
+  "at": 252.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay. Yes, that is in other words in this region itself there is some parts which"
+  }
+ },
+ {
+  "at": 253.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay. Yes, that is in other words in this region itself there is some parts which are sliding"
+  }
+ },
+ {
+  "at": 253.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay. Yes, that is in other words in this region itself there is some parts which are sliding. Okay"
+  }
+ },
+ {
+  "at": 254.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay. Yes, that is in other words in this region itself there is some parts which are sliding. Okay, here is where"
+  }
+ },
+ {
+  "at": 254.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay. Yes, that is in other words in this region itself there is some parts which are sliding. Okay, here is where it's"
+  }
+ },
+ {
+  "at": 255.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay. Yes, that is in other words in this region itself there is some parts which are sliding. Okay, here is where it's full"
+  }
+ },
+ {
+  "at": 256.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay. Yes, that is in other words in this region itself there is some parts which are sliding. Okay, here is where it's full sliding"
+  }
+ },
+ {
+  "at": 256.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay. Yes, that is in other words in this region itself there is some parts which are sliding. Okay, here is where it's full sliding."
+  }
+ },
+ {
+  "at": 256.5,
+  "m": {
+   "event": "transcript.final",
+   "text": "Okay. Yes, that is in other words, in this region itself, there is some parts which are sliding. Okay, here is where it's full sliding.",
+   "start_s": 246.4,
+   "end_s": 256.2
+  },
+  "prism": [
+   0.3924696445465088,
+   0.036288827657699585
+  ],
+  "prism_s": 0.18
+ },
+ {
+  "at": 257.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay now"
+  }
+ },
+ {
+  "at": 258.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay now, what is"
+  }
+ },
+ {
+  "at": 259.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay now, what is loss of control"
+  }
+ },
+ {
+  "at": 259.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay now, what is loss of control?"
+  }
+ },
+ {
+  "at": 260.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "Okay? Now, what is loss of control?",
+   "start_s": 256.2,
+   "end_s": 259.9
+  },
+  "prism": [
+   0.30179914832115173,
+   0.05665242671966553
+  ],
+  "prism_s": 0.09
+ },
+ {
+  "at": 263.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That's"
+  }
+ },
+ {
+  "at": 263.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That's the question."
+  }
+ },
+ {
+  "at": 263.4,
+  "m": {
+   "event": "transcript.final",
+   "text": "That's the question.",
+   "start_s": 261.78,
+   "end_s": 263.4
+  },
+  "prism": [
+   0.06718431413173676,
+   0.38757988810539246
+  ],
+  "prism_s": 0.09
+ },
+ {
+  "at": 264.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay."
+  }
+ },
+ {
+  "at": 264.3,
+  "m": {
+   "event": "transcript.final",
+   "text": "Okay.",
+   "start_s": 263.4,
+   "end_s": 264.2
+  },
+  "prism": [
+   0.02675054222345352,
+   0.02755950763821602
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 266.6,
+  "m": {
+   "event": "transcript.final",
+   "text": "",
+   "start_s": 265.236,
+   "end_s": 266.5
+  }
+ },
+ {
+  "at": 267.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "We will"
+  }
+ },
+ {
+  "at": 268.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "We will will get"
+  }
+ },
+ {
+  "at": 269.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "We will will get back to this question"
+  }
+ },
+ {
+  "at": 269.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "We will will get back to this question in"
+  }
+ },
+ {
+  "at": 270.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "We will will get back to this question in a"
+  }
+ },
+ {
+  "at": 271.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "We will will get back to this question in a you know what do you"
+  }
+ },
+ {
+  "at": 271.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "We will will get back to this question in a you know what do you mean by loss of"
+  }
+ },
+ {
+  "at": 272.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "We will will get back to this question in a you know what do you mean by loss of control in other words"
+  }
+ },
+ {
+  "at": 272.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "We will will get back to this question in a you know what do you mean by loss of control in other words what happ"
+  }
+ },
+ {
+  "at": 273.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "We will will get back to this question in a you know what do you mean by loss of control in other words what happens in"
+  }
+ },
+ {
+  "at": 274.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "We will will get back to this question in a you know what do you mean by loss of control in other words what happens in the"
+  }
+ },
+ {
+  "at": 274.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "We will will get back to this question in a you know what do you mean by loss of control in other words what happens in the in"
+  }
+ },
+ {
+  "at": 275.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "We will will get back to this question in a you know what do you mean by loss of control in other words what happens in the in what we are going to"
+  }
+ },
+ {
+  "at": 276.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "We will will get back to this question in a you know what do you mean by loss of control in other words what happens in the in what we are going to call"
+  }
+ },
+ {
+  "at": 276.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "We will will get back to this question in a you know what do you mean by loss of control in other words what happens in the in what we are going to call as the unstable"
+  }
+ },
+ {
+  "at": 277.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "We will will get back to this question in a you know what do you mean by loss of control in other words what happens in the in what we are going to call as the unstable region"
+  }
+ },
+ {
+  "at": 277.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "We will will get back to this question in a you know what do you mean by loss of control in other words what happens in the in what we are going to call as the unstable region."
+  }
+ },
+ {
+  "at": 277.8,
+  "m": {
+   "event": "transcript.final",
+   "text": "We will, we'll get back to this question in a, you know, what do you mean by loss of control? In other words, what happens in the, in what we are going to call as the unstable region.",
+   "start_s": 266.5,
+   "end_s": 277.5
+  },
+  "prism": [
+   0.5852789282798767,
+   0.07914801687002182
+  ],
+  "prism_s": 0.14
+ },
+ {
+  "at": 278.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, in"
+  }
+ },
+ {
+  "at": 278.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, in order to ex"
+  }
+ },
+ {
+  "at": 279.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, in order to explain that,"
+  }
+ },
+ {
+  "at": 280.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, in order to explain that, it's we have"
+  }
+ },
+ {
+  "at": 280.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, in order to explain that, it's we have to start with"
+  }
+ },
+ {
+  "at": 281.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, in order to explain that, it's we have to start with effects"
+  }
+ },
+ {
+  "at": 281.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, in order to explain that, it's we have to start with effects."
+  }
+ },
+ {
+  "at": 282.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "Okay, in order to explain that, it's we have to start with FX.",
+   "start_s": 277.5,
+   "end_s": 281.9
+  },
+  "prism": [
+   0.37337765097618103,
+   0.03479418158531189
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 283.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I'll just make"
+  }
+ },
+ {
+  "at": 283.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I'll just make a passing"
+  }
+ },
+ {
+  "at": 284.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I'll just make a passing remark now"
+  }
+ },
+ {
+  "at": 285.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I'll just make a passing remark now, but we'll come back"
+  }
+ },
+ {
+  "at": 285.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I'll just make a passing remark now, but we'll come back to this"
+  }
+ },
+ {
+  "at": 286.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I'll just make a passing remark now, but we'll come back to this la"
+  }
+ },
+ {
+  "at": 287.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I'll just make a passing remark now, but we'll come back to this later in the course"
+  }
+ },
+ {
+  "at": 287.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I'll just make a passing remark now, but we'll come back to this later in the course, maybe, I mean"
+  }
+ },
+ {
+  "at": 288.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I'll just make a passing remark now, but we'll come back to this later in the course, maybe, I mean,"
+  }
+ },
+ {
+  "at": 288.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I'll just make a passing remark now, but we'll come back to this later in the course, maybe, I mean, after a couple of days"
+  }
+ },
+ {
+  "at": 289.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I'll just make a passing remark now, but we'll come back to this later in the course, maybe, I mean, after a couple of days."
+  }
+ },
+ {
+  "at": 289.7,
+  "m": {
+   "event": "transcript.final",
+   "text": "I'll just make a passing remark now, but we'll come back to this later in the course, maybe I mean, after a couple of days.",
+   "start_s": 281.9,
+   "end_s": 289.5
+  },
+  "prism": [
+   0.1839449554681778,
+   0.08139701932668686
+  ],
+  "prism_s": 0.27
+ },
+ {
+  "at": 290.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay,"
+  }
+ },
+ {
+  "at": 290.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, we'll come"
+  }
+ },
+ {
+  "at": 291.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, we'll come come back to this"
+  }
+ },
+ {
+  "at": 292.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, we'll come come back to this. And"
+  }
+ },
+ {
+  "at": 292.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, we'll come come back to this. And let's just go back"
+  }
+ },
+ {
+  "at": 293.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, we'll come come back to this. And let's just go back to"
+  }
+ },
+ {
+  "at": 294.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, we'll come come back to this. And let's just go back to FX. I thought I"
+  }
+ },
+ {
+  "at": 294.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, we'll come come back to this. And let's just go back to FX. I thought I'll do that later"
+  }
+ },
+ {
+  "at": 295.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, we'll come come back to this. And let's just go back to FX. I thought I'll do that later because I don't want"
+  }
+ },
+ {
+  "at": 296.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, we'll come come back to this. And let's just go back to FX. I thought I'll do that later because I don't want you to live"
+  }
+ },
+ {
+  "at": 297.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, we'll come come back to this. And let's just go back to FX. I thought I'll do that later because I don't want you to live with this doubt"
+  }
+ },
+ {
+  "at": 297.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, we'll come come back to this. And let's just go back to FX. I thought I'll do that later because I don't want you to live with this doubt. So let"
+  }
+ },
+ {
+  "at": 298.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, we'll come come back to this. And let's just go back to FX. I thought I'll do that later because I don't want you to live with this doubt. So let us"
+  }
+ },
+ {
+  "at": 298.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, we'll come come back to this. And let's just go back to FX. I thought I'll do that later because I don't want you to live with this doubt. So let us."
+  }
+ },
+ {
+  "at": 298.9,
+  "m": {
+   "event": "transcript.final",
+   "text": "Okay, we'll come come back to this. And let's just go back to FX. I thought I'll do that later because I don't want you to live with this doubt. So let us.",
+   "start_s": 289.5,
+   "end_s": 298.6
+  },
+  "prism": [
+   0.09961450099945068,
+   0.049011170864105225
+  ],
+  "prism_s": 0.19
+ },
+ {
+  "at": 299.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Do that now"
+  }
+ },
+ {
+  "at": 301.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Do that now. So if I now"
+  }
+ },
+ {
+  "at": 301.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Do that now. So if I now plot"
+  }
+ },
+ {
+  "at": 302.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Do that now. So if I now plot actually"
+  }
+ },
+ {
+  "at": 303.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Do that now. So if I now plot actually sigma"
+  }
+ },
+ {
+  "at": 303.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Do that now. So if I now plot actually sigma."
+  }
+ },
+ {
+  "at": 303.8,
+  "m": {
+   "event": "transcript.final",
+   "text": "Do that now. So if I now plot actually sigma.",
+   "start_s": 298.708,
+   "end_s": 303.7
+  },
+  "prism": [
+   0.41731324791908264,
+   0.03474527597427368
+  ],
+  "prism_s": 0.08
+ },
+ {
+  "at": 305.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Effects which we"
+  }
+ },
+ {
+  "at": 305.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Effects which we had done"
+  }
+ },
+ {
+  "at": 305.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Effects which we had done."
+  }
+ },
+ {
+  "at": 306.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "FX which we had done.",
+   "start_s": 303.7,
+   "end_s": 305.8
+  },
+  "prism": [
+   0.15049202740192413,
+   0.056036245077848434
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 306.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay,"
+  }
+ },
+ {
+  "at": 307.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, using that"
+  }
+ },
+ {
+  "at": 307.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, using that."
+  }
+ },
+ {
+  "at": 307.8,
+  "m": {
+   "event": "transcript.final",
+   "text": "Okay, using that.",
+   "start_s": 305.8,
+   "end_s": 307.7
+  },
+  "prism": [
+   0.06256241351366043,
+   0.04752903804183006
+  ],
+  "prism_s": 0.49
+ },
+ {
+  "at": 309.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Brush model"
+  }
+ },
+ {
+  "at": 310.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Brush model. Remember that"
+  }
+ },
+ {
+  "at": 310.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Brush model. Remember that we got a graph"
+  }
+ },
+ {
+  "at": 312.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Brush model. Remember that we got a graph, nice straight"
+  }
+ },
+ {
+  "at": 312.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Brush model. Remember that we got a graph, nice straight line like that"
+  }
+ },
+ {
+  "at": 313.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Brush model. Remember that we got a graph, nice straight line like that."
+  }
+ },
+ {
+  "at": 313.4,
+  "m": {
+   "event": "transcript.final",
+   "text": "Brush model. Remember that we got a graph, nice straight line like that.",
+   "start_s": 307.764,
+   "end_s": 313.3
+  },
+  "prism": [
+   0.8363176584243774,
+   0.11627628654241562
+  ],
+  "prism_s": 0.23
+ },
+ {
+  "at": 316.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In practice"
+  }
+ },
+ {
+  "at": 317.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In practice, in actuality"
+  }
+ },
+ {
+  "at": 317.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In practice, in actuality,"
+  }
+ },
+ {
+  "at": 318.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In practice, in actuality, in reality"
+  }
+ },
+ {
+  "at": 318.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In practice, in actuality, in reality."
+  }
+ },
+ {
+  "at": 318.7,
+  "m": {
+   "event": "transcript.final",
+   "text": "In practice, in actuality, in reality.",
+   "start_s": 314.932,
+   "end_s": 318.6
+  },
+  "prism": [
+   0.23572704195976257,
+   0.0695703774690628
+  ],
+  "prism_s": 0.18
+ },
+ {
+  "at": 319.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "This"
+  }
+ },
+ {
+  "at": 319.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "This is not"
+  }
+ },
+ {
+  "at": 320.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "This is not a straight line"
+  }
+ },
+ {
+  "at": 320.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "This is not a straight line."
+  }
+ },
+ {
+  "at": 321.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "This is not a straight line.",
+   "start_s": 318.6,
+   "end_s": 320.9
+  },
+  "prism": [
+   0.6257856488227844,
+   0.03431568294763565
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 322.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Like that"
+  }
+ },
+ {
+  "at": 322.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Like that. You know, it's not"
+  }
+ },
+ {
+  "at": 323.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Like that. You know, it's not a flat line"
+  }
+ },
+ {
+  "at": 324.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Like that. You know, it's not a flat line rather."
+  }
+ },
+ {
+  "at": 324.3,
+  "m": {
+   "event": "transcript.final",
+   "text": "Like that, you know, it's not a flat line rather.",
+   "start_s": 321.14,
+   "end_s": 324.1
+  },
+  "prism": [
+   0.24385973811149597,
+   0.036840058863162994
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 325.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Maybe a straight line but"
+  }
+ },
+ {
+  "at": 326.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Maybe a straight line but not a flat li"
+  }
+ },
+ {
+  "at": 326.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Maybe a straight line but not a flat line."
+  }
+ },
+ {
+  "at": 326.4,
+  "m": {
+   "event": "transcript.final",
+   "text": "Maybe a straight line but it's not a flat line.",
+   "start_s": 324.1,
+   "end_s": 326.3
+  },
+  "prism": [
+   0.5775428414344788,
+   0.04304567724466324
+  ],
+  "prism_s": 0.08
+ },
+ {
+  "at": 329.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because"
+  }
+ },
+ {
+  "at": 330.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because of the temper"
+  }
+ },
+ {
+  "at": 330.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because of the temperatures"
+  }
+ },
+ {
+  "at": 331.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because of the temperatures, because of"
+  }
+ },
+ {
+  "at": 332.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because of the temperatures, because of the fact that"
+  }
+ },
+ {
+  "at": 332.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because of the temperatures, because of the fact that mu is"
+  }
+ },
+ {
+  "at": 333.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because of the temperatures, because of the fact that mu is not a constant"
+  }
+ },
+ {
+  "at": 334.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because of the temperatures, because of the fact that mu is not a constant as it"
+  }
+ },
+ {
+  "at": 334.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because of the temperatures, because of the fact that mu is not a constant as it slides"
+  }
+ },
+ {
+  "at": 334.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because of the temperatures, because of the fact that mu is not a constant as it slides."
+  }
+ },
+ {
+  "at": 335.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "Because of the temperatures, because of the fact that mu is not a constant as it slides.",
+   "start_s": 328.852,
+   "end_s": 334.8
+  },
+  "prism": [
+   0.9370132088661194,
+   0.04288005083799362
+  ],
+  "prism_s": 0.42
+ },
+ {
+  "at": 336.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And and when it slides"
+  }
+ },
+ {
+  "at": 336.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And and when it slides, the temperatures are very"
+  }
+ },
+ {
+  "at": 337.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And and when it slides, the temperatures are very high"
+  }
+ },
+ {
+  "at": 337.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And and when it slides, the temperatures are very high."
+  }
+ },
+ {
+  "at": 337.7,
+  "m": {
+   "event": "transcript.final",
+   "text": "And and when it slides, the temperatures are very high.",
+   "start_s": 334.8,
+   "end_s": 337.6
+  },
+  "prism": [
+   0.7378767132759094,
+   0.0299051683396101
+  ],
+  "prism_s": 0.07
+ },
+ {
+  "at": 338.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Flash temperature"
+  }
+ },
+ {
+  "at": 339.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Flash temperature as it's called"
+  }
+ }
+]

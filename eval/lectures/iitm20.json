@@ -1,0 +1,4029 @@
+[
+ {
+  "at": 1.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Here,"
+  }
+ },
+ {
+  "at": 1.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Here, that."
+  }
+ },
+ {
+  "at": 1.9,
+  "m": {
+   "event": "transcript.final",
+   "text": "Here that.",
+   "start_s": 0.0,
+   "end_s": 1.7
+  },
+  "prism": [
+   0.0573137030005455,
+   0.0572502538561821
+  ],
+  "prism_s": 0.33
+ },
+ {
+  "at": 3.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The guy who"
+  }
+ },
+ {
+  "at": 3.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The guy who is going to"
+  }
+ },
+ {
+  "at": 4.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The guy who is going to drive the vehicle"
+  }
+ },
+ {
+  "at": 5.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The guy who is going to drive the vehicle, he keeps on"
+  }
+ },
+ {
+  "at": 6.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The guy who is going to drive the vehicle, he keeps on steering"
+  }
+ },
+ {
+  "at": 7.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The guy who is going to drive the vehicle, he keeps on steering, right"
+  }
+ },
+ {
+  "at": 7.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The guy who is going to drive the vehicle, he keeps on steering, right?"
+  }
+ },
+ {
+  "at": 7.6,
+  "m": {
+   "event": "transcript.final",
+   "text": "The guy who is going to drive the vehicle, he keeps on steering, right?",
+   "start_s": 1.972,
+   "end_s": 7.4
+  },
+  "prism": [
+   0.4166390001773834,
+   0.028277533128857613
+  ],
+  "prism_s": 0.14
+ },
+ {
+  "at": 8.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that's a problem"
+  }
+ },
+ {
+  "at": 9.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So that's a problem."
+  }
+ },
+ {
+  "at": 9.3,
+  "m": {
+   "event": "transcript.final",
+   "text": "So that's a problem.",
+   "start_s": 7.444,
+   "end_s": 9.1
+  },
+  "prism": [
+   0.06725895404815674,
+   0.08757785707712173
+  ],
+  "prism_s": 0.11
+ },
+ {
+  "at": 11.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It's a country"
+  }
+ },
+ {
+  "at": 11.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It's a country university."
+  }
+ },
+ {
+  "at": 11.9,
+  "m": {
+   "event": "transcript.final",
+   "text": "It's a it can't be an oversteer.",
+   "start_s": 9.716,
+   "end_s": 11.8
+  },
+  "prism": [
+   0.17354904115200043,
+   0.06376279890537262
+  ],
+  "prism_s": 0.13
+ },
+ {
+  "at": 14.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It"
+  }
+ },
+ {
+  "at": 14.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It is."
+  }
+ },
+ {
+  "at": 14.2,
+  "m": {
+   "event": "transcript.final",
+   "text": "It is.",
+   "start_s": 12.596,
+   "end_s": 14.1
+  },
+  "prism": [
+   0.057186875492334366,
+   0.05521943047642708
+  ],
+  "prism_s": 0.12
+ },
+ {
+  "at": 15.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Just abo"
+  }
+ },
+ {
+  "at": 16.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Just above the neutral"
+  }
+ },
+ {
+  "at": 16.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Just above the neutral steer"
+  }
+ },
+ {
+  "at": 16.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Just above the neutral steer."
+  }
+ },
+ {
+  "at": 17.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "Just above the neutral tier.",
+   "start_s": 14.1,
+   "end_s": 16.8
+  },
+  "prism": [
+   0.06675384193658829,
+   0.07102733850479126
+  ],
+  "prism_s": 0.1
+ },
+ {
+  "at": 18.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay,"
+  }
+ },
+ {
+  "at": 18.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, why is that"
+  }
+ },
+ {
+  "at": 19.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, why is that people do not look at"
+  }
+ },
+ {
+  "at": 20.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, why is that people do not look at neutral"
+  }
+ },
+ {
+  "at": 20.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, why is that people do not look at neutral steer"
+  }
+ },
+ {
+  "at": 21.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "Okay, why is that people do not look at neutral steer?",
+   "start_s": 17.236,
+   "end_s": 20.8
+  },
+  "prism": [
+   0.3162224292755127,
+   0.0362805612385273
+  ],
+  "prism_s": 0.12
+ },
+ {
+  "at": 21.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Basically"
+  }
+ },
+ {
+  "at": 22.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Basically because"
+  }
+ },
+ {
+  "at": 23.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Basically because look at that"
+  }
+ },
+ {
+  "at": 24.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Basically because look at that quanti"
+  }
+ },
+ {
+  "at": 24.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Basically because look at that quantity, it is"
+  }
+ },
+ {
+  "at": 25.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Basically because look at that quantity, it is B"
+  }
+ },
+ {
+  "at": 26.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Basically because look at that quantity, it is B C alpha"
+  }
+ },
+ {
+  "at": 26.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Basically because look at that quantity, it is B C alpha and alpha"
+  }
+ },
+ {
+  "at": 27.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Basically because look at that quantity, it is B C alpha and alpha f."
+  }
+ },
+ {
+  "at": 28.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Basically because look at that quantity, it is B C alpha and alpha f. Alpha F and"
+  }
+ },
+ {
+  "at": 28.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Basically because look at that quantity, it is B C alpha and alpha f. Alpha F and alpha R"
+  }
+ },
+ {
+  "at": 29.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Basically because look at that quantity, it is B C alpha and alpha f. Alpha F and alpha R, what are they"
+  }
+ },
+ {
+  "at": 29.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Basically because look at that quantity, it is B C alpha and alpha f. Alpha F and alpha R, what are they? They are the"
+  }
+ },
+ {
+  "at": 30.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Basically because look at that quantity, it is B C alpha and alpha f. Alpha F and alpha R, what are they? They are the."
+  }
+ },
+ {
+  "at": 30.8,
+  "m": {
+   "event": "transcript.final",
+   "text": "Basically because, look at that quantity, it is B C alpha R and alpha F. Alpha F and alpha R, what are they? They are the",
+   "start_s": 20.8,
+   "end_s": 30.5
+  },
+  "prism": [
+   0.8577378988265991,
+   0.033287931233644485
+  ],
+  "prism_s": 0.16
+ },
+ {
+  "at": 31.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Later"
+  }
+ },
+ {
+  "at": 31.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Lateral slip"
+  }
+ },
+ {
+  "at": 32.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Lateral slip stiffness"
+  }
+ },
+ {
+  "at": 33.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Lateral slip stiffness as as it is called"
+  }
+ },
+ {
+  "at": 34.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Lateral slip stiffness as as it is called okay la"
+  }
+ },
+ {
+  "at": 35.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Lateral slip stiffness as as it is called okay lateral slip"
+  }
+ },
+ {
+  "at": 35.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Lateral slip stiffness as as it is called okay lateral slip because"
+  }
+ },
+ {
+  "at": 36.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Lateral slip stiffness as as it is called okay lateral slip because lateral sli"
+  }
+ },
+ {
+  "at": 37.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Lateral slip stiffness as as it is called okay lateral slip because lateral slip angle"
+  }
+ },
+ {
+  "at": 37.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Lateral slip stiffness as as it is called okay lateral slip because lateral slip angle lateral"
+  }
+ },
+ {
+  "at": 38.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Lateral slip stiffness as as it is called okay lateral slip because lateral slip angle lateral force versus"
+  }
+ },
+ {
+  "at": 39.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Lateral slip stiffness as as it is called okay lateral slip because lateral slip angle lateral force versus slip angle"
+  }
+ },
+ {
+  "at": 39.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Lateral slip stiffness as as it is called okay lateral slip because lateral slip angle lateral force versus slip angle slope of that"
+  }
+ },
+ {
+  "at": 40.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Lateral slip stiffness as as it is called okay lateral slip because lateral slip angle lateral force versus slip angle slope of that curve"
+  }
+ },
+ {
+  "at": 40.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Lateral slip stiffness as as it is called okay lateral slip because lateral slip angle lateral force versus slip angle slope of that curve so lateral"
+  }
+ },
+ {
+  "at": 41.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Lateral slip stiffness as as it is called okay lateral slip because lateral slip angle lateral force versus slip angle slope of that curve so lateral slip stiffness"
+  }
+ },
+ {
+  "at": 42.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Lateral slip stiffness as as it is called okay lateral slip because lateral slip angle lateral force versus slip angle slope of that curve so lateral slip stiffness."
+  }
+ },
+ {
+  "at": 42.3,
+  "m": {
+   "event": "transcript.final",
+   "text": "Lateral slip stiffness, as it is called. Okay, lateral slip because lateral slip angle, lateral force is a slip angle, slope of that curve, so lateral slip stiffness.",
+   "start_s": 30.5,
+   "end_s": 42.1
+  },
+  "prism": [
+   0.9551095962524414,
+   0.029321566224098206
+  ],
+  "prism_s": 0.11
+ },
+ {
+  "at": 42.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Depends up"
+  }
+ },
+ {
+  "at": 43.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Depends upon"
+  }
+ },
+ {
+  "at": 44.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Depends upon so many"
+  }
+ },
+ {
+  "at": 44.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Depends upon so many factors, you know"
+  }
+ },
+ {
+  "at": 45.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Depends upon so many factors, you know, it's a it's"
+  }
+ },
+ {
+  "at": 46.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Depends upon so many factors, you know, it's a it's a tire, so"
+  }
+ },
+ {
+  "at": 47.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Depends upon so many factors, you know, it's a it's a tire, so many factors"
+  }
+ },
+ {
+  "at": 48.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Depends upon so many factors, you know, it's a it's a tire, so many factors. And it depends upon"
+  }
+ },
+ {
+  "at": 49.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Depends upon so many factors, you know, it's a it's a tire, so many factors. And it depends upon the inflation"
+  }
+ },
+ {
+  "at": 49.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Depends upon so many factors, you know, it's a it's a tire, so many factors. And it depends upon the inflation pressure"
+  }
+ },
+ {
+  "at": 50.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Depends upon so many factors, you know, it's a it's a tire, so many factors. And it depends upon the inflation pressure. If you are not mai"
+  }
+ },
+ {
+  "at": 51.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Depends upon so many factors, you know, it's a it's a tire, so many factors. And it depends upon the inflation pressure. If you are not maintaining an inflation"
+  }
+ },
+ {
+  "at": 51.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Depends upon so many factors, you know, it's a it's a tire, so many factors. And it depends upon the inflation pressure. If you are not maintaining an inflation pressure"
+  }
+ },
+ {
+  "at": 52.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Depends upon so many factors, you know, it's a it's a tire, so many factors. And it depends upon the inflation pressure. If you are not maintaining an inflation pressure,"
+  }
+ },
+ {
+  "at": 53.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Depends upon so many factors, you know, it's a it's a tire, so many factors. And it depends upon the inflation pressure. If you are not maintaining an inflation pressure, definitely"
+  }
+ },
+ {
+  "at": 53.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Depends upon so many factors, you know, it's a it's a tire, so many factors. And it depends upon the inflation pressure. If you are not maintaining an inflation pressure, definitely you are handling characteristics"
+  }
+ },
+ {
+  "at": 54.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Depends upon so many factors, you know, it's a it's a tire, so many factors. And it depends upon the inflation pressure. If you are not maintaining an inflation pressure, definitely you are handling characteristics will be affected"
+  }
+ },
+ {
+  "at": 55.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Depends upon so many factors, you know, it's a it's a tire, so many factors. And it depends upon the inflation pressure. If you are not maintaining an inflation pressure, definitely you are handling characteristics will be affected."
+  }
+ },
+ {
+  "at": 55.3,
+  "m": {
+   "event": "transcript.final",
+   "text": "Depends upon so many factors, you know, it's a tire, so many factors. And it depends upon the inflation pressure. If you are not maintaining an inflation pressure, definitely your handling characteristics will be affected.",
+   "start_s": 42.1,
+   "end_s": 54.9
+  },
+  "prism": [
+   0.8702871203422546,
+   0.03997184708714485
+  ],
+  "prism_s": 0.13
+ },
+ {
+  "at": 56.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay."
+  }
+ },
+ {
+  "at": 56.3,
+  "m": {
+   "event": "transcript.final",
+   "text": "Okay.",
+   "start_s": 54.9,
+   "end_s": 56.2
+  },
+  "prism": [
+   0.026750940829515457,
+   0.027559302747249603
+  ],
+  "prism_s": 0.14
+ },
+ {
+  "at": 57.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Depending upon"
+  }
+ },
+ {
+  "at": 58.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Depending upon what"
+  }
+ },
+ {
+  "at": 58.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Depending upon what is the inflation"
+  }
+ },
+ {
+  "at": 59.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Depending upon what is the inflation pressure"
+  }
+ },
+ {
+  "at": 60.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Depending upon what is the inflation pressure, how"
+  }
+ },
+ {
+  "at": 61.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Depending upon what is the inflation pressure, how that var"
+  }
+ },
+ {
+  "at": 62.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Depending upon what is the inflation pressure, how that varies and so on,"
+  }
+ },
+ {
+  "at": 62.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Depending upon what is the inflation pressure, how that varies and so on, that'll"
+  }
+ },
+ {
+  "at": 63.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Depending upon what is the inflation pressure, how that varies and so on, that'll get an affect"
+  }
+ },
+ {
+  "at": 63.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Depending upon what is the inflation pressure, how that varies and so on, that'll get an affected."
+  }
+ },
+ {
+  "at": 64.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "Depending upon what is the inflation pressure, how that varies and so on, that will get an effect.",
+   "start_s": 56.244,
+   "end_s": 63.8
+  },
+  "prism": [
+   0.8824270963668823,
+   0.04628314450383186
+  ],
+  "prism_s": 0.66
+ },
+ {
+  "at": 65.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And here and we are"
+  }
+ },
+ {
+  "at": 65.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And here and we are not strictly"
+  }
+ },
+ {
+  "at": 66.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And here and we are not strictly a constant"
+  }
+ },
+ {
+  "at": 67.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And here and we are not strictly a constant. Is for a car"
+  }
+ },
+ {
+  "at": 67.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And here and we are not strictly a constant. Is for a car it may be a constant"
+  }
+ },
+ {
+  "at": 69.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And here and we are not strictly a constant. Is for a car it may be a constant for"
+  }
+ },
+ {
+  "at": 69.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And here and we are not strictly a constant. Is for a car it may be a constant for even that"
+  }
+ },
+ {
+  "at": 70.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And here and we are not strictly a constant. Is for a car it may be a constant for even that we can't say"
+  }
+ },
+ {
+  "at": 70.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And here and we are not strictly a constant. Is for a car it may be a constant for even that we can't say because there's"
+  }
+ },
+ {
+  "at": 71.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And here and we are not strictly a constant. Is for a car it may be a constant for even that we can't say because there's a small difference can be"
+  }
+ },
+ {
+  "at": 72.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And here and we are not strictly a constant. Is for a car it may be a constant for even that we can't say because there's a small difference can be there"
+  }
+ },
+ {
+  "at": 72.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And here and we are not strictly a constant. Is for a car it may be a constant for even that we can't say because there's a small difference can be there. How many people"
+  }
+ },
+ {
+  "at": 73.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And here and we are not strictly a constant. Is for a car it may be a constant for even that we can't say because there's a small difference can be there. How many people sitting, how"
+  }
+ },
+ {
+  "at": 74.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And here and we are not strictly a constant. Is for a car it may be a constant for even that we can't say because there's a small difference can be there. How many people sitting, how they are sitting and all"
+  }
+ },
+ {
+  "at": 74.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And here and we are not strictly a constant. Is for a car it may be a constant for even that we can't say because there's a small difference can be there. How many people sitting, how they are sitting and all those things"
+  }
+ },
+ {
+  "at": 75.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And here and we are not strictly a constant. Is for a car it may be a constant for even that we can't say because there's a small difference can be there. How many people sitting, how they are sitting and all those things. Okay"
+  }
+ },
+ {
+  "at": 76.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And here and we are not strictly a constant. Is for a car it may be a constant for even that we can't say because there's a small difference can be there. How many people sitting, how they are sitting and all those things. Okay. But"
+  }
+ },
+ {
+  "at": 76.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And here and we are not strictly a constant. Is for a car it may be a constant for even that we can't say because there's a small difference can be there. How many people sitting, how they are sitting and all those things. Okay. But for a"
+  }
+ },
+ {
+  "at": 77.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And here and we are not strictly a constant. Is for a car it may be a constant for even that we can't say because there's a small difference can be there. How many people sitting, how they are sitting and all those things. Okay. But for a truck definitely"
+  }
+ },
+ {
+  "at": 78.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And here and we are not strictly a constant. Is for a car it may be a constant for even that we can't say because there's a small difference can be there. How many people sitting, how they are sitting and all those things. Okay. But for a truck definitely."
+  }
+ },
+ {
+  "at": 78.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "For"
+  }
+ },
+ {
+  "at": 78.3,
+  "m": {
+   "event": "transcript.final",
+   "text": "And A and B are not strictly a constant. It's for a car it may be a constant, for even that we can't say because there's a small difference can be there, how many people sitting, how they are sitting and all those things. Okay. But for a truck definitely, for a",
+   "start_s": 63.8,
+   "end_s": 77.8
+  },
+  "prism": [
+   0.8628399968147278,
+   0.036065369844436646
+  ],
+  "prism_s": 0.21
+ },
+ {
+  "at": 78.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "For a bus"
+  }
+ },
+ {
+  "at": 79.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "For a bus that definitely"
+  }
+ },
+ {
+  "at": 80.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "For a bus that definitely tells an effect."
+  }
+ },
+ {
+  "at": 80.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "For a bust, there's definitely tension, F A.",
+   "start_s": 77.5,
+   "end_s": 80.0
+  },
+  "prism": [
+   0.1766122430562973,
+   0.060574524104595184
+  ],
+  "prism_s": 0.1
+ },
+ {
+  "at": 81.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so"
+  }
+ },
+ {
+  "at": 82.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so it can't be"
+  }
+ },
+ {
+  "at": 83.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so it can't be straight away"
+  }
+ },
+ {
+  "at": 83.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so it can't be straight away a neutral steer"
+  }
+ },
+ {
+  "at": 84.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so it can't be straight away a neutral steer. So it'll be"
+  }
+ },
+ {
+  "at": 85.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so it can't be straight away a neutral steer. So it'll be slightly"
+  }
+ },
+ {
+  "at": 86.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so it can't be straight away a neutral steer. So it'll be slightly."
+  }
+ },
+ {
+  "at": 86.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "Okay, so it can't be straight away a neutral steer. So it'll be slightly.",
+   "start_s": 80.308,
+   "end_s": 85.7
+  },
+  "prism": [
+   0.14155979454517365,
+   0.042794957756996155
+  ],
+  "prism_s": 0.19
+ },
+ {
+  "at": 87.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Understeer."
+  }
+ },
+ {
+  "at": 87.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "Understeer.",
+   "start_s": 85.7,
+   "end_s": 87.0
+  },
+  "prism": [
+   0.3019205331802368,
+   0.04696955904364586
+  ],
+  "prism_s": 0.11
+ },
+ {
+  "at": 88.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so"
+  }
+ },
+ {
+  "at": 88.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so that's the import"
+  }
+ },
+ {
+  "at": 89.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so that's the important of under"
+  }
+ },
+ {
+  "at": 90.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so that's the important of understayed gradien"
+  }
+ },
+ {
+  "at": 90.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so that's the important of understayed gradient."
+  }
+ },
+ {
+  "at": 90.7,
+  "m": {
+   "event": "transcript.final",
+   "text": "Okay, so that's the importance of understeep gradient.",
+   "start_s": 87.316,
+   "end_s": 90.5
+  },
+  "prism": [
+   0.8765873908996582,
+   0.07466824352741241
+  ],
+  "prism_s": 0.15
+ },
+ {
+  "at": 93.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It becom"
+  }
+ },
+ {
+  "at": 93.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It becomes extremely important"
+  }
+ },
+ {
+  "at": 95.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It becomes extremely important also in"
+  }
+ },
+ {
+  "at": 96.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It becomes extremely important also in."
+  }
+ },
+ {
+  "at": 96.2,
+  "m": {
+   "event": "transcript.final",
+   "text": "It becomes extremely important also in.",
+   "start_s": 92.148,
+   "end_s": 96.0
+  },
+  "prism": [
+   0.15263861417770386,
+   0.17043031752109528
+  ],
+  "prism_s": 0.3
+ },
+ {
+  "at": 97.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Rear"
+  }
+ },
+ {
+  "at": 97.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Rear engine car"
+  }
+ },
+ {
+  "at": 98.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Rear engine cars"
+  }
+ },
+ {
+  "at": 98.6,
+  "m": {
+   "event": "transcript.final",
+   "text": "Rear engine cars.",
+   "start_s": 96.18,
+   "end_s": 98.4
+  },
+  "prism": [
+   0.8067343235015869,
+   0.04081583768129349
+  ],
+  "prism_s": 0.12
+ },
+ {
+  "at": 99.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Rear eng"
+  }
+ },
+ {
+  "at": 100.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Rear engine vehicles"
+  }
+ },
+ {
+  "at": 100.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Rear engine vehicles."
+  }
+ },
+ {
+  "at": 100.8,
+  "m": {
+   "event": "transcript.final",
+   "text": "Rear engine vehicles.",
+   "start_s": 98.452,
+   "end_s": 100.7
+  },
+  "prism": [
+   0.8529211282730103,
+   0.05360230430960655
+  ],
+  "prism_s": 0.1
+ },
+ {
+  "at": 101.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Many of"
+  }
+ },
+ {
+  "at": 102.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Many of the buses"
+  }
+ },
+ {
+  "at": 102.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Many of the buses are rear"
+  }
+ },
+ {
+  "at": 103.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Many of the buses are rear engine"
+  }
+ },
+ {
+  "at": 103.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Many of the buses are rear engine buses"
+  }
+ },
+ {
+  "at": 104.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Many of the buses are rear engine buses so then"
+  }
+ },
+ {
+  "at": 105.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Many of the buses are rear engine buses so then you have to"
+  }
+ },
+ {
+  "at": 105.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Many of the buses are rear engine buses so then you have to be very careful"
+  }
+ },
+ {
+  "at": 106.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Many of the buses are rear engine buses so then you have to be very careful in"
+  }
+ },
+ {
+  "at": 107.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Many of the buses are rear engine buses so then you have to be very careful in looking at"
+  }
+ },
+ {
+  "at": 108.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Many of the buses are rear engine buses so then you have to be very careful in looking at this quantity."
+  }
+ },
+ {
+  "at": 108.6,
+  "m": {
+   "event": "transcript.final",
+   "text": "Many of the buses are rear engine buses, so then you have to be very careful in looking at this quantity.",
+   "start_s": 100.7,
+   "end_s": 108.4
+  },
+  "prism": [
+   0.6114173531532288,
+   0.13448791205883026
+  ],
+  "prism_s": 0.13
+ },
+ {
+  "at": 113.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Right, so"
+  }
+ },
+ {
+  "at": 115.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Right, so because it's it"
+  }
+ },
+ {
+  "at": 116.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Right, so because it's it's a bus"
+  }
+ },
+ {
+  "at": 116.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Right, so because it's it's a bus may not have that"
+  }
+ },
+ {
+  "at": 117.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Right, so because it's it's a bus may not have that much effect"
+  }
+ },
+ {
+  "at": 118.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Right, so because it's it's a bus may not have that much effect."
+  }
+ },
+ {
+  "at": 118.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "Right? So, because it's it's a bus may not have that much effect.",
+   "start_s": 112.052,
+   "end_s": 117.9
+  },
+  "prism": [
+   0.286141961812973,
+   0.030413737520575523
+  ],
+  "prism_s": 0.09
+ },
+ {
+  "at": 118.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because"
+  }
+ },
+ {
+  "at": 119.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because the passengers can be"
+  }
+ },
+ {
+  "at": 119.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because the passengers can be distributed"
+  }
+ },
+ {
+  "at": 120.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because the passengers can be distributed and so on"
+  }
+ },
+ {
+  "at": 121.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because the passengers can be distributed and so on."
+  }
+ },
+ {
+  "at": 121.3,
+  "m": {
+   "event": "transcript.final",
+   "text": "Because the passengers can be distributed and so on.",
+   "start_s": 117.9,
+   "end_s": 120.8
+  },
+  "prism": [
+   0.5058314800262451,
+   0.02780015952885151
+  ],
+  "prism_s": 0.16
+ },
+ {
+  "at": 121.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "um."
+  }
+ },
+ {
+  "at": 121.9,
+  "m": {
+   "event": "transcript.final",
+   "text": "",
+   "start_s": 120.8,
+   "end_s": 121.8
+  }
+ },
+ {
+  "at": 123.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But for"
+  }
+ },
+ {
+  "at": 123.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But for a car"
+  }
+ },
+ {
+  "at": 124.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But for a car, rear engine"
+  }
+ },
+ {
+  "at": 125.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But for a car, rear engine car"
+  }
+ },
+ {
+  "at": 125.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But for a car, rear engine car, it becomes"
+  }
+ },
+ {
+  "at": 126.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But for a car, rear engine car, it becomes many of the elect"
+  }
+ },
+ {
+  "at": 127.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But for a car, rear engine car, it becomes many of the electric vehicles, for"
+  }
+ },
+ {
+  "at": 128.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But for a car, rear engine car, it becomes many of the electric vehicles, for example"
+  }
+ },
+ {
+  "at": 128.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But for a car, rear engine car, it becomes many of the electric vehicles, for example, or"
+  }
+ },
+ {
+  "at": 129.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But for a car, rear engine car, it becomes many of the electric vehicles, for example, or small cars"
+  }
+ },
+ {
+  "at": 129.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But for a car, rear engine car, it becomes many of the electric vehicles, for example, or small cars, very small cars"
+  }
+ },
+ {
+  "at": 131.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But for a car, rear engine car, it becomes many of the electric vehicles, for example, or small cars, very small cars are rear engin"
+  }
+ },
+ {
+  "at": 132.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But for a car, rear engine car, it becomes many of the electric vehicles, for example, or small cars, very small cars are rear engine cars, in which"
+  }
+ },
+ {
+  "at": 132.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But for a car, rear engine car, it becomes many of the electric vehicles, for example, or small cars, very small cars are rear engine cars, in which case"
+  }
+ },
+ {
+  "at": 132.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "But for a car, rear engine car, it becomes many of the electric vehicles, for example, or small cars, very small cars are rear engine cars, in which case."
+  }
+ },
+ {
+  "at": 133.2,
+  "m": {
+   "event": "transcript.final",
+   "text": "But for a car, rear engine car, it becomes many of the electric vehicles for example, or small cars, very small cars, okay, are rear engine cars in which case, okay.",
+   "start_s": 121.908,
+   "end_s": 132.8
+  },
+  "prism": [
+   0.7830612659454346,
+   0.03412078693509102
+  ],
+  "prism_s": 0.12
+ },
+ {
+  "at": 133.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay"
+  }
+ },
+ {
+  "at": 134.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, you will"
+  }
+ },
+ {
+  "at": 135.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, you will get"
+  }
+ },
+ {
+  "at": 135.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, you will get this vehicle to be"
+  }
+ },
+ {
+  "at": 135.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, you will get this vehicle to be."
+  }
+ },
+ {
+  "at": 135.8,
+  "m": {
+   "event": "transcript.final",
+   "text": "Okay, you will get this vehicle to be.",
+   "start_s": 132.5,
+   "end_s": 135.6
+  },
+  "prism": [
+   0.07907715439796448,
+   0.080189049243927
+  ],
+  "prism_s": 0.12
+ },
+ {
+  "at": 137.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Oversteered."
+  }
+ },
+ {
+  "at": 137.6,
+  "m": {
+   "event": "transcript.final",
+   "text": "Oversteered.",
+   "start_s": 135.796,
+   "end_s": 137.5
+  },
+  "prism": [
+   0.2873489260673523,
+   0.07537342607975006
+  ],
+  "prism_s": 0.11
+ },
+ {
+  "at": 138.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And hence"
+  }
+ },
+ {
+  "at": 138.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And hence."
+  }
+ },
+ {
+  "at": 139.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "And hence.",
+   "start_s": 137.5,
+   "end_s": 138.9
+  },
+  "prism": [
+   0.09847281873226166,
+   0.05517367273569107
+  ],
+  "prism_s": 0.11
+ },
+ {
+  "at": 141.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "No, that'll be a problem"
+  }
+ },
+ {
+  "at": 141.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "No, that'll be a problem."
+  }
+ },
+ {
+  "at": 141.4,
+  "m": {
+   "event": "transcript.final",
+   "text": "Now that will be a problem.",
+   "start_s": 139.444,
+   "end_s": 141.3
+  },
+  "prism": [
+   0.07866283506155014,
+   0.47210538387298584
+  ],
+  "prism_s": 0.09
+ },
+ {
+  "at": 143.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Then"
+  }
+ },
+ {
+  "at": 143.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Then it comes to the fact"
+  }
+ },
+ {
+  "at": 144.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Then it comes to the fact that"
+  }
+ },
+ {
+  "at": 145.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Then it comes to the fact that, um, what happen"
+  }
+ },
+ {
+  "at": 146.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Then it comes to the fact that, um, what happens to"
+  }
+ },
+ {
+  "at": 146.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Then it comes to the fact that, um, what happens to a,"
+  }
+ },
+ {
+  "at": 147.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Then it comes to the fact that, um, what happens to a, a formula"
+  }
+ },
+ {
+  "at": 148.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Then it comes to the fact that, um, what happens to a, a formula, one car."
+  }
+ },
+ {
+  "at": 149.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "Then it comes to the fact that, what happens to a, a Formula One car.",
+   "start_s": 142.228,
+   "end_s": 148.8
+  },
+  "prism": [
+   0.6035129427909851,
+   0.037570275366306305
+  ],
+  "prism_s": 0.1
+ },
+ {
+  "at": 150.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Formula One car"
+  }
+ },
+ {
+  "at": 151.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Formula One car the driver just"
+  }
+ },
+ {
+  "at": 152.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Formula One car the driver just doesn't have"
+  }
+ },
+ {
+  "at": 152.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Formula One car the driver just doesn't have the time"
+  }
+ },
+ {
+  "at": 153.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Formula One car the driver just doesn't have the time."
+  }
+ },
+ {
+  "at": 153.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "Formula One car, the driver just doesn't have the time.",
+   "start_s": 149.268,
+   "end_s": 152.9
+  },
+  "prism": [
+   0.11651600152254105,
+   0.04670185595750809
+  ],
+  "prism_s": 0.12
+ },
+ {
+  "at": 154.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay"
+  }
+ },
+ {
+  "at": 154.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay,"
+  }
+ },
+ {
+  "at": 155.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, to corner. No, he"
+  }
+ },
+ {
+  "at": 156.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, to corner. No, he can't give so"
+  }
+ },
+ {
+  "at": 156.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, to corner. No, he can't give so much of input"
+  }
+ },
+ {
+  "at": 158.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, to corner. No, he can't give so much of input, steering input"
+  }
+ },
+ {
+  "at": 158.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, to corner. No, he can't give so much of input, steering input in order that"
+  }
+ },
+ {
+  "at": 159.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, to corner. No, he can't give so much of input, steering input in order that he"
+  }
+ },
+ {
+  "at": 160.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, to corner. No, he can't give so much of input, steering input in order that he corners the ve"
+  }
+ },
+ {
+  "at": 160.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, to corner. No, he can't give so much of input, steering input in order that he corners the vehicle."
+  }
+ },
+ {
+  "at": 161.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "Okay, to corner, no, he can't give so much of input, steering input in order that he corners the vehicle.",
+   "start_s": 152.9,
+   "end_s": 160.6
+  },
+  "prism": [
+   0.5631968975067139,
+   0.026502780616283417
+  ],
+  "prism_s": 0.53
+ },
+ {
+  "at": 161.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So"
+  }
+ },
+ {
+  "at": 162.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So, he"
+  }
+ },
+ {
+  "at": 163.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So, he would prefer it"
+  }
+ },
+ {
+  "at": 164.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So, he would prefer it to be"
+  }
+ },
+ {
+  "at": 164.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So, he would prefer it to be."
+  }
+ },
+ {
+  "at": 164.2,
+  "m": {
+   "event": "transcript.final",
+   "text": "So, he would prefer it to be.",
+   "start_s": 160.852,
+   "end_s": 164.1
+  },
+  "prism": [
+   0.0943245068192482,
+   0.048253320157527924
+  ],
+  "prism_s": 0.12
+ },
+ {
+  "at": 166.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Or ste"
+  }
+ },
+ {
+  "at": 166.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Or steered."
+  }
+ },
+ {
+  "at": 166.5,
+  "m": {
+   "event": "transcript.final",
+   "text": "Oversteered.",
+   "start_s": 164.852,
+   "end_s": 166.4
+  },
+  "prism": [
+   0.28735050559043884,
+   0.07537449896335602
+  ],
+  "prism_s": 0.14
+ },
+ {
+  "at": 168.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay"
+  }
+ },
+ {
+  "at": 168.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, yes"
+  }
+ },
+ {
+  "at": 169.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, yes, this"
+  }
+ },
+ {
+  "at": 170.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, yes, this is important"
+  }
+ },
+ {
+  "at": 171.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, yes, this is important, but."
+  }
+ },
+ {
+  "at": 171.4,
+  "m": {
+   "event": "transcript.final",
+   "text": "Okay. Yes, this is important, but.",
+   "start_s": 167.124,
+   "end_s": 171.1
+  },
+  "prism": [
+   0.04679331183433533,
+   0.2414209395647049
+  ],
+  "prism_s": 0.31
+ },
+ {
+  "at": 172.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "These people are very"
+  }
+ },
+ {
+  "at": 173.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "These people are very well"
+  }
+ },
+ {
+  "at": 173.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "These people are very well trained"
+  }
+ },
+ {
+  "at": 174.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "These people are very well trained drivers"
+  }
+ },
+ {
+  "at": 175.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "These people are very well trained drivers so they know how to hand"
+  }
+ },
+ {
+  "at": 176.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "These people are very well trained drivers so they know how to handle it"
+  }
+ },
+ {
+  "at": 177.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "These people are very well trained drivers so they know how to handle it and so"
+  }
+ },
+ {
+  "at": 178.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "These people are very well trained drivers so they know how to handle it and so the vehicle"
+  }
+ },
+ {
+  "at": 178.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "These people are very well trained drivers so they know how to handle it and so the vehicle will become"
+  }
+ },
+ {
+  "at": 179.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "These people are very well trained drivers so they know how to handle it and so the vehicle will become an overstate ve"
+  }
+ },
+ {
+  "at": 179.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "These people are very well trained drivers so they know how to handle it and so the vehicle will become an overstate vehicle."
+  }
+ },
+ {
+  "at": 180.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "These people are very well trained drivers, so they know how to handle it, and so the vehicle will become an oversteered vehicle.",
+   "start_s": 171.156,
+   "end_s": 179.8
+  },
+  "prism": [
+   0.8439935445785522,
+   0.02693789079785347
+  ],
+  "prism_s": 0.11
+ },
+ {
+  "at": 181.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "One of the interesting factors"
+  }
+ },
+ {
+  "at": 181.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "One of the interesting factors in India"
+  }
+ },
+ {
+  "at": 182.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "One of the interesting factors in India."
+  }
+ },
+ {
+  "at": 182.4,
+  "m": {
+   "event": "transcript.final",
+   "text": "One of the interesting factors in India.",
+   "start_s": 179.8,
+   "end_s": 182.2
+  },
+  "prism": [
+   0.6692848205566406,
+   0.07293739914894104
+  ],
+  "prism_s": 0.12
+ },
+ {
+  "at": 184.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In India"
+  }
+ },
+ {
+  "at": 184.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In India, especially in the"
+  }
+ },
+ {
+  "at": 185.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In India, especially in the truck market"
+  }
+ },
+ {
+  "at": 185.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In India, especially in the truck market."
+  }
+ },
+ {
+  "at": 185.7,
+  "m": {
+   "event": "transcript.final",
+   "text": "In India, especially in the truck market.",
+   "start_s": 182.548,
+   "end_s": 185.6
+  },
+  "prism": [
+   0.19988512992858887,
+   0.03687635436654091
+  ],
+  "prism_s": 1.66
+ },
+ {
+  "at": 186.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Is that"
+  }
+ },
+ {
+  "at": 187.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Is that they mix"
+  }
+ },
+ {
+  "at": 188.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Is that they mix."
+  }
+ },
+ {
+  "at": 188.3,
+  "m": {
+   "event": "transcript.final",
+   "text": "Is that they mix.",
+   "start_s": 185.6,
+   "end_s": 188.1
+  },
+  "prism": [
+   0.07047633826732635,
+   0.04026653245091438
+  ],
+  "prism_s": 0.13
+ },
+ {
+  "at": 189.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The"
+  }
+ },
+ {
+  "at": 189.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The."
+  }
+ },
+ {
+  "at": 190.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "The",
+   "start_s": 188.468,
+   "end_s": 189.8
+  },
+  "prism": [
+   0.03791328892111778,
+   0.040149055421352386
+  ],
+  "prism_s": 0.12
+ },
+ {
+  "at": 191.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Tires."
+  }
+ },
+ {
+  "at": 191.5,
+  "m": {
+   "event": "transcript.final",
+   "text": "Tires.",
+   "start_s": 189.844,
+   "end_s": 191.4
+  },
+  "prism": [
+   0.17865175008773804,
+   0.03924083709716797
+  ],
+  "prism_s": 0.28
+ },
+ {
+  "at": 192.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In other words,"
+  }
+ },
+ {
+  "at": 193.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In other words, they mix"
+  }
+ },
+ {
+  "at": 194.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In other words, they mix the"
+  }
+ },
+ {
+  "at": 194.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In other words, they mix the."
+  }
+ },
+ {
+  "at": 194.3,
+  "m": {
+   "event": "transcript.final",
+   "text": "In other words, they mix the.",
+   "start_s": 191.4,
+   "end_s": 194.2
+  },
+  "prism": [
+   0.31472644209861755,
+   0.042040079832077026
+  ],
+  "prism_s": 0.1
+ },
+ {
+  "at": 195.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Radial ti"
+  }
+ },
+ {
+  "at": 196.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Radial tires."
+  }
+ },
+ {
+  "at": 196.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "Radial tires.",
+   "start_s": 194.2,
+   "end_s": 196.0
+  },
+  "prism": [
+   0.587574303150177,
+   0.043914105743169785
+  ],
+  "prism_s": 0.14
+ },
+ {
+  "at": 197.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "With"
+  }
+ },
+ {
+  "at": 197.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "With a."
+  }
+ },
+ {
+  "at": 197.7,
+  "m": {
+   "event": "transcript.final",
+   "text": "With a",
+   "start_s": 196.052,
+   "end_s": 197.6
+  },
+  "prism": [
+   0.03638286516070366,
+   0.05361275374889374
+  ],
+  "prism_s": 0.1
+ },
+ {
+  "at": 199.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Buy"
+  }
+ },
+ {
+  "at": 200.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Buy stars. Many"
+  }
+ },
+ {
+  "at": 200.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Buy stars. Many times they use the"
+  }
+ },
+ {
+  "at": 201.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Buy stars. Many times they use the bystars"
+  }
+ },
+ {
+  "at": 202.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Buy stars. Many times they use the bystars in the front"
+  }
+ },
+ {
+  "at": 202.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Buy stars. Many times they use the bystars in the front, the radial"
+  }
+ },
+ {
+  "at": 203.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Buy stars. Many times they use the bystars in the front, the radial tires"
+  }
+ },
+ {
+  "at": 204.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Buy stars. Many times they use the bystars in the front, the radial tires at the rear"
+  }
+ },
+ {
+  "at": 205.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Buy stars. Many times they use the bystars in the front, the radial tires at the rear, and so on"
+  }
+ },
+ {
+  "at": 205.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Buy stars. Many times they use the bystars in the front, the radial tires at the rear, and so on. Okay"
+  }
+ },
+ {
+  "at": 207.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Buy stars. Many times they use the bystars in the front, the radial tires at the rear, and so on. Okay, that will"
+  }
+ },
+ {
+  "at": 207.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Buy stars. Many times they use the bystars in the front, the radial tires at the rear, and so on. Okay, that will affect the"
+  }
+ },
+ {
+  "at": 208.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Buy stars. Many times they use the bystars in the front, the radial tires at the rear, and so on. Okay, that will affect the handling character"
+  }
+ },
+ {
+  "at": 209.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Buy stars. Many times they use the bystars in the front, the radial tires at the rear, and so on. Okay, that will affect the handling characteristics"
+  }
+ },
+ {
+  "at": 209.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Buy stars. Many times they use the bystars in the front, the radial tires at the rear, and so on. Okay, that will affect the handling characteristics."
+  }
+ },
+ {
+  "at": 209.7,
+  "m": {
+   "event": "transcript.final",
+   "text": "Bias tires. Many times they use the bias tires in the front, radial tires at the rear and so on. Okay? That will affect the handling characteristics.",
+   "start_s": 197.6,
+   "end_s": 209.5
+  },
+  "prism": [
+   0.9633147120475769,
+   0.03521839156746864
+  ],
+  "prism_s": 0.14
+ },
+ {
+  "at": 210.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Of"
+  }
+ },
+ {
+  "at": 210.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Of the vehicle"
+  }
+ },
+ {
+  "at": 212.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Of the vehicle because"
+  }
+ },
+ {
+  "at": 212.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Of the vehicle because usually"
+  }
+ },
+ {
+  "at": 213.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Of the vehicle because usually the ra"
+  }
+ },
+ {
+  "at": 214.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Of the vehicle because usually the radial tires"
+  }
+ },
+ {
+  "at": 214.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Of the vehicle because usually the radial tires have"
+  }
+ },
+ {
+  "at": 215.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Of the vehicle because usually the radial tires have two times"
+  }
+ },
+ {
+  "at": 216.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Of the vehicle because usually the radial tires have two times more"
+  }
+ },
+ {
+  "at": 216.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Of the vehicle because usually the radial tires have two times more."
+  }
+ },
+ {
+  "at": 216.3,
+  "m": {
+   "event": "transcript.final",
+   "text": "of the vehicle because usually the radial tires have 2 times more.",
+   "start_s": 209.5,
+   "end_s": 216.1
+  },
+  "prism": [
+   0.6733846664428711,
+   0.045083798468112946
+  ],
+  "prism_s": 0.13
+ },
+ {
+  "at": 217.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Lateral stiff"
+  }
+ },
+ {
+  "at": 218.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Lateral stiffness"
+  }
+ },
+ {
+  "at": 218.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Lateral stiffness then."
+  }
+ },
+ {
+  "at": 218.2,
+  "m": {
+   "event": "transcript.final",
+   "text": "Volumetric stiffness than.",
+   "start_s": 216.1,
+   "end_s": 218.1
+  },
+  "prism": [
+   0.4050551950931549,
+   0.05846583843231201
+  ],
+  "prism_s": 0.11
+ },
+ {
+  "at": 219.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Than the."
+  }
+ },
+ {
+  "at": 219.5,
+  "m": {
+   "event": "transcript.final",
+   "text": "than the",
+   "start_s": 218.1,
+   "end_s": 219.4
+  },
+  "prism": [
+   0.029747100546956062,
+   0.04980449005961418
+  ],
+  "prism_s": 0.11
+ },
+ {
+  "at": 221.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Byester"
+  }
+ },
+ {
+  "at": 221.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Byesters."
+  }
+ },
+ {
+  "at": 221.6,
+  "m": {
+   "event": "transcript.final",
+   "text": "Biostars.",
+   "start_s": 219.444,
+   "end_s": 221.5
+  },
+  "prism": [
+   0.28157302737236023,
+   0.045727312564849854
+  ],
+  "prism_s": 0.11
+ },
+ {
+  "at": 222.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And so"
+  }
+ },
+ {
+  "at": 223.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And so mixing"
+  }
+ },
+ {
+  "at": 225.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And so mixing this is going to have"
+  }
+ },
+ {
+  "at": 226.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And so mixing this is going to have an effect"
+  }
+ },
+ {
+  "at": 226.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And so mixing this is going to have an effect because"
+  }
+ },
+ {
+  "at": 227.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And so mixing this is going to have an effect because of"
+  }
+ },
+ {
+  "at": 228.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And so mixing this is going to have an effect because of that"
+  }
+ },
+ {
+  "at": 228.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And so mixing this is going to have an effect because of that factor"
+  }
+ },
+ {
+  "at": 228.9,
+  "m": {
+   "event": "transcript.final",
+   "text": "And so mixing this is going to have an effect because of of that factor.",
+   "start_s": 221.908,
+   "end_s": 228.7
+  },
+  "prism": [
+   0.8521826267242432,
+   0.03689640760421753
+  ],
+  "prism_s": 0.13
+ },
+ {
+  "at": 230.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That can be a huge"
+  }
+ },
+ {
+  "at": 230.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That can be a huge factor"
+  }
+ },
+ {
+  "at": 231.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That can be a huge factor when it comes to"
+  }
+ },
+ {
+  "at": 232.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "That can be a huge factor when it comes to."
+  }
+ },
+ {
+  "at": 232.7,
+  "m": {
+   "event": "transcript.final",
+   "text": "That can be a huge factor when it comes to.",
+   "start_s": 228.98,
+   "end_s": 232.6
+  },
+  "prism": [
+   0.07513981312513351,
+   0.04586700350046158
+  ],
+  "prism_s": 0.1
+ },
+ {
+  "at": 233.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The"
+  }
+ },
+ {
+  "at": 234.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The."
+  }
+ },
+ {
+  "at": 234.6,
+  "m": {
+   "event": "transcript.final",
+   "text": "The.",
+   "start_s": 233.14,
+   "end_s": 234.4
+  },
+  "prism": [
+   0.03307182714343071,
+   0.058695994317531586
+  ],
+  "prism_s": 0.12
+ },
+ {
+  "at": 237.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Mixing"
+  }
+ },
+ {
+  "at": 237.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Mixing."
+  }
+ },
+ {
+  "at": 237.4,
+  "m": {
+   "event": "transcript.final",
+   "text": "Mixing",
+   "start_s": 235.604,
+   "end_s": 237.3
+  },
+  "prism": [
+   0.27247729897499084,
+   0.06737677752971649
+  ],
+  "prism_s": 0.13
+ },
+ {
+  "at": 239.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay"
+  }
+ },
+ {
+  "at": 240.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, fortunate"
+  }
+ },
+ {
+  "at": 240.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, fortunately they have"
+  }
+ },
+ {
+  "at": 241.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, fortunately they have a radi"
+  }
+ },
+ {
+  "at": 241.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, fortunately they have a radial."
+  }
+ },
+ {
+  "at": 241.8,
+  "m": {
+   "event": "transcript.final",
+   "text": "Okay. Fortunately, they have a radial.",
+   "start_s": 238.516,
+   "end_s": 241.7
+  },
+  "prism": [
+   0.14489921927452087,
+   0.03164985030889511
+  ],
+  "prism_s": 0.1
+ },
+ {
+  "at": 243.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "At the"
+  }
+ },
+ {
+  "at": 243.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "At the rear"
+  }
+ },
+ {
+  "at": 244.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "At the rear,"
+  }
+ },
+ {
+  "at": 244.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "At the rear, bias, the fron"
+  }
+ },
+ {
+  "at": 245.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "At the rear, bias, the front."
+  }
+ },
+ {
+  "at": 245.3,
+  "m": {
+   "event": "transcript.final",
+   "text": "The rear bias in the front.",
+   "start_s": 241.7,
+   "end_s": 245.2
+  },
+  "prism": [
+   0.3040820360183716,
+   0.10844317078590393
+  ],
+  "prism_s": 0.1
+ },
+ {
+  "at": 245.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay"
+  }
+ },
+ {
+  "at": 246.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so"
+  }
+ },
+ {
+  "at": 247.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so the fac"
+  }
+ },
+ {
+  "at": 247.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so the factor actually increases"
+  }
+ },
+ {
+  "at": 248.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so the factor actually increases, so it's"
+  }
+ },
+ {
+  "at": 249.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so the factor actually increases, so it's not a problem"
+  }
+ },
+ {
+  "at": 249.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so the factor actually increases, so it's not a problem, but if it's the other"
+  }
+ },
+ {
+  "at": 250.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so the factor actually increases, so it's not a problem, but if it's the other way"
+  }
+ },
+ {
+  "at": 250.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so the factor actually increases, so it's not a problem, but if it's the other way."
+  }
+ },
+ {
+  "at": 250.7,
+  "m": {
+   "event": "transcript.final",
+   "text": "Okay, so the factor actually increases, so it's not a problem, but if it's the other way.",
+   "start_s": 245.2,
+   "end_s": 250.4
+  },
+  "prism": [
+   0.3916049599647522,
+   0.04300139099359512
+  ],
+  "prism_s": 0.12
+ },
+ {
+  "at": 251.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Then you"
+  }
+ },
+ {
+  "at": 251.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Then you will get into"
+  }
+ },
+ {
+  "at": 252.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Then you will get into trouble. So it"
+  }
+ },
+ {
+  "at": 253.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Then you will get into trouble. So it's better"
+  }
+ },
+ {
+  "at": 253.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Then you will get into trouble. So it's better that"
+  }
+ },
+ {
+  "at": 253.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Then you will get into trouble. So it's better that."
+  }
+ },
+ {
+  "at": 253.9,
+  "m": {
+   "event": "transcript.final",
+   "text": "Then you will get into trouble. So it's better that.",
+   "start_s": 250.4,
+   "end_s": 253.7
+  },
+  "prism": [
+   0.05649402365088463,
+   0.05840958654880524
+  ],
+  "prism_s": 0.12
+ },
+ {
+  "at": 255.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When you mix"
+  }
+ },
+ {
+  "at": 255.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When you mix it,"
+  }
+ },
+ {
+  "at": 256.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When you mix it, you be aware"
+  }
+ },
+ {
+  "at": 257.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When you mix it, you be aware that"
+  }
+ },
+ {
+  "at": 257.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When you mix it, you be aware that it will affect"
+  }
+ },
+ {
+  "at": 258.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When you mix it, you be aware that it will affect the"
+  }
+ },
+ {
+  "at": 258.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When you mix it, you be aware that it will affect the handling character"
+  }
+ },
+ {
+  "at": 259.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When you mix it, you be aware that it will affect the handling characteristics"
+  }
+ },
+ {
+  "at": 260.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When you mix it, you be aware that it will affect the handling characteristics. Of course,"
+  }
+ },
+ {
+  "at": 260.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When you mix it, you be aware that it will affect the handling characteristics. Of course, cars no one uses"
+  }
+ },
+ {
+  "at": 261.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When you mix it, you be aware that it will affect the handling characteristics. Of course, cars no one uses bias type, so"
+  }
+ },
+ {
+  "at": 262.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When you mix it, you be aware that it will affect the handling characteristics. Of course, cars no one uses bias type, so it doesn't matter"
+  }
+ },
+ {
+  "at": 262.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When you mix it, you be aware that it will affect the handling characteristics. Of course, cars no one uses bias type, so it doesn't matter. But for trucks in"
+  }
+ },
+ {
+  "at": 263.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When you mix it, you be aware that it will affect the handling characteristics. Of course, cars no one uses bias type, so it doesn't matter. But for trucks in India"
+  }
+ },
+ {
+  "at": 263.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When you mix it, you be aware that it will affect the handling characteristics. Of course, cars no one uses bias type, so it doesn't matter. But for trucks in India, especially"
+  }
+ },
+ {
+  "at": 264.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When you mix it, you be aware that it will affect the handling characteristics. Of course, cars no one uses bias type, so it doesn't matter. But for trucks in India, especially because"
+  }
+ },
+ {
+  "at": 265.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When you mix it, you be aware that it will affect the handling characteristics. Of course, cars no one uses bias type, so it doesn't matter. But for trucks in India, especially because about only"
+  }
+ },
+ {
+  "at": 266.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When you mix it, you be aware that it will affect the handling characteristics. Of course, cars no one uses bias type, so it doesn't matter. But for trucks in India, especially because about only twenty to twenty"
+  }
+ },
+ {
+  "at": 266.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When you mix it, you be aware that it will affect the handling characteristics. Of course, cars no one uses bias type, so it doesn't matter. But for trucks in India, especially because about only twenty to twenty two percent"
+  }
+ },
+ {
+  "at": 267.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When you mix it, you be aware that it will affect the handling characteristics. Of course, cars no one uses bias type, so it doesn't matter. But for trucks in India, especially because about only twenty to twenty two percent."
+  }
+ },
+ {
+  "at": 267.3,
+  "m": {
+   "event": "transcript.final",
+   "text": "When you mix it, you be aware that it will affect the handling characteristics. Of course, cars no one uses bias tires, so it doesn't matter. But for trucks in India, especially because about only 20 to 22%.",
+   "start_s": 253.7,
+   "end_s": 267.0
+  },
+  "prism": [
+   0.9466275572776794,
+   0.02737770974636078
+  ],
+  "prism_s": 0.11
+ },
+ {
+  "at": 268.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Of"
+  }
+ },
+ {
+  "at": 268.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Of the tires"
+  }
+ },
+ {
+  "at": 269.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Of the tires are"
+  }
+ },
+ {
+  "at": 270.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Of the tires are only"
+  }
+ },
+ {
+  "at": 270.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Of the tires are only radial tires"
+  }
+ },
+ {
+  "at": 271.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Of the tires are only radial tires yet. In fact,"
+  }
+ },
+ {
+  "at": 271.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Of the tires are only radial tires yet. In fact, some of the"
+  }
+ },
+ {
+  "at": 272.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Of the tires are only radial tires yet. In fact, some of the survey one of my student"
+  }
+ },
+ {
+  "at": 273.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Of the tires are only radial tires yet. In fact, some of the survey one of my students did"
+  }
+ },
+ {
+  "at": 273.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Of the tires are only radial tires yet. In fact, some of the survey one of my students did, we found that"
+  }
+ },
+ {
+  "at": 275.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Of the tires are only radial tires yet. In fact, some of the survey one of my students did, we found that only"
+  }
+ },
+ {
+  "at": 275.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Of the tires are only radial tires yet. In fact, some of the survey one of my students did, we found that only about six"
+  }
+ },
+ {
+  "at": 276.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Of the tires are only radial tires yet. In fact, some of the survey one of my students did, we found that only about six percent of"
+  }
+ },
+ {
+  "at": 276.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Of the tires are only radial tires yet. In fact, some of the survey one of my students did, we found that only about six percent of the trucks"
+  }
+ },
+ {
+  "at": 277.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Of the tires are only radial tires yet. In fact, some of the survey one of my students did, we found that only about six percent of the trucks."
+  }
+ },
+ {
+  "at": 277.5,
+  "m": {
+   "event": "transcript.final",
+   "text": "of the tires are only radial tires yet. In fact, some of the survey one of my students did, we found that only about 6% of the trucks, which",
+   "start_s": 266.7,
+   "end_s": 277.2
+  },
+  "prism": [
+   0.7090372443199158,
+   0.029954126104712486
+  ],
+  "prism_s": 0.13
+ },
+ {
+  "at": 278.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which he inspected"
+  }
+ },
+ {
+  "at": 278.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which he inspected recently"
+  }
+ },
+ {
+  "at": 279.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which he inspected recently, you know,"
+  }
+ },
+ {
+  "at": 280.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which he inspected recently, you know, they have radial"
+  }
+ },
+ {
+  "at": 280.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Which he inspected recently, you know, they have radial."
+  }
+ },
+ {
+  "at": 280.7,
+  "m": {
+   "event": "transcript.final",
+   "text": "Which he inspected recently, you know, they have radial.",
+   "start_s": 276.9,
+   "end_s": 280.6
+  },
+  "prism": [
+   0.2642723321914673,
+   0.07240219414234161
+  ],
+  "prism_s": 0.12
+ },
+ {
+  "at": 281.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In the front"
+  }
+ },
+ {
+  "at": 282.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In the front, rest of them"
+  }
+ },
+ {
+  "at": 283.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In the front, rest of them only"
+  }
+ },
+ {
+  "at": 283.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In the front, rest of them only bias"
+  }
+ },
+ {
+  "at": 284.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "In the front, rest of them only bias."
+  }
+ },
+ {
+  "at": 284.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "In the front. Rest of them have only bias.",
+   "start_s": 280.6,
+   "end_s": 283.9
+  },
+  "prism": [
+   0.06841728836297989,
+   0.07580417394638062
+  ],
+  "prism_s": 0.1
+ },
+ {
+  "at": 284.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So"
+  }
+ },
+ {
+  "at": 285.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So, it's"
+  }
+ },
+ {
+  "at": 285.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So, it's very important that"
+  }
+ },
+ {
+  "at": 286.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So, it's very important that we understand"
+  }
+ },
+ {
+  "at": 287.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So, it's very important that we understand this factor"
+  }
+ },
+ {
+  "at": 288.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So, it's very important that we understand this factor."
+  }
+ },
+ {
+  "at": 288.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "So, it's very important that we understand this factor.",
+   "start_s": 283.9,
+   "end_s": 288.0
+  },
+  "prism": [
+   0.5395727753639221,
+   0.22042764723300934
+  ],
+  "prism_s": 0.12
+ },
+ {
+  "at": 288.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Yes."
+  }
+ },
+ {
+  "at": 289.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "Yes.",
+   "start_s": 288.0,
+   "end_s": 288.9
+  },
+  "prism": [
+   0.030283967033028603,
+   0.04160258173942566
+  ],
+  "prism_s": 0.14
+ },
+ {
+  "at": 290.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Case of a tractor"
+  }
+ },
+ {
+  "at": 291.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Case of a tractor trader, how do"
+  }
+ },
+ {
+  "at": 292.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Case of a tractor trader, how do you actually decide"
+  }
+ },
+ {
+  "at": 292.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Case of a tractor trader, how do you actually decide these things? Because"
+  }
+ },
+ {
+  "at": 293.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Case of a tractor trader, how do you actually decide these things? Because when you're"
+  }
+ },
+ {
+  "at": 294.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Case of a tractor trader, how do you actually decide these things? Because when you're loading and unloading"
+  }
+ },
+ {
+  "at": 294.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Case of a tractor trader, how do you actually decide these things? Because when you're loading and unloading, there's a huge"
+  }
+ },
+ {
+  "at": 295.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Case of a tractor trader, how do you actually decide these things? Because when you're loading and unloading, there's a huge difference in the"
+  }
+ },
+ {
+  "at": 296.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Case of a tractor trader, how do you actually decide these things? Because when you're loading and unloading, there's a huge difference in the ACP. Yes"
+  }
+ },
+ {
+  "at": 296.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Case of a tractor trader, how do you actually decide these things? Because when you're loading and unloading, there's a huge difference in the ACP. Yes, of course. So"
+  }
+ },
+ {
+  "at": 297.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Case of a tractor trader, how do you actually decide these things? Because when you're loading and unloading, there's a huge difference in the ACP. Yes, of course. So that is that's why"
+  }
+ },
+ {
+  "at": 298.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Case of a tractor trader, how do you actually decide these things? Because when you're loading and unloading, there's a huge difference in the ACP. Yes, of course. So that is that's why I said"
+  }
+ },
+ {
+  "at": 298.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Case of a tractor trader, how do you actually decide these things? Because when you're loading and unloading, there's a huge difference in the ACP. Yes, of course. So that is that's why I said this would"
+  }
+ },
+ {
+  "at": 299.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Case of a tractor trader, how do you actually decide these things? Because when you're loading and unloading, there's a huge difference in the ACP. Yes, of course. So that is that's why I said this would this would"
+  }
+ },
+ {
+  "at": 299.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Case of a tractor trader, how do you actually decide these things? Because when you're loading and unloading, there's a huge difference in the ACP. Yes, of course. So that is that's why I said this would this would vary"
+  }
+ },
+ {
+  "at": 300.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Case of a tractor trader, how do you actually decide these things? Because when you're loading and unloading, there's a huge difference in the ACP. Yes, of course. So that is that's why I said this would this would vary. Okay, when it"
+  }
+ },
+ {
+  "at": 301.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Case of a tractor trader, how do you actually decide these things? Because when you're loading and unloading, there's a huge difference in the ACP. Yes, of course. So that is that's why I said this would this would vary. Okay, when it varies, so you"
+  }
+ },
+ {
+  "at": 301.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Case of a tractor trader, how do you actually decide these things? Because when you're loading and unloading, there's a huge difference in the ACP. Yes, of course. So that is that's why I said this would this would vary. Okay, when it varies, so you have to you have to know the"
+  }
+ },
+ {
+  "at": 302.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Case of a tractor trader, how do you actually decide these things? Because when you're loading and unloading, there's a huge difference in the ACP. Yes, of course. So that is that's why I said this would this would vary. Okay, when it varies, so you have to you have to know the limits"
+  }
+ },
+ {
+  "at": 303.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Case of a tractor trader, how do you actually decide these things? Because when you're loading and unloading, there's a huge difference in the ACP. Yes, of course. So that is that's why I said this would this would vary. Okay, when it varies, so you have to you have to know the limits and accordingly"
+  }
+ },
+ {
+  "at": 303.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Case of a tractor trader, how do you actually decide these things? Because when you're loading and unloading, there's a huge difference in the ACP. Yes, of course. So that is that's why I said this would this would vary. Okay, when it varies, so you have to you have to know the limits and accordingly adjust that"
+  }
+ },
+ {
+  "at": 304.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Case of a tractor trader, how do you actually decide these things? Because when you're loading and unloading, there's a huge difference in the ACP. Yes, of course. So that is that's why I said this would this would vary. Okay, when it varies, so you have to you have to know the limits and accordingly adjust that. So it's not"
+  }
+ },
+ {
+  "at": 305.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Case of a tractor trader, how do you actually decide these things? Because when you're loading and unloading, there's a huge difference in the ACP. Yes, of course. So that is that's why I said this would this would vary. Okay, when it varies, so you have to you have to know the limits and accordingly adjust that. So it's not one fac"
+  }
+ },
+ {
+  "at": 305.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Case of a tractor trader, how do you actually decide these things? Because when you're loading and unloading, there's a huge difference in the ACP. Yes, of course. So that is that's why I said this would this would vary. Okay, when it varies, so you have to you have to know the limits and accordingly adjust that. So it's not one factor"
+  }
+ },
+ {
+  "at": 306.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay,"
+  }
+ },
+ {
+  "at": 306.2,
+  "m": {
+   "event": "transcript.final",
+   "text": "In case of a tractor trailer, how do you actually decide these things? Because when you are loading and unloading, there is a huge difference in the L.\nYes, of course. So that is, that's why I said this would, this would vary. Okay, when it varies, so you have to, you have to know the limits and accordingly adjust that. So it's not one factor. Okay.",
+   "start_s": 289.268,
+   "end_s": 305.7
+  },
+  "prism": [
+   0.9098031520843506,
+   0.03054201416671276
+  ],
+  "prism_s": 1.13
+ },
+ {
+  "at": 306.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, that's why"
+  }
+ },
+ {
+  "at": 307.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, that's why the angling character"
+  }
+ },
+ {
+  "at": 308.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, that's why the angling characteristics depend"
+  }
+ },
+ {
+  "at": 308.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, that's why the angling characteristics depend upon the load"
+  }
+ },
+ {
+  "at": 309.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, that's why the angling characteristics depend upon the load, how"
+  }
+ },
+ {
+  "at": 309.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, that's why the angling characteristics depend upon the load, how it's placed"
+  }
+ },
+ {
+  "at": 310.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, that's why the angling characteristics depend upon the load, how it's placed, and all those things"
+  }
+ },
+ {
+  "at": 311.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, that's why the angling characteristics depend upon the load, how it's placed, and all those things will have"
+  }
+ },
+ {
+  "at": 311.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, that's why the angling characteristics depend upon the load, how it's placed, and all those things will have an effect."
+  }
+ },
+ {
+  "at": 312.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "Okay, that's why the handling characteristics depend upon the load, how it's placed, and all those things will have an effect.",
+   "start_s": 305.4,
+   "end_s": 311.8
+  },
+  "prism": [
+   0.8563314080238342,
+   0.036654796451330185
+  ],
+  "prism_s": 0.12
+ },
+ {
+  "at": 312.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay"
+  }
+ },
+ {
+  "at": 313.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so"
+  }
+ },
+ {
+  "at": 313.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so that"
+  }
+ },
+ {
+  "at": 314.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so that's important"
+  }
+ },
+ {
+  "at": 314.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, so that's important."
+  }
+ },
+ {
+  "at": 314.7,
+  "m": {
+   "event": "transcript.final",
+   "text": "Okay, so that's important.",
+   "start_s": 311.8,
+   "end_s": 314.6
+  },
+  "prism": [
+   0.08977017551660538,
+   0.17231053113937378
+  ],
+  "prism_s": 0.12
+ },
+ {
+  "at": 316.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Right"
+  }
+ },
+ {
+  "at": 317.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Right. So"
+  }
+ },
+ {
+  "at": 318.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Right. So that's the"
+  }
+ },
+ {
+  "at": 318.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Right. So that's the."
+  }
+ },
+ {
+  "at": 318.9,
+  "m": {
+   "event": "transcript.final",
+   "text": "Right. So that's the.",
+   "start_s": 316.052,
+   "end_s": 318.8
+  },
+  "prism": [
+   0.05664427578449249,
+   0.04408708214759827
+  ],
+  "prism_s": 0.11
+ },
+ {
+  "at": 319.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The"
+  }
+ },
+ {
+  "at": 320.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The key factor"
+  }
+ },
+ {
+  "at": 320.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The key factor on under"
+  }
+ },
+ {
+  "at": 321.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The key factor on understeer gradient"
+  }
+ },
+ {
+  "at": 322.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The key factor on understeer gradient. So, as I"
+  }
+ },
+ {
+  "at": 322.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The key factor on understeer gradient. So, as I said"
+  }
+ },
+ {
+  "at": 323.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "The key factor on understeer gradient. So as I said.",
+   "start_s": 318.8,
+   "end_s": 322.8
+  },
+  "prism": [
+   0.9400472044944763,
+   0.09433688968420029
+  ],
+  "prism_s": 0.1
+ },
+ {
+  "at": 324.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The the way it"
+  }
+ },
+ {
+  "at": 325.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The the way it is defined"
+  }
+ },
+ {
+  "at": 326.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The the way it is defined is"
+  }
+ },
+ {
+  "at": 326.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "The the way it is defined is different"
+  }
+ },
+ {
+  "at": 326.9,
+  "m": {
+   "event": "transcript.final",
+   "text": "The the way it is defined is different.",
+   "start_s": 322.8,
+   "end_s": 326.8
+  },
+  "prism": [
+   0.4592978060245514,
+   0.142501100897789
+  ],
+  "prism_s": 0.13
+ },
+ {
+  "at": 328.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay"
+  }
+ },
+ {
+  "at": 329.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, you"
+  }
+ },
+ {
+  "at": 329.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, you can define"
+  }
+ },
+ {
+  "at": 330.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, you can define this"
+  }
+ },
+ {
+  "at": 331.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, you can define this like in"
+  }
+ },
+ {
+  "at": 332.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, you can define this like in W"
+  }
+ },
+ {
+  "at": 332.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, you can define this like in W and G"
+  }
+ },
+ {
+  "at": 333.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, you can define this like in W and G out and so"
+  }
+ },
+ {
+  "at": 333.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, you can define this like in W and G out and so on. So"
+  }
+ },
+ {
+  "at": 334.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, you can define this like in W and G out and so on. So be careful"
+  }
+ },
+ {
+  "at": 335.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, you can define this like in W and G out and so on. So be careful when some"
+  }
+ },
+ {
+  "at": 335.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, you can define this like in W and G out and so on. So be careful when someone tells you"
+  }
+ },
+ {
+  "at": 336.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, you can define this like in W and G out and so on. So be careful when someone tells you a value"
+  }
+ },
+ {
+  "at": 337.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, you can define this like in W and G out and so on. So be careful when someone tells you a value, okay, we'll do"
+  }
+ },
+ {
+  "at": 338.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Okay, you can define this like in W and G out and so on. So be careful when someone tells you a value, okay, we'll do some problems later"
+  }
+ }
+]

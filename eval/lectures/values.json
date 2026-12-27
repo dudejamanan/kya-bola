@@ -1,0 +1,3845 @@
+[
+ {
+  "at": 3.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It acquired some"
+  }
+ },
+ {
+  "at": 4.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "It acquired some color."
+  }
+ },
+ {
+  "at": 4.3,
+  "m": {
+   "event": "transcript.final",
+   "text": "It acquired some color.",
+   "start_s": 2.1,
+   "end_s": 4.2
+  },
+  "prism": [
+   0.734723687171936,
+   0.04237626865506172
+  ],
+  "prism_s": 0.48
+ },
+ {
+  "at": 6.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Uh-huh."
+  }
+ },
+ {
+  "at": 6.6,
+  "m": {
+   "event": "transcript.final",
+   "text": "Maha.",
+   "start_s": 5.14,
+   "end_s": 6.5
+  },
+  "prism": [
+   0.057808492332696915,
+   0.09656194597482681
+  ],
+  "prism_s": 0.39
+ },
+ {
+  "at": 7.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So"
+  }
+ },
+ {
+  "at": 8.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So can you see"
+  }
+ },
+ {
+  "at": 9.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So can you see what is"
+  }
+ },
+ {
+  "at": 9.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "So can you see what is."
+  }
+ },
+ {
+  "at": 9.8,
+  "m": {
+   "event": "transcript.final",
+   "text": "So can you see what is",
+   "start_s": 6.772,
+   "end_s": 9.7
+  },
+  "prism": [
+   0.06070142611861229,
+   0.053134772926568985
+  ],
+  "prism_s": 0.11
+ },
+ {
+  "at": 11.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Anything"
+  }
+ },
+ {
+  "at": 11.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Anything."
+  }
+ },
+ {
+  "at": 11.2,
+  "m": {
+   "event": "transcript.final",
+   "text": "Anything.",
+   "start_s": 9.7,
+   "end_s": 11.1
+  },
+  "prism": [
+   0.03762852028012276,
+   0.056515175849199295
+  ],
+  "prism_s": 0.13
+ },
+ {
+  "at": 11.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When"
+  }
+ },
+ {
+  "at": 12.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When there is darkness"
+  }
+ },
+ {
+  "at": 13.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When there is darkness."
+  }
+ },
+ {
+  "at": 13.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "When there is darkness.",
+   "start_s": 11.1,
+   "end_s": 13.0
+  },
+  "prism": [
+   0.4374038875102997,
+   0.04147137328982353
+  ],
+  "prism_s": 0.14
+ },
+ {
+  "at": 16.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When there is darkness"
+  }
+ },
+ {
+  "at": 16.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When there is darkness, can you see"
+  }
+ },
+ {
+  "at": 17.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When there is darkness, can you see anything"
+  }
+ },
+ {
+  "at": 17.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When there is darkness, can you see anything?"
+  }
+ },
+ {
+  "at": 17.8,
+  "m": {
+   "event": "transcript.final",
+   "text": "When there is darkness, can you see anything?",
+   "start_s": 14.58,
+   "end_s": 17.6
+  },
+  "prism": [
+   0.8124805092811584,
+   0.02952921763062477
+  ],
+  "prism_s": 0.18
+ },
+ {
+  "at": 19.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "You won't be able to see"
+  }
+ },
+ {
+  "at": 20.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "You won't be able to see."
+  }
+ },
+ {
+  "at": 20.2,
+  "m": {
+   "event": "transcript.final",
+   "text": "You won't be able to see.",
+   "start_s": 17.972,
+   "end_s": 20.0
+  },
+  "prism": [
+   0.07312023639678955,
+   0.09565459936857224
+  ],
+  "prism_s": 0.14
+ },
+ {
+  "at": 20.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When there"
+  }
+ },
+ {
+  "at": 21.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When there is light"
+  }
+ },
+ {
+  "at": 21.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When there is light you would be not"
+  }
+ },
+ {
+  "at": 22.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When there is light you would be not only able to"
+  }
+ },
+ {
+  "at": 23.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When there is light you would be not only able to see but"
+  }
+ },
+ {
+  "at": 23.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When there is light you would be not only able to see but you would also be able to"
+  }
+ },
+ {
+  "at": 24.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When there is light you would be not only able to see but you would also be able to see the"
+  }
+ },
+ {
+  "at": 25.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When there is light you would be not only able to see but you would also be able to see the color of it"
+  }
+ },
+ {
+  "at": 25.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "When there is light you would be not only able to see but you would also be able to see the color of it."
+  }
+ },
+ {
+  "at": 25.7,
+  "m": {
+   "event": "transcript.final",
+   "text": "When there is light, you would be not only able to see, but you would also be able to see the color of it.",
+   "start_s": 20.0,
+   "end_s": 25.5
+  },
+  "prism": [
+   0.9310265779495239,
+   0.03103443793952465
+  ],
+  "prism_s": 0.13
+ },
+ {
+  "at": 26.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because in darkne"
+  }
+ },
+ {
+  "at": 27.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because in darkness maybe you can"
+  }
+ },
+ {
+  "at": 28.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because in darkness maybe you can touch and feel"
+  }
+ },
+ {
+  "at": 28.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because in darkness maybe you can touch and feel this"
+  }
+ },
+ {
+  "at": 29.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because in darkness maybe you can touch and feel this is table that"
+  }
+ },
+ {
+  "at": 30.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because in darkness maybe you can touch and feel this is table that is cherrowed this"
+  }
+ },
+ {
+  "at": 30.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because in darkness maybe you can touch and feel this is table that is cherrowed this is door"
+  }
+ },
+ {
+  "at": 31.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because in darkness maybe you can touch and feel this is table that is cherrowed this is door. But can you tell me"
+  }
+ },
+ {
+  "at": 32.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because in darkness maybe you can touch and feel this is table that is cherrowed this is door. But can you tell me the color"
+  }
+ },
+ {
+  "at": 32.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because in darkness maybe you can touch and feel this is table that is cherrowed this is door. But can you tell me the color in darkness"
+  }
+ },
+ {
+  "at": 33.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Because in darkness maybe you can touch and feel this is table that is cherrowed this is door. But can you tell me the color in darkness?"
+  }
+ },
+ {
+  "at": 33.3,
+  "m": {
+   "event": "transcript.final",
+   "text": "Because in darkness maybe you can touch and feel this is table, that is chair, this is door. But can you tell me the color in darkness?",
+   "start_s": 25.5,
+   "end_s": 33.0
+  },
+  "prism": [
+   0.6322083473205566,
+   0.043605707585811615
+  ],
+  "prism_s": 0.15
+ },
+ {
+  "at": 34.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "You won't be able to"
+  }
+ },
+ {
+  "at": 35.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "You won't be able to identify the"
+  }
+ },
+ {
+  "at": 36.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "You won't be able to identify the right"
+  }
+ },
+ {
+  "at": 36.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "You won't be able to identify the right so what I will"
+  }
+ },
+ {
+  "at": 37.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "You won't be able to identify the right so what I will do for example"
+  }
+ },
+ {
+  "at": 38.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "You won't be able to identify the right so what I will do for example I am"
+  }
+ },
+ {
+  "at": 39.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "You won't be able to identify the right so what I will do for example I am Mishra"
+  }
+ },
+ {
+  "at": 39.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "You won't be able to identify the right so what I will do for example I am Mishra I say"
+  }
+ },
+ {
+  "at": 40.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "You won't be able to identify the right so what I will do for example I am Mishra I say that weak fel"
+  }
+ },
+ {
+  "at": 40.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "You won't be able to identify the right so what I will do for example I am Mishra I say that weak fellow you know has"
+  }
+ },
+ {
+  "at": 41.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "You won't be able to identify the right so what I will do for example I am Mishra I say that weak fellow you know has signed"
+  }
+ },
+ {
+  "at": 42.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "You won't be able to identify the right so what I will do for example I am Mishra I say that weak fellow you know has signed now I will te"
+  }
+ },
+ {
+  "at": 42.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "You won't be able to identify the right so what I will do for example I am Mishra I say that weak fellow you know has signed now I will teach him a lesson"
+  }
+ },
+ {
+  "at": 44.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "You won't be able to identify the right so what I will do for example I am Mishra I say that weak fellow you know has signed now I will teach him a lesson Vejawar"
+  }
+ },
+ {
+  "at": 44.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "You won't be able to identify the right so what I will do for example I am Mishra I say that weak fellow you know has signed now I will teach him a lesson Vejawar."
+  }
+ },
+ {
+  "at": 44.3,
+  "m": {
+   "event": "transcript.final",
+   "text": "You won't be able to identify the correct. Right? So what I will do, for example, I am a mischievous fellow, I say, that weak fellow you know has signed. Now I will teach him a lesson. Vejawa.",
+   "start_s": 33.108,
+   "end_s": 44.0
+  },
+  "prism": [
+   0.04977056011557579,
+   0.08447328954935074
+  ],
+  "prism_s": 0.1
+ },
+ {
+  "at": 47.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Are able to follow"
+  }
+ },
+ {
+  "at": 48.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Are able to follow whether I will win"
+  }
+ },
+ {
+  "at": 48.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Are able to follow whether I will win or he will"
+  }
+ },
+ {
+  "at": 49.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Are able to follow whether I will win or he will win is a"
+  }
+ },
+ {
+  "at": 49.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Are able to follow whether I will win or he will win is a different story"
+  }
+ },
+ {
+  "at": 50.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Are able to follow whether I will win or he will win is a different story. But the question is"
+  }
+ },
+ {
+  "at": 51.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Are able to follow whether I will win or he will win is a different story. But the question is why did you"
+  }
+ },
+ {
+  "at": 51.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Are able to follow whether I will win or he will win is a different story. But the question is why did you back out"
+  }
+ },
+ {
+  "at": 53.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Are able to follow whether I will win or he will win is a different story. But the question is why did you back out from that peace"
+  }
+ },
+ {
+  "at": 53.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Are able to follow whether I will win or he will win is a different story. But the question is why did you back out from that peaceful agreement"
+  }
+ },
+ {
+  "at": 54.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Are able to follow whether I will win or he will win is a different story. But the question is why did you back out from that peaceful agreement?"
+  }
+ },
+ {
+  "at": 54.8,
+  "m": {
+   "event": "transcript.final",
+   "text": "Are able to follow. Whether I will win or he will win is a different story. But the question is why did you back out from that peaceful agreement?",
+   "start_s": 45.908,
+   "end_s": 54.4
+  },
+  "prism": [
+   0.07974841445684433,
+   0.038386136293411255
+  ],
+  "prism_s": 0.14
+ },
+ {
+  "at": 56.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Are you able to follow"
+  }
+ },
+ {
+  "at": 57.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Are you able to follow my question"
+  }
+ },
+ {
+  "at": 57.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Are you able to follow my question? That"
+  }
+ },
+ {
+  "at": 58.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Are you able to follow my question? That means you"
+  }
+ },
+ {
+  "at": 59.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Are you able to follow my question? That means you felt that you"
+  }
+ },
+ {
+  "at": 59.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Are you able to follow my question? That means you felt that you need not"
+  }
+ },
+ {
+  "at": 60.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Are you able to follow my question? That means you felt that you need not be honest"
+  }
+ },
+ {
+  "at": 60.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Are you able to follow my question? That means you felt that you need not be honest, tru"
+  }
+ },
+ {
+  "at": 61.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Are you able to follow my question? That means you felt that you need not be honest, true, com"
+  }
+ },
+ {
+  "at": 62.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Are you able to follow my question? That means you felt that you need not be honest, true, committed"
+  }
+ },
+ {
+  "at": 63.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Are you able to follow my question? That means you felt that you need not be honest, true, committed, restrict your"
+  }
+ },
+ {
+  "at": 63.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Are you able to follow my question? That means you felt that you need not be honest, true, committed, restrict yourself to the"
+  }
+ },
+ {
+  "at": 64.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Are you able to follow my question? That means you felt that you need not be honest, true, committed, restrict yourself to the promises"
+  }
+ },
+ {
+  "at": 64.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Are you able to follow my question? That means you felt that you need not be honest, true, committed, restrict yourself to the promises made. You"
+  }
+ },
+ {
+  "at": 65.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Are you able to follow my question? That means you felt that you need not be honest, true, committed, restrict yourself to the promises made. You can break them"
+  }
+ },
+ {
+  "at": 66.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Are you able to follow my question? That means you felt that you need not be honest, true, committed, restrict yourself to the promises made. You can break them and later say"
+  }
+ },
+ {
+  "at": 67.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Are you able to follow my question? That means you felt that you need not be honest, true, committed, restrict yourself to the promises made. You can break them and later say, let"
+  }
+ },
+ {
+  "at": 68.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Are you able to follow my question? That means you felt that you need not be honest, true, committed, restrict yourself to the promises made. You can break them and later say, let's say he"
+  }
+ },
+ {
+  "at": 68.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Are you able to follow my question? That means you felt that you need not be honest, true, committed, restrict yourself to the promises made. You can break them and later say, let's say he wins the war"
+  }
+ },
+ {
+  "at": 69.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Are you able to follow my question? That means you felt that you need not be honest, true, committed, restrict yourself to the promises made. You can break them and later say, let's say he wins the war. Let's say I am sorry"
+  }
+ },
+ {
+  "at": 69.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Are you able to follow my question? That means you felt that you need not be honest, true, committed, restrict yourself to the promises made. You can break them and later say, let's say he wins the war. Let's say I am sorry I"
+  }
+ },
+ {
+  "at": 70.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Are you able to follow my question? That means you felt that you need not be honest, true, committed, restrict yourself to the promises made. You can break them and later say, let's say he wins the war. Let's say I am sorry I misunderstood you"
+  }
+ },
+ {
+  "at": 71.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Are you able to follow my question? That means you felt that you need not be honest, true, committed, restrict yourself to the promises made. You can break them and later say, let's say he wins the war. Let's say I am sorry I misunderstood you. Please forgive"
+  }
+ },
+ {
+  "at": 71.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Are you able to follow my question? That means you felt that you need not be honest, true, committed, restrict yourself to the promises made. You can break them and later say, let's say he wins the war. Let's say I am sorry I misunderstood you. Please forgive me. Once again"
+  }
+ },
+ {
+  "at": 73.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Are you able to follow my question? That means you felt that you need not be honest, true, committed, restrict yourself to the promises made. You can break them and later say, let's say he wins the war. Let's say I am sorry I misunderstood you. Please forgive me. Once again, let us enter in"
+  }
+ },
+ {
+  "at": 73.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Are you able to follow my question? That means you felt that you need not be honest, true, committed, restrict yourself to the promises made. You can break them and later say, let's say he wins the war. Let's say I am sorry I misunderstood you. Please forgive me. Once again, let us enter into a peaceful"
+  }
+ },
+ {
+  "at": 73.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Are you able to follow my question? That means you felt that you need not be honest, true, committed, restrict yourself to the promises made. You can break them and later say, let's say he wins the war. Let's say I am sorry I misunderstood you. Please forgive me. Once again, let us enter into a peaceful agreement."
+  }
+ },
+ {
+  "at": 74.2,
+  "m": {
+   "event": "transcript.final",
+   "text": "Are you able to follow my question?\nThat means you felt that you need not be honest, true, committed, restrict yourself to the promises made, you can break them and later say, oh let's say he wins the war, I'll say I'm sorry I misunderstood you, please forgive me, once again let us enter into a peaceful agreement.\nWhat?",
+   "start_s": 54.964,
+   "end_s": 73.7
+  },
+  "prism": [
+   0.26575762033462524,
+   0.03131810575723648
+  ],
+  "prism_s": 0.12
+ },
+ {
+  "at": 74.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "What nonsen"
+  }
+ },
+ {
+  "at": 75.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "What nonsense is this"
+  }
+ },
+ {
+  "at": 75.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "What nonsense is this?"
+  }
+ },
+ {
+  "at": 75.5,
+  "m": {
+   "event": "transcript.final",
+   "text": "What nonsense is this?",
+   "start_s": 73.4,
+   "end_s": 75.4
+  },
+  "prism": [
+   0.05863068997859955,
+   0.05687218904495239
+  ],
+  "prism_s": 0.15
+ },
+ {
+  "at": 76.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I have"
+  }
+ },
+ {
+  "at": 77.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I have violated it"
+  }
+ },
+ {
+  "at": 78.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I have violated it first. I"
+  }
+ },
+ {
+  "at": 78.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I have violated it first. I know very well"
+  }
+ },
+ {
+  "at": 79.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I have violated it first. I know very well. I had the"
+  }
+ },
+ {
+  "at": 80.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I have violated it first. I know very well. I had the opinion that"
+  }
+ },
+ {
+  "at": 80.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I have violated it first. I know very well. I had the opinion that I will be able to"
+  }
+ },
+ {
+  "at": 81.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I have violated it first. I know very well. I had the opinion that I will be able to win"
+  }
+ },
+ {
+  "at": 81.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I have violated it first. I know very well. I had the opinion that I will be able to win, but fin"
+  }
+ },
+ {
+  "at": 82.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I have violated it first. I know very well. I had the opinion that I will be able to win, but finally when I"
+  }
+ },
+ {
+  "at": 83.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I have violated it first. I know very well. I had the opinion that I will be able to win, but finally when I lost,"
+  }
+ },
+ {
+  "at": 83.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I have violated it first. I know very well. I had the opinion that I will be able to win, but finally when I lost, they will say, no"
+  }
+ },
+ {
+  "at": 84.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I have violated it first. I know very well. I had the opinion that I will be able to win, but finally when I lost, they will say, no, no, the origin"
+  }
+ },
+ {
+  "at": 85.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I have violated it first. I know very well. I had the opinion that I will be able to win, but finally when I lost, they will say, no, no, the original agreement stand"
+  }
+ },
+ {
+  "at": 85.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I have violated it first. I know very well. I had the opinion that I will be able to win, but finally when I lost, they will say, no, no, the original agreement stands, I am sorry"
+  }
+ },
+ {
+  "at": 86.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I have violated it first. I know very well. I had the opinion that I will be able to win, but finally when I lost, they will say, no, no, the original agreement stands, I am sorry, some fellows"
+  }
+ },
+ {
+  "at": 87.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I have violated it first. I know very well. I had the opinion that I will be able to win, but finally when I lost, they will say, no, no, the original agreement stands, I am sorry, some fellows, you know, misguide"
+  }
+ },
+ {
+  "at": 87.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I have violated it first. I know very well. I had the opinion that I will be able to win, but finally when I lost, they will say, no, no, the original agreement stands, I am sorry, some fellows, you know, misguided me I have ex"
+  }
+ },
+ {
+  "at": 88.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I have violated it first. I know very well. I had the opinion that I will be able to win, but finally when I lost, they will say, no, no, the original agreement stands, I am sorry, some fellows, you know, misguided me I have extremely sorry. We"
+  }
+ },
+ {
+  "at": 88.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I have violated it first. I know very well. I had the opinion that I will be able to win, but finally when I lost, they will say, no, no, the original agreement stands, I am sorry, some fellows, you know, misguided me I have extremely sorry. We are friends"
+  }
+ },
+ {
+  "at": 89.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I have violated it first. I know very well. I had the opinion that I will be able to win, but finally when I lost, they will say, no, no, the original agreement stands, I am sorry, some fellows, you know, misguided me I have extremely sorry. We are friends."
+  }
+ },
+ {
+  "at": 89.8,
+  "m": {
+   "event": "transcript.final",
+   "text": "I have violated it first. I know very well. I had the opinion that I will be able to win. But finally when I lost, then I say, no no, the original agreement stands. I am sorry. Some fellows you know misguided me. I am extremely sorry. We are friends.",
+   "start_s": 75.668,
+   "end_s": 89.4
+  },
+  "prism": [
+   0.03547384962439537,
+   0.03011459670960903
+  ],
+  "prism_s": 0.14
+ },
+ {
+  "at": 90.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Meanwhile"
+  }
+ },
+ {
+  "at": 91.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Meanwhile five hundred or"
+  }
+ },
+ {
+  "at": 92.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Meanwhile five hundred or five thousand or"
+  }
+ },
+ {
+  "at": 92.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Meanwhile five hundred or five thousand or ten thousand people"
+  }
+ },
+ {
+  "at": 93.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Meanwhile five hundred or five thousand or ten thousand people have died"
+  }
+ },
+ {
+  "at": 93.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Meanwhile five hundred or five thousand or ten thousand people have died."
+  }
+ },
+ {
+  "at": 93.7,
+  "m": {
+   "event": "transcript.final",
+   "text": "Meanwhile 500 or 5000 or 10000 people have died.",
+   "start_s": 89.652,
+   "end_s": 93.5
+  },
+  "prism": [
+   0.06560413539409637,
+   0.0501086488366127
+  ],
+  "prism_s": 0.12
+ },
+ {
+  "at": 94.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Their children have become"
+  }
+ },
+ {
+  "at": 95.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Their children have become our funds"
+  }
+ },
+ {
+  "at": 96.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Their children have become our funds."
+  }
+ },
+ {
+  "at": 96.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "Their children have become orphans.",
+   "start_s": 93.5,
+   "end_s": 95.8
+  },
+  "prism": [
+   0.061925604939460754,
+   0.04761649668216705
+  ],
+  "prism_s": 0.14
+ },
+ {
+  "at": 97.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Their wives or"
+  }
+ },
+ {
+  "at": 97.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Their wives or spouses"
+  }
+ },
+ {
+  "at": 98.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Their wives or spouses whichever way that you"
+  }
+ },
+ {
+  "at": 99.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Their wives or spouses whichever way that you put it"
+  }
+ },
+ {
+  "at": 99.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Their wives or spouses whichever way that you put it have become"
+  }
+ },
+ {
+  "at": 100.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Their wives or spouses whichever way that you put it have become uh I"
+  }
+ },
+ {
+  "at": 101.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Their wives or spouses whichever way that you put it have become uh I mean"
+  }
+ },
+ {
+  "at": 101.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Their wives or spouses whichever way that you put it have become uh I mean got their"
+  }
+ },
+ {
+  "at": 102.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Their wives or spouses whichever way that you put it have become uh I mean got their families distur"
+  }
+ },
+ {
+  "at": 103.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Their wives or spouses whichever way that you put it have become uh I mean got their families disturbed"
+  }
+ },
+ {
+  "at": 103.3,
+  "m": {
+   "event": "transcript.final",
+   "text": "Their wives or spouses, whichever way that you put it, have become, uh, I mean, uh, got their families disturbed.",
+   "start_s": 95.8,
+   "end_s": 103.0
+  },
+  "prism": [
+   0.36101600527763367,
+   0.03699875250458717
+  ],
+  "prism_s": 0.13
+ },
+ {
+  "at": 103.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Who's going"
+  }
+ },
+ {
+  "at": 104.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Who's going to pay the price"
+  }
+ },
+ {
+  "at": 105.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Who's going to pay the price for that"
+  }
+ },
+ {
+  "at": 105.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Who's going to pay the price for that? One"
+  }
+ },
+ {
+  "at": 106.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Who's going to pay the price for that? One single person"
+  }
+ },
+ {
+  "at": 106.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Who's going to pay the price for that? One single person's madness"
+  }
+ },
+ {
+  "at": 107.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Who's going to pay the price for that? One single person's madness can make"
+  }
+ },
+ {
+  "at": 108.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Who's going to pay the price for that? One single person's madness can make the nation"
+  }
+ },
+ {
+  "at": 108.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Who's going to pay the price for that? One single person's madness can make the nation or the"
+  }
+ },
+ {
+  "at": 109.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Who's going to pay the price for that? One single person's madness can make the nation or the race pay"
+  }
+ },
+ {
+  "at": 110.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Who's going to pay the price for that? One single person's madness can make the nation or the race pay the price"
+  }
+ },
+ {
+  "at": 110.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Who's going to pay the price for that? One single person's madness can make the nation or the race pay the price. Are able to"
+  }
+ },
+ {
+  "at": 111.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Who's going to pay the price for that? One single person's madness can make the nation or the race pay the price. Are able to understand that"
+  }
+ },
+ {
+  "at": 112.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Who's going to pay the price for that? One single person's madness can make the nation or the race pay the price. Are able to understand that?"
+  }
+ },
+ {
+  "at": 112.3,
+  "m": {
+   "event": "transcript.final",
+   "text": "Who is going to pay the price for that? One single person's madness can make the nation or the race pay the price. Are you able to understand that?",
+   "start_s": 103.0,
+   "end_s": 112.0
+  },
+  "prism": [
+   0.37187322974205017,
+   0.03229112550616264
+  ],
+  "prism_s": 0.11
+ },
+ {
+  "at": 115.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "These values"
+  }
+ },
+ {
+  "at": 115.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "These values which we are talking"
+  }
+ },
+ {
+  "at": 116.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "These values which we are talking about"
+  }
+ },
+ {
+  "at": 117.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "These values which we are talking about, if you have"
+  }
+ },
+ {
+  "at": 118.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "These values which we are talking about, if you have them, it will lift"
+  }
+ },
+ {
+  "at": 119.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "These values which we are talking about, if you have them, it will lift you up"
+  }
+ },
+ {
+  "at": 119.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "These values which we are talking about, if you have them, it will lift you up. If you don't"
+  }
+ },
+ {
+  "at": 120.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "These values which we are talking about, if you have them, it will lift you up. If you don't have them,"
+  }
+ },
+ {
+  "at": 121.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "These values which we are talking about, if you have them, it will lift you up. If you don't have them, it creates"
+  }
+ },
+ {
+  "at": 121.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "These values which we are talking about, if you have them, it will lift you up. If you don't have them, it creates a vacuum"
+  }
+ },
+ {
+  "at": 121.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "These values which we are talking about, if you have them, it will lift you up. If you don't have them, it creates a vacuum."
+  }
+ },
+ {
+  "at": 122.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "These values which we are talking about, if you have them, it will lift you up. If you don't have them, it creates a vacuum.",
+   "start_s": 113.716,
+   "end_s": 121.8
+  },
+  "prism": [
+   0.4101507365703583,
+   0.02601528912782669
+  ],
+  "prism_s": 0.1
+ },
+ {
+  "at": 123.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "What I suggest is"
+  }
+ },
+ {
+  "at": 123.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "What I suggest is if you don't mind"
+  }
+ },
+ {
+  "at": 125.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "What I suggest is if you don't mind, kindly open"
+  }
+ },
+ {
+  "at": 125.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "What I suggest is if you don't mind, kindly open the cur"
+  }
+ },
+ {
+  "at": 126.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "What I suggest is if you don't mind, kindly open the curtain a little"
+  }
+ },
+ {
+  "at": 126.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "What I suggest is if you don't mind, kindly open the curtain a little."
+  }
+ },
+ {
+  "at": 127.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "What I suggest is if you don't mind, kindly open the curtain a little.",
+   "start_s": 121.8,
+   "end_s": 126.6
+  },
+  "prism": [
+   0.039831992238759995,
+   0.0477946475148201
+  ],
+  "prism_s": 0.73
+ },
+ {
+  "at": 128.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And swi"
+  }
+ },
+ {
+  "at": 128.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And switch off that"
+  }
+ },
+ {
+  "at": 128.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And switch off that light. At least that"
+  }
+ },
+ {
+  "at": 129.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And switch off that light. At least that light is"
+  }
+ },
+ {
+  "at": 129.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And switch off that light. At least that light is disturbing me"
+  }
+ },
+ {
+  "at": 130.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And switch off that light. At least that light is disturbing me. Maybe it's not"
+  }
+ },
+ {
+  "at": 131.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And switch off that light. At least that light is disturbing me. Maybe it's not disturbing you"
+  }
+ },
+ {
+  "at": 132.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And switch off that light. At least that light is disturbing me. Maybe it's not disturbing you."
+  }
+ },
+ {
+  "at": 133.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And switch off that light. At least that light is disturbing me. Maybe it's not disturbing you. Jub open so"
+  }
+ },
+ {
+  "at": 133.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And switch off that light. At least that light is disturbing me. Maybe it's not disturbing you. Jub open so that you have some more"
+  }
+ },
+ {
+  "at": 135.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And switch off that light. At least that light is disturbing me. Maybe it's not disturbing you. Jub open so that you have some more light"
+  }
+ },
+ {
+  "at": 135.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "And switch off that light. At least that light is disturbing me. Maybe it's not disturbing you. Jub open so that you have some more light."
+  }
+ },
+ {
+  "at": 135.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "And switch off that light. At least that light is disturbing me. Maybe it's not disturbing you. And just open so that you have some more light.",
+   "start_s": 126.6,
+   "end_s": 134.6
+  },
+  "prism": [
+   0.04837258160114288,
+   0.031535010784864426
+  ],
+  "prism_s": 0.29
+ },
+ {
+  "at": 136.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Now from this side"
+  }
+ },
+ {
+  "at": 137.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Now from this side from this side"
+  }
+ },
+ {
+  "at": 138.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Now from this side from this side,"
+  }
+ },
+ {
+  "at": 138.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Now from this side from this side, pull it that side"
+  }
+ },
+ {
+  "at": 138.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Now from this side from this side, pull it that side."
+  }
+ },
+ {
+  "at": 139.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "Now from this side, from this side, pull it that side.",
+   "start_s": 135.38,
+   "end_s": 138.9
+  },
+  "prism": [
+   0.19251978397369385,
+   0.027026021853089333
+  ],
+  "prism_s": 0.09
+ },
+ {
+  "at": 140.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Now that's all that"
+  }
+ },
+ {
+  "at": 140.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Now that's all that that light should"
+  }
+ },
+ {
+  "at": 141.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Now that's all that that light should be switch"
+  }
+ },
+ {
+  "at": 142.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Now that's all that that light should be switch off the light"
+  }
+ },
+ {
+  "at": 142.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Now that's all that that light should be switch off the light that's all okay"
+  }
+ },
+ {
+  "at": 144.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Now that's all that that light should be switch off the light that's all okay you are comfortable"
+  }
+ },
+ {
+  "at": 145.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Now that's all that that light should be switch off the light that's all okay you are comfortable because"
+  }
+ },
+ {
+  "at": 146.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Now that's all that that light should be switch off the light that's all okay you are comfortable because the presentation"
+  }
+ },
+ {
+  "at": 147.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Now that's all that that light should be switch off the light that's all okay you are comfortable because the presentation I am going to"
+  }
+ },
+ {
+  "at": 148.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Now that's all that that light should be switch off the light that's all okay you are comfortable because the presentation I am going to leave it with you"
+  }
+ },
+ {
+  "at": 148.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Now that's all that that light should be switch off the light that's all okay you are comfortable because the presentation I am going to leave it with you so"
+  }
+ },
+ {
+  "at": 149.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Now that's all that that light should be switch off the light that's all okay you are comfortable because the presentation I am going to leave it with you so don't write down"
+  }
+ },
+ {
+  "at": 149.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Now that's all that that light should be switch off the light that's all okay you are comfortable because the presentation I am going to leave it with you so don't write down anything from"
+  }
+ },
+ {
+  "at": 150.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Now that's all that that light should be switch off the light that's all okay you are comfortable because the presentation I am going to leave it with you so don't write down anything from what is"
+  }
+ },
+ {
+  "at": 151.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Now that's all that that light should be switch off the light that's all okay you are comfortable because the presentation I am going to leave it with you so don't write down anything from what is appearing on"
+  }
+ },
+ {
+  "at": 151.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Now that's all that that light should be switch off the light that's all okay you are comfortable because the presentation I am going to leave it with you so don't write down anything from what is appearing on the screen"
+  }
+ },
+ {
+  "at": 152.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Now that's all that that light should be switch off the light that's all okay you are comfortable because the presentation I am going to leave it with you so don't write down anything from what is appearing on the screen from a"
+  }
+ },
+ {
+  "at": 153.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Now that's all that that light should be switch off the light that's all okay you are comfortable because the presentation I am going to leave it with you so don't write down anything from what is appearing on the screen from a lecture if you want"
+  }
+ },
+ {
+  "at": 153.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Now that's all that that light should be switch off the light that's all okay you are comfortable because the presentation I am going to leave it with you so don't write down anything from what is appearing on the screen from a lecture if you want it is all right you can"
+  }
+ },
+ {
+  "at": 154.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Now that's all that that light should be switch off the light that's all okay you are comfortable because the presentation I am going to leave it with you so don't write down anything from what is appearing on the screen from a lecture if you want it is all right you can feel free"
+  }
+ },
+ {
+  "at": 155.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Now that's all that that light should be switch off the light that's all okay you are comfortable because the presentation I am going to leave it with you so don't write down anything from what is appearing on the screen from a lecture if you want it is all right you can feel free and note down"
+  }
+ },
+ {
+  "at": 155.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Now that's all that that light should be switch off the light that's all okay you are comfortable because the presentation I am going to leave it with you so don't write down anything from what is appearing on the screen from a lecture if you want it is all right you can feel free and note down so"
+  }
+ },
+ {
+  "at": 156.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Now that's all that that light should be switch off the light that's all okay you are comfortable because the presentation I am going to leave it with you so don't write down anything from what is appearing on the screen from a lecture if you want it is all right you can feel free and note down so the"
+  }
+ },
+ {
+  "at": 157.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Now that's all that that light should be switch off the light that's all okay you are comfortable because the presentation I am going to leave it with you so don't write down anything from what is appearing on the screen from a lecture if you want it is all right you can feel free and note down so the basic difficul"
+  }
+ },
+ {
+  "at": 157.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Now that's all that that light should be switch off the light that's all okay you are comfortable because the presentation I am going to leave it with you so don't write down anything from what is appearing on the screen from a lecture if you want it is all right you can feel free and note down so the basic difficulty with the human."
+  }
+ },
+ {
+  "at": 157.9,
+  "m": {
+   "event": "transcript.final",
+   "text": "Ah, that's all. That that light should be switched off the light. Ah, that's all. Okay. You are comfortable? Because the presentation I am going to leave it with you. So don't write down anything from what is appearing on the screen. From my lecture if you want, it's all right. You can feel free and note down. So, the basic difficulty with the human",
+   "start_s": 138.9,
+   "end_s": 157.3
+  },
+  "prism": [
+   0.09264030307531357,
+   0.07494968920946121
+  ],
+  "prism_s": 0.12
+ },
+ {
+  "at": 158.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Human mind is"
+  }
+ },
+ {
+  "at": 159.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Human mind is it always"
+  }
+ },
+ {
+  "at": 159.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Human mind is it always wants varie"
+  }
+ },
+ {
+  "at": 160.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Human mind is it always wants variety"
+  }
+ },
+ {
+  "at": 160.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Human mind is it always wants variety."
+  }
+ },
+ {
+  "at": 160.8,
+  "m": {
+   "event": "transcript.final",
+   "text": "Human mind is, it always wants variety.",
+   "start_s": 157.2,
+   "end_s": 160.5
+  },
+  "prism": [
+   0.18796853721141815,
+   0.04206128418445587
+  ],
+  "prism_s": 0.32
+ },
+ {
+  "at": 161.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If you don't mind"
+  }
+ },
+ {
+  "at": 162.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If you don't mind,"
+  }
+ },
+ {
+  "at": 163.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If you don't mind, why don't you sit"
+  }
+ },
+ {
+  "at": 163.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If you don't mind, why don't you sit somewhere"
+  }
+ },
+ {
+  "at": 164.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If you don't mind, why don't you sit somewhere because"
+  }
+ },
+ {
+  "at": 165.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If you don't mind, why don't you sit somewhere because from"
+  }
+ },
+ {
+  "at": 165.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If you don't mind, why don't you sit somewhere because from very near I can"
+  }
+ },
+ {
+  "at": 166.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If you don't mind, why don't you sit somewhere because from very near I can't read"
+  }
+ },
+ {
+  "at": 166.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If you don't mind, why don't you sit somewhere because from very near I can't read. I mean"
+  }
+ },
+ {
+  "at": 167.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If you don't mind, why don't you sit somewhere because from very near I can't read. I mean the di"
+  }
+ },
+ {
+  "at": 168.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If you don't mind, why don't you sit somewhere because from very near I can't read. I mean the dimensions of"
+  }
+ },
+ {
+  "at": 168.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If you don't mind, why don't you sit somewhere because from very near I can't read. I mean the dimensions of this room"
+  }
+ },
+ {
+  "at": 169.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If you don't mind, why don't you sit somewhere because from very near I can't read. I mean the dimensions of this room are little inconveni"
+  }
+ },
+ {
+  "at": 170.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If you don't mind, why don't you sit somewhere because from very near I can't read. I mean the dimensions of this room are little inconvenient. You"
+  }
+ },
+ {
+  "at": 171.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If you don't mind, why don't you sit somewhere because from very near I can't read. I mean the dimensions of this room are little inconvenient. You can sit here"
+  }
+ },
+ {
+  "at": 171.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If you don't mind, why don't you sit somewhere because from very near I can't read. I mean the dimensions of this room are little inconvenient. You can sit here."
+  }
+ },
+ {
+  "at": 171.5,
+  "m": {
+   "event": "transcript.final",
+   "text": "If you don't mind, why don't you sit somewhere? Because from very near I can't read. I mean the dimensions of this room are a little inconvenient. You can sit here.",
+   "start_s": 160.5,
+   "end_s": 171.2
+  },
+  "prism": [
+   0.0464656800031662,
+   0.028699206188321114
+  ],
+  "prism_s": 0.52
+ },
+ {
+  "at": 172.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "You can sit here any"
+  }
+ },
+ {
+  "at": 172.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "You can sit here anywhere you like"
+  }
+ },
+ {
+  "at": 173.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "You can sit here anywhere you like."
+  }
+ },
+ {
+  "at": 173.3,
+  "m": {
+   "event": "transcript.final",
+   "text": "You can sit here anywhere you like.",
+   "start_s": 170.9,
+   "end_s": 173.2
+  },
+  "prism": [
+   0.0393635593354702,
+   0.0341089703142643
+  ],
+  "prism_s": 0.13
+ },
+ {
+  "at": 174.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "There are no such thing"
+  }
+ },
+ {
+  "at": 175.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "There are no such thing as"
+  }
+ },
+ {
+  "at": 175.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "There are no such thing as ladies seats and"
+  }
+ },
+ {
+  "at": 176.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "There are no such thing as ladies seats and gent seats"
+  }
+ },
+ {
+  "at": 177.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "There are no such thing as ladies seats and gent seats here, isn't it?"
+  }
+ },
+ {
+  "at": 177.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "There are no such thing as ladies seats and gent seats here, isn't it? Okay."
+  }
+ },
+ {
+  "at": 178.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "There are no such thing as ladies seats and gent seats here, isn't it? Okay. Right? So"
+  }
+ },
+ {
+  "at": 179.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "There are no such thing as ladies seats and gent seats here, isn't it? Okay. Right? So the human mind"
+  }
+ },
+ {
+  "at": 180.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "There are no such thing as ladies seats and gent seats here, isn't it? Okay. Right? So the human mind wants"
+  }
+ },
+ {
+  "at": 181.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "There are no such thing as ladies seats and gent seats here, isn't it? Okay. Right? So the human mind wants variety"
+  }
+ },
+ {
+  "at": 181.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "There are no such thing as ladies seats and gent seats here, isn't it? Okay. Right? So the human mind wants variety."
+  }
+ },
+ {
+  "at": 181.3,
+  "m": {
+   "event": "transcript.final",
+   "text": "There are no such thing as ladies seats and gents seats here, isn't it? Okay, right? So, the human mind wants variety.",
+   "start_s": 173.2,
+   "end_s": 181.1
+  },
+  "prism": [
+   0.2871161997318268,
+   0.033934712409973145
+  ],
+  "prism_s": 0.13
+ },
+ {
+  "at": 182.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If I give you"
+  }
+ },
+ {
+  "at": 183.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If I give you something"
+  }
+ },
+ {
+  "at": 183.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If I give you something, if I if"
+  }
+ },
+ {
+  "at": 184.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If I give you something, if I if I deny"
+  }
+ },
+ {
+  "at": 185.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If I give you something, if I if I deny, you feel"
+  }
+ },
+ {
+  "at": 185.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If I give you something, if I if I deny, you feel worried"
+  }
+ },
+ {
+  "at": 186.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If I give you something, if I if I deny, you feel worried. If I give you"
+  }
+ },
+ {
+  "at": 187.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If I give you something, if I if I deny, you feel worried. If I give you, you are"
+  }
+ },
+ {
+  "at": 187.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If I give you something, if I if I deny, you feel worried. If I give you, you are happy"
+  }
+ },
+ {
+  "at": 188.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If I give you something, if I if I deny, you feel worried. If I give you, you are happy. The moment you"
+  }
+ },
+ {
+  "at": 188.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If I give you something, if I if I deny, you feel worried. If I give you, you are happy. The moment you taste it"
+  }
+ },
+ {
+  "at": 189.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If I give you something, if I if I deny, you feel worried. If I give you, you are happy. The moment you taste it or have it,"
+  }
+ },
+ {
+  "at": 190.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If I give you something, if I if I deny, you feel worried. If I give you, you are happy. The moment you taste it or have it, you immediately"
+  }
+ },
+ {
+  "at": 190.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If I give you something, if I if I deny, you feel worried. If I give you, you are happy. The moment you taste it or have it, you immediately want more"
+  }
+ },
+ {
+  "at": 191.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If I give you something, if I if I deny, you feel worried. If I give you, you are happy. The moment you taste it or have it, you immediately want more variety"
+  }
+ },
+ {
+  "at": 191.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If I give you something, if I if I deny, you feel worried. If I give you, you are happy. The moment you taste it or have it, you immediately want more variety."
+  }
+ },
+ {
+  "at": 192.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "If I give you something, if I if I deny, you feel worried. If I give you, you are happy. The moment you taste it or have it, you immediately want more variety.",
+   "start_s": 181.268,
+   "end_s": 191.5
+  },
+  "prism": [
+   0.22554051876068115,
+   0.026946691796183586
+  ],
+  "prism_s": 0.1
+ },
+ {
+  "at": 193.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Yes or no?"
+  }
+ },
+ {
+  "at": 193.2,
+  "m": {
+   "event": "transcript.final",
+   "text": "Yes or no?",
+   "start_s": 191.636,
+   "end_s": 193.1
+  },
+  "prism": [
+   0.041271667927503586,
+   0.046290550380945206
+  ],
+  "prism_s": 0.1
+ },
+ {
+  "at": 194.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Bhookh"
+  }
+ },
+ {
+  "at": 195.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Bhookh lag raha hai aapko"
+  }
+ },
+ {
+  "at": 195.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Bhookh lag raha hai aapko you are feeling hungry"
+  }
+ },
+ {
+  "at": 197.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Bhookh lag raha hai aapko you are feeling hungry I give you some food"
+  }
+ },
+ {
+  "at": 198.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Bhookh lag raha hai aapko you are feeling hungry I give you some food let's say I give you"
+  }
+ },
+ {
+  "at": 199.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Bhookh lag raha hai aapko you are feeling hungry I give you some food let's say I give you one poori"
+  }
+ },
+ {
+  "at": 199.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Bhookh lag raha hai aapko you are feeling hungry I give you some food let's say I give you one poori you eat that po"
+  }
+ },
+ {
+  "at": 200.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Bhookh lag raha hai aapko you are feeling hungry I give you some food let's say I give you one poori you eat that poori"
+  }
+ },
+ {
+  "at": 200.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Bhookh lag raha hai aapko you are feeling hungry I give you some food let's say I give you one poori you eat that poori anything else"
+  }
+ },
+ {
+  "at": 201.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Bhookh lag raha hai aapko you are feeling hungry I give you some food let's say I give you one poori you eat that poori anything else I mean"
+  }
+ },
+ {
+  "at": 202.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Bhookh lag raha hai aapko you are feeling hungry I give you some food let's say I give you one poori you eat that poori anything else I mean first more po"
+  }
+ },
+ {
+  "at": 202.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Bhookh lag raha hai aapko you are feeling hungry I give you some food let's say I give you one poori you eat that poori anything else I mean first more pooris"
+  }
+ },
+ {
+  "at": 203.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Bhookh lag raha hai aapko you are feeling hungry I give you some food let's say I give you one poori you eat that poori anything else I mean first more pooris okay I'll give you"
+  }
+ },
+ {
+  "at": 204.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Bhookh lag raha hai aapko you are feeling hungry I give you some food let's say I give you one poori you eat that poori anything else I mean first more pooris okay I'll give you two more poori"
+  }
+ },
+ {
+  "at": 204.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Bhookh lag raha hai aapko you are feeling hungry I give you some food let's say I give you one poori you eat that poori anything else I mean first more pooris okay I'll give you two more pooris kuchi"
+  }
+ },
+ {
+  "at": 205.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Bhookh lag raha hai aapko you are feeling hungry I give you some food let's say I give you one poori you eat that poori anything else I mean first more pooris okay I'll give you two more pooris kuchi idli hai"
+  }
+ },
+ {
+  "at": 205.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Bhookh lag raha hai aapko you are feeling hungry I give you some food let's say I give you one poori you eat that poori anything else I mean first more pooris okay I'll give you two more pooris kuchi idli hai wada hai"
+  }
+ },
+ {
+  "at": 206.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Bhookh lag raha hai aapko you are feeling hungry I give you some food let's say I give you one poori you eat that poori anything else I mean first more pooris okay I'll give you two more pooris kuchi idli hai wada hai."
+  }
+ },
+ {
+  "at": 206.4,
+  "m": {
+   "event": "transcript.final",
+   "text": "Bhookh lag raha hai aapko? You are feeling hungry. I'll give you some food. Let's say I give you one puri. You eat that puri. Anything else? I mean first more puris. Okay, I'll give you two more puris. Kuch idli hai, vada hai.",
+   "start_s": 193.492,
+   "end_s": 206.1
+  },
+  "prism": [
+   0.0752100870013237,
+   0.02338733710348606
+  ],
+  "prism_s": 0.1
+ },
+ {
+  "at": 207.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Anything else"
+  }
+ },
+ {
+  "at": 208.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Anything else then how about"
+  }
+ },
+ {
+  "at": 209.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Anything else then how about sweet sir"
+  }
+ },
+ {
+  "at": 209.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Anything else then how about sweet sir I'll give you"
+  }
+ },
+ {
+  "at": 210.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Anything else then how about sweet sir I'll give you sweet"
+  }
+ },
+ {
+  "at": 211.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Anything else then how about sweet sir I'll give you sweet coffee"
+  }
+ },
+ {
+  "at": 211.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Anything else then how about sweet sir I'll give you sweet coffee sir"
+  }
+ },
+ {
+  "at": 212.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Anything else then how about sweet sir I'll give you sweet coffee sir I mean"
+  }
+ },
+ {
+  "at": 212.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Anything else then how about sweet sir I'll give you sweet coffee sir I mean are you getting my"
+  }
+ },
+ {
+  "at": 213.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Anything else then how about sweet sir I'll give you sweet coffee sir I mean are you getting my point"
+  }
+ },
+ {
+  "at": 214.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Anything else then how about sweet sir I'll give you sweet coffee sir I mean are you getting my point your stoma"
+  }
+ },
+ {
+  "at": 214.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Anything else then how about sweet sir I'll give you sweet coffee sir I mean are you getting my point your stomach is full"
+  }
+ },
+ {
+  "at": 215.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Anything else then how about sweet sir I'll give you sweet coffee sir I mean are you getting my point your stomach is full so after one"
+  }
+ },
+ {
+  "at": 216.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Anything else then how about sweet sir I'll give you sweet coffee sir I mean are you getting my point your stomach is full so after one one and a half hour"
+  }
+ },
+ {
+  "at": 216.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Anything else then how about sweet sir I'll give you sweet coffee sir I mean are you getting my point your stomach is full so after one one and a half hour you will say sir"
+  }
+ },
+ {
+  "at": 217.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Anything else then how about sweet sir I'll give you sweet coffee sir I mean are you getting my point your stomach is full so after one one and a half hour you will say sir anything to pu"
+  }
+ },
+ {
+  "at": 218.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Anything else then how about sweet sir I'll give you sweet coffee sir I mean are you getting my point your stomach is full so after one one and a half hour you will say sir anything to punch sir all your"
+  }
+ },
+ {
+  "at": 218.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Anything else then how about sweet sir I'll give you sweet coffee sir I mean are you getting my point your stomach is full so after one one and a half hour you will say sir anything to punch sir all your ships"
+  }
+ },
+ {
+  "at": 218.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Anything else then how about sweet sir I'll give you sweet coffee sir I mean are you getting my point your stomach is full so after one one and a half hour you will say sir anything to punch sir all your ships."
+  }
+ },
+ {
+  "at": 219.2,
+  "m": {
+   "event": "transcript.final",
+   "text": "Anything else? Achha then how about sweet sir? I'll give you sweet. Coffee sir? I mean are you getting my point? Your stomach is full. So after 1 1.5 hour you'll say sir anything to munch sir? Aloo chips sir?",
+   "start_s": 205.8,
+   "end_s": 218.7
+  },
+  "prism": [
+   0.03966265916824341,
+   0.032417479902505875
+  ],
+  "prism_s": 0.16
+ },
+ {
+  "at": 219.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I mean"
+  }
+ },
+ {
+  "at": 220.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I mean, you are"
+  }
+ },
+ {
+  "at": 220.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I mean, you are human. I mean,"
+  }
+ },
+ {
+  "at": 221.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I mean, you are human. I mean, I am not"
+  }
+ },
+ {
+  "at": 222.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I mean, you are human. I mean, I am not an exception. Please"
+  }
+ },
+ {
+  "at": 222.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I mean, you are human. I mean, I am not an exception. Please try to understand"
+  }
+ },
+ {
+  "at": 223.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I mean, you are human. I mean, I am not an exception. Please try to understand my"
+  }
+ },
+ {
+  "at": 223.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I mean, you are human. I mean, I am not an exception. Please try to understand my as a teacher I"
+  }
+ },
+ {
+  "at": 224.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I mean, you are human. I mean, I am not an exception. Please try to understand my as a teacher I am only trying to"
+  }
+ },
+ {
+  "at": 225.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I mean, you are human. I mean, I am not an exception. Please try to understand my as a teacher I am only trying to ex"
+  }
+ },
+ {
+  "at": 225.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I mean, you are human. I mean, I am not an exception. Please try to understand my as a teacher I am only trying to explain"
+  }
+ },
+ {
+  "at": 226.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I mean, you are human. I mean, I am not an exception. Please try to understand my as a teacher I am only trying to explain this problem to you"
+  }
+ },
+ {
+  "at": 227.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I mean, you are human. I mean, I am not an exception. Please try to understand my as a teacher I am only trying to explain this problem to you."
+  }
+ },
+ {
+  "at": 227.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I mean, you are human. I mean, I am not an exception. Please try to understand my as a teacher I am only trying to explain this problem to you. Our human"
+  }
+ },
+ {
+  "at": 228.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I mean, you are human. I mean, I am not an exception. Please try to understand my as a teacher I am only trying to explain this problem to you. Our human mind is"
+  }
+ },
+ {
+  "at": 229.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I mean, you are human. I mean, I am not an exception. Please try to understand my as a teacher I am only trying to explain this problem to you. Our human mind is so"
+  }
+ },
+ {
+  "at": 229.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I mean, you are human. I mean, I am not an exception. Please try to understand my as a teacher I am only trying to explain this problem to you. Our human mind is so bewildering"
+  }
+ },
+ {
+  "at": 230.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I mean, you are human. I mean, I am not an exception. Please try to understand my as a teacher I am only trying to explain this problem to you. Our human mind is so bewildering and complex"
+  }
+ },
+ {
+  "at": 231.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I mean, you are human. I mean, I am not an exception. Please try to understand my as a teacher I am only trying to explain this problem to you. Our human mind is so bewildering and complex that it"
+  }
+ },
+ {
+  "at": 231.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I mean, you are human. I mean, I am not an exception. Please try to understand my as a teacher I am only trying to explain this problem to you. Our human mind is so bewildering and complex that it wants"
+  }
+ },
+ {
+  "at": 232.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I mean, you are human. I mean, I am not an exception. Please try to understand my as a teacher I am only trying to explain this problem to you. Our human mind is so bewildering and complex that it wants variety"
+  }
+ },
+ {
+  "at": 232.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I mean, you are human. I mean, I am not an exception. Please try to understand my as a teacher I am only trying to explain this problem to you. Our human mind is so bewildering and complex that it wants variety, variety, varie"
+  }
+ },
+ {
+  "at": 233.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I mean, you are human. I mean, I am not an exception. Please try to understand my as a teacher I am only trying to explain this problem to you. Our human mind is so bewildering and complex that it wants variety, variety, variety"
+  }
+ },
+ {
+  "at": 234.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I mean, you are human. I mean, I am not an exception. Please try to understand my as a teacher I am only trying to explain this problem to you. Our human mind is so bewildering and complex that it wants variety, variety, variety. Or in one word"
+  }
+ },
+ {
+  "at": 234.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I mean, you are human. I mean, I am not an exception. Please try to understand my as a teacher I am only trying to explain this problem to you. Our human mind is so bewildering and complex that it wants variety, variety, variety. Or in one word,"
+  }
+ },
+ {
+  "at": 235.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I mean, you are human. I mean, I am not an exception. Please try to understand my as a teacher I am only trying to explain this problem to you. Our human mind is so bewildering and complex that it wants variety, variety, variety. Or in one word, insati"
+  }
+ },
+ {
+  "at": 236.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I mean, you are human. I mean, I am not an exception. Please try to understand my as a teacher I am only trying to explain this problem to you. Our human mind is so bewildering and complex that it wants variety, variety, variety. Or in one word, insatiability"
+  }
+ },
+ {
+  "at": 236.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I mean, you are human. I mean, I am not an exception. Please try to understand my as a teacher I am only trying to explain this problem to you. Our human mind is so bewildering and complex that it wants variety, variety, variety. Or in one word, insatiability, that means I will"
+  }
+ },
+ {
+  "at": 237.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I mean, you are human. I mean, I am not an exception. Please try to understand my as a teacher I am only trying to explain this problem to you. Our human mind is so bewildering and complex that it wants variety, variety, variety. Or in one word, insatiability, that means I will never be satisfied."
+  }
+ },
+ {
+  "at": 237.6,
+  "m": {
+   "event": "transcript.final",
+   "text": "I mean, you are human mind, I mean, I am not an exception. Please try to understand ma'am that as a teacher I am only trying to explain this problem to you. Our human mind is so bewildering and complex that it wants variety, variety, variety. Or in one word, insatiability. That means I will never be satisfied.",
+   "start_s": 218.7,
+   "end_s": 237.1
+  },
+  "prism": [
+   0.18227137625217438,
+   0.02705131284892559
+  ],
+  "prism_s": 0.1
+ },
+ {
+  "at": 237.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Satis"
+  }
+ },
+ {
+  "at": 238.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Satisfied whatever"
+  }
+ },
+ {
+  "at": 239.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Satisfied whatever you give"
+  }
+ },
+ {
+  "at": 239.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Satisfied whatever you give."
+  }
+ },
+ {
+  "at": 239.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "Satisfied whatever you give.",
+   "start_s": 237.0,
+   "end_s": 239.0
+  },
+  "prism": [
+   0.04424748197197914,
+   0.060974739491939545
+  ],
+  "prism_s": 0.13
+ },
+ {
+  "at": 240.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Let's"
+  }
+ },
+ {
+  "at": 241.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Let's say I give you"
+  }
+ },
+ {
+  "at": 241.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Let's say I give you ten lakhs"
+  }
+ },
+ {
+  "at": 243.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Let's say I give you ten lakhs. Very good"
+  }
+ },
+ {
+  "at": 243.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Let's say I give you ten lakhs. Very good sirf. Thank you very much"
+  }
+ },
+ {
+  "at": 244.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Let's say I give you ten lakhs. Very good sirf. Thank you very much sir. It has change"
+  }
+ },
+ {
+  "at": 245.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Let's say I give you ten lakhs. Very good sirf. Thank you very much sir. It has changed in my life"
+  }
+ },
+ {
+  "at": 245.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Let's say I give you ten lakhs. Very good sirf. Thank you very much sir. It has changed in my life sir etcetera"
+  }
+ },
+ {
+  "at": 246.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Let's say I give you ten lakhs. Very good sirf. Thank you very much sir. It has changed in my life sir etcetera. After"
+  }
+ },
+ {
+  "at": 247.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Let's say I give you ten lakhs. Very good sirf. Thank you very much sir. It has changed in my life sir etcetera. After few months"
+  }
+ },
+ {
+  "at": 248.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Let's say I give you ten lakhs. Very good sirf. Thank you very much sir. It has changed in my life sir etcetera. After few months or years"
+  }
+ },
+ {
+  "at": 248.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Let's say I give you ten lakhs. Very good sirf. Thank you very much sir. It has changed in my life sir etcetera. After few months or years whether you"
+  }
+ },
+ {
+  "at": 249.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Let's say I give you ten lakhs. Very good sirf. Thank you very much sir. It has changed in my life sir etcetera. After few months or years whether you have protected"
+  }
+ },
+ {
+  "at": 250.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Let's say I give you ten lakhs. Very good sirf. Thank you very much sir. It has changed in my life sir etcetera. After few months or years whether you have protected and saved that"
+  }
+ },
+ {
+  "at": 250.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Let's say I give you ten lakhs. Very good sirf. Thank you very much sir. It has changed in my life sir etcetera. After few months or years whether you have protected and saved that money"
+  }
+ },
+ {
+  "at": 251.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Let's say I give you ten lakhs. Very good sirf. Thank you very much sir. It has changed in my life sir etcetera. After few months or years whether you have protected and saved that money or spent that money"
+  }
+ },
+ {
+  "at": 252.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Let's say I give you ten lakhs. Very good sirf. Thank you very much sir. It has changed in my life sir etcetera. After few months or years whether you have protected and saved that money or spent that money you will say"
+  }
+ },
+ {
+  "at": 252.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Let's say I give you ten lakhs. Very good sirf. Thank you very much sir. It has changed in my life sir etcetera. After few months or years whether you have protected and saved that money or spent that money you will say, sir anything"
+  }
+ },
+ {
+  "at": 253.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Let's say I give you ten lakhs. Very good sirf. Thank you very much sir. It has changed in my life sir etcetera. After few months or years whether you have protected and saved that money or spent that money you will say, sir anything more sir"
+  }
+ },
+ {
+  "at": 253.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Let's say I give you ten lakhs. Very good sirf. Thank you very much sir. It has changed in my life sir etcetera. After few months or years whether you have protected and saved that money or spent that money you will say, sir anything more sir?"
+  }
+ },
+ {
+  "at": 254.2,
+  "m": {
+   "event": "transcript.final",
+   "text": "Let's say I give you 10 lakhs. Very good sir, thank you very much sir, it has changed my life sir etcetera. After few months or years, whether you have protected and saved that money or spent that money, you will say, sir anything more sir?",
+   "start_s": 239.668,
+   "end_s": 253.8
+  },
+  "prism": [
+   0.3195500671863556,
+   0.03070598840713501
+  ],
+  "prism_s": 0.12
+ },
+ {
+  "at": 254.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Will you give me"
+  }
+ },
+ {
+  "at": 255.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Will you give me more, sir?"
+  }
+ },
+ {
+  "at": 255.5,
+  "m": {
+   "event": "transcript.final",
+   "text": "Will you give me more, sir?",
+   "start_s": 253.5,
+   "end_s": 255.4
+  },
+  "prism": [
+   0.11760340631008148,
+   0.05813995376229286
+  ],
+  "prism_s": 0.14
+ },
+ {
+  "at": 257.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I'll give you"
+  }
+ },
+ {
+  "at": 257.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I'll give you ten cro"
+  }
+ },
+ {
+  "at": 258.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I'll give you ten crores"
+  }
+ },
+ {
+  "at": 259.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I'll give you ten crores. You will say sir,"
+  }
+ },
+ {
+  "at": 259.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I'll give you ten crores. You will say sir, just ten crores"
+  }
+ },
+ {
+  "at": 260.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I'll give you ten crores. You will say sir, just ten crores only sir"
+  }
+ },
+ {
+  "at": 261.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I'll give you ten crores. You will say sir, just ten crores only sir."
+  }
+ },
+ {
+  "at": 263.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I'll give you ten crores. You will say sir, just ten crores only sir. Am I"
+  }
+ },
+ {
+  "at": 263.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I'll give you ten crores. You will say sir, just ten crores only sir. Am I communicating"
+  }
+ },
+ {
+  "at": 264.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I'll give you ten crores. You will say sir, just ten crores only sir. Am I communicating? That is"
+  }
+ },
+ {
+  "at": 265.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I'll give you ten crores. You will say sir, just ten crores only sir. Am I communicating? That is our human nature"
+  }
+ },
+ {
+  "at": 265.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I'll give you ten crores. You will say sir, just ten crores only sir. Am I communicating? That is our human nature. So"
+  }
+ },
+ {
+  "at": 266.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I'll give you ten crores. You will say sir, just ten crores only sir. Am I communicating? That is our human nature. So, if"
+  }
+ },
+ {
+  "at": 266.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I'll give you ten crores. You will say sir, just ten crores only sir. Am I communicating? That is our human nature. So, if you"
+  }
+ },
+ {
+  "at": 267.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I'll give you ten crores. You will say sir, just ten crores only sir. Am I communicating? That is our human nature. So, if you want valu"
+  }
+ },
+ {
+  "at": 268.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I'll give you ten crores. You will say sir, just ten crores only sir. Am I communicating? That is our human nature. So, if you want values to be"
+  }
+ },
+ {
+  "at": 268.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I'll give you ten crores. You will say sir, just ten crores only sir. Am I communicating? That is our human nature. So, if you want values to be respected"
+  }
+ },
+ {
+  "at": 269.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I'll give you ten crores. You will say sir, just ten crores only sir. Am I communicating? That is our human nature. So, if you want values to be respected, what is the"
+  }
+ },
+ {
+  "at": 270.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I'll give you ten crores. You will say sir, just ten crores only sir. Am I communicating? That is our human nature. So, if you want values to be respected, what is the basic"
+  }
+ },
+ {
+  "at": 270.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I'll give you ten crores. You will say sir, just ten crores only sir. Am I communicating? That is our human nature. So, if you want values to be respected, what is the basic tendency of the"
+  }
+ },
+ {
+  "at": 271.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I'll give you ten crores. You will say sir, just ten crores only sir. Am I communicating? That is our human nature. So, if you want values to be respected, what is the basic tendency of the human being"
+  }
+ },
+ {
+  "at": 272.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I'll give you ten crores. You will say sir, just ten crores only sir. Am I communicating? That is our human nature. So, if you want values to be respected, what is the basic tendency of the human being, our tendency"
+  }
+ },
+ {
+  "at": 273.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I'll give you ten crores. You will say sir, just ten crores only sir. Am I communicating? That is our human nature. So, if you want values to be respected, what is the basic tendency of the human being, our tendency, which you have"
+  }
+ },
+ {
+  "at": 274.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I'll give you ten crores. You will say sir, just ten crores only sir. Am I communicating? That is our human nature. So, if you want values to be respected, what is the basic tendency of the human being, our tendency, which you have to try to"
+  }
+ },
+ {
+  "at": 274.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I'll give you ten crores. You will say sir, just ten crores only sir. Am I communicating? That is our human nature. So, if you want values to be respected, what is the basic tendency of the human being, our tendency, which you have to try to control"
+  }
+ },
+ {
+  "at": 275.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I'll give you ten crores. You will say sir, just ten crores only sir. Am I communicating? That is our human nature. So, if you want values to be respected, what is the basic tendency of the human being, our tendency, which you have to try to control? Control."
+  }
+ },
+ {
+  "at": 275.5,
+  "m": {
+   "event": "transcript.final",
+   "text": "I'll give you 10 crores. You will say sir just 10 crores only sir. I mean are you, am I communicating? That is our human nature. So if you want values to be respected, what is the basic tendency of the human being, our tendency which you have to try to control, control you.",
+   "start_s": 256.436,
+   "end_s": 275.1
+  },
+  "prism": [
+   0.2988525331020355,
+   0.04002165049314499
+  ],
+  "prism_s": 1.15
+ },
+ {
+  "at": 276.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "You want"
+  }
+ },
+ {
+  "at": 276.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "You want disease?"
+  }
+ },
+ {
+  "at": 276.7,
+  "m": {
+   "event": "transcript.final",
+   "text": "Your desires.",
+   "start_s": 275.0,
+   "end_s": 276.5
+  },
+  "prism": [
+   0.06970928609371185,
+   0.03622937574982643
+  ],
+  "prism_s": 0.1
+ },
+ {
+  "at": 277.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If"
+  }
+ },
+ {
+  "at": 278.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If you control your"
+  }
+ },
+ {
+  "at": 279.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If you control your desires,"
+  }
+ },
+ {
+  "at": 279.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If you control your desires, you will be able to"
+  }
+ },
+ {
+  "at": 280.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If you control your desires, you will be able to respect val"
+  }
+ },
+ {
+  "at": 281.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If you control your desires, you will be able to respect values"
+  }
+ },
+ {
+  "at": 281.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If you control your desires, you will be able to respect values. As long as"
+  }
+ },
+ {
+  "at": 282.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If you control your desires, you will be able to respect values. As long as you give"
+  }
+ },
+ {
+  "at": 282.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If you control your desires, you will be able to respect values. As long as you give the desi"
+  }
+ },
+ {
+  "at": 283.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If you control your desires, you will be able to respect values. As long as you give the desires"
+  }
+ },
+ {
+  "at": 284.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If you control your desires, you will be able to respect values. As long as you give the desires uncontrolled"
+  }
+ },
+ {
+  "at": 285.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If you control your desires, you will be able to respect values. As long as you give the desires uncontrolled freedom"
+  }
+ },
+ {
+  "at": 285.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If you control your desires, you will be able to respect values. As long as you give the desires uncontrolled freedom to do"
+  }
+ },
+ {
+  "at": 286.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If you control your desires, you will be able to respect values. As long as you give the desires uncontrolled freedom to do anything"
+  }
+ },
+ {
+  "at": 286.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If you control your desires, you will be able to respect values. As long as you give the desires uncontrolled freedom to do anything they want"
+  }
+ },
+ {
+  "at": 287.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If you control your desires, you will be able to respect values. As long as you give the desires uncontrolled freedom to do anything they want, it's very difficult"
+  }
+ },
+ {
+  "at": 288.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If you control your desires, you will be able to respect values. As long as you give the desires uncontrolled freedom to do anything they want, it's very difficult for you to"
+  }
+ },
+ {
+  "at": 288.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If you control your desires, you will be able to respect values. As long as you give the desires uncontrolled freedom to do anything they want, it's very difficult for you to follow values"
+  }
+ },
+ {
+  "at": 289.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "If you control your desires, you will be able to respect values. As long as you give the desires uncontrolled freedom to do anything they want, it's very difficult for you to follow values."
+  }
+ },
+ {
+  "at": 290.0,
+  "m": {
+   "event": "transcript.final",
+   "text": "If you control your desires, you will be able to respect values. As long as you give the desires uncontrolled freedom to do anything they want, it's very difficult for you to follow values.",
+   "start_s": 276.852,
+   "end_s": 289.6
+  },
+  "prism": [
+   0.5059773325920105,
+   0.02582075074315071
+  ],
+  "prism_s": 0.14
+ },
+ {
+  "at": 290.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I hope"
+  }
+ },
+ {
+  "at": 291.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I hope you are able to get the"
+  }
+ },
+ {
+  "at": 291.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I hope you are able to get the point"
+  }
+ },
+ {
+  "at": 292.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I hope you are able to get the point. So"
+  }
+ },
+ {
+  "at": 293.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I hope you are able to get the point. So Vice"
+  }
+ },
+ {
+  "at": 294.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I hope you are able to get the point. So Vices, vulgar"
+  }
+ },
+ {
+  "at": 294.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I hope you are able to get the point. So Vices, vulgarity,"
+  }
+ },
+ {
+  "at": 295.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I hope you are able to get the point. So Vices, vulgarity, violence"
+  }
+ },
+ {
+  "at": 296.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I hope you are able to get the point. So Vices, vulgarity, violence,"
+  }
+ },
+ {
+  "at": 296.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I hope you are able to get the point. So Vices, vulgarity, violence, vulnerability"
+  }
+ },
+ {
+  "at": 297.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I hope you are able to get the point. So Vices, vulgarity, violence, vulnerability etcetera"
+  }
+ },
+ {
+  "at": 298.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I hope you are able to get the point. So Vices, vulgarity, violence, vulnerability etcetera. So"
+  }
+ },
+ {
+  "at": 298.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I hope you are able to get the point. So Vices, vulgarity, violence, vulnerability etcetera. So these values"
+  }
+ },
+ {
+  "at": 299.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I hope you are able to get the point. So Vices, vulgarity, violence, vulnerability etcetera. So these values, if they are"
+  }
+ },
+ {
+  "at": 299.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I hope you are able to get the point. So Vices, vulgarity, violence, vulnerability etcetera. So these values, if they are positive"
+  }
+ },
+ {
+  "at": 300.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I hope you are able to get the point. So Vices, vulgarity, violence, vulnerability etcetera. So these values, if they are positive,"
+  }
+ },
+ {
+  "at": 301.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I hope you are able to get the point. So Vices, vulgarity, violence, vulnerability etcetera. So these values, if they are positive, they lead us towards"
+  }
+ },
+ {
+  "at": 301.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I hope you are able to get the point. So Vices, vulgarity, violence, vulnerability etcetera. So these values, if they are positive, they lead us towards freedom"
+  }
+ },
+ {
+  "at": 303.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I hope you are able to get the point. So Vices, vulgarity, violence, vulnerability etcetera. So these values, if they are positive, they lead us towards freedom, peace"
+  }
+ },
+ {
+  "at": 303.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I hope you are able to get the point. So Vices, vulgarity, violence, vulnerability etcetera. So these values, if they are positive, they lead us towards freedom, peace, progress"
+  }
+ },
+ {
+  "at": 304.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I hope you are able to get the point. So Vices, vulgarity, violence, vulnerability etcetera. So these values, if they are positive, they lead us towards freedom, peace, progress,"
+  }
+ },
+ {
+  "at": 305.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I hope you are able to get the point. So Vices, vulgarity, violence, vulnerability etcetera. So these values, if they are positive, they lead us towards freedom, peace, progress, joy"
+  }
+ },
+ {
+  "at": 305.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I hope you are able to get the point. So Vices, vulgarity, violence, vulnerability etcetera. So these values, if they are positive, they lead us towards freedom, peace, progress, joy, equality"
+  }
+ },
+ {
+  "at": 306.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I hope you are able to get the point. So Vices, vulgarity, violence, vulnerability etcetera. So these values, if they are positive, they lead us towards freedom, peace, progress, joy, equality and so"
+  }
+ },
+ {
+  "at": 306.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I hope you are able to get the point. So Vices, vulgarity, violence, vulnerability etcetera. So these values, if they are positive, they lead us towards freedom, peace, progress, joy, equality and so on."
+  }
+ },
+ {
+  "at": 307.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I hope you are able to get the point. So Vices, vulgarity, violence, vulnerability etcetera. So these values, if they are positive, they lead us towards freedom, peace, progress, joy, equality and so on. They will do good"
+  }
+ },
+ {
+  "at": 308.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "I hope you are able to get the point. So Vices, vulgarity, violence, vulnerability etcetera. So these values, if they are positive, they lead us towards freedom, peace, progress, joy, equality and so on. They will do good to everyone."
+  }
+ },
+ {
+  "at": 308.4,
+  "m": {
+   "event": "transcript.final",
+   "text": "I hope you are able to get the point. So, vices, vulgarity, violence, vulnerability, etc. So these values, if they are positive, they lead us towards freedom, peace, progress, joy, equality, and so on. They will do good to everyone.",
+   "start_s": 289.6,
+   "end_s": 308.0
+  },
+  "prism": [
+   0.7752141952514648,
+   0.029900964349508286
+  ],
+  "prism_s": 0.1
+ },
+ {
+  "at": 310.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Warm, shining"
+  }
+ },
+ {
+  "at": 311.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Warm, shining and uplifting"
+  }
+ },
+ {
+  "at": 311.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Warm, shining and uplifting. But if"
+  }
+ },
+ {
+  "at": 312.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Warm, shining and uplifting. But if they are negative"
+  }
+ },
+ {
+  "at": 313.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Warm, shining and uplifting. But if they are negative,"
+  }
+ },
+ {
+  "at": 313.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Warm, shining and uplifting. But if they are negative, they lead us"
+  }
+ },
+ {
+  "at": 314.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Warm, shining and uplifting. But if they are negative, they lead us towards"
+  }
+ },
+ {
+  "at": 314.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Warm, shining and uplifting. But if they are negative, they lead us towards bondage"
+  }
+ },
+ {
+  "at": 315.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Warm, shining and uplifting. But if they are negative, they lead us towards bondage, con"
+  }
+ },
+ {
+  "at": 316.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Warm, shining and uplifting. But if they are negative, they lead us towards bondage, conflict"
+  }
+ },
+ {
+  "at": 316.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Warm, shining and uplifting. But if they are negative, they lead us towards bondage, conflict, sorrow"
+  }
+ },
+ {
+  "at": 317.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Warm, shining and uplifting. But if they are negative, they lead us towards bondage, conflict, sorrow, frustration"
+  }
+ },
+ {
+  "at": 318.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Warm, shining and uplifting. But if they are negative, they lead us towards bondage, conflict, sorrow, frustration, vices"
+  }
+ },
+ {
+  "at": 319.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Warm, shining and uplifting. But if they are negative, they lead us towards bondage, conflict, sorrow, frustration, vices, vacuum"
+  }
+ },
+ {
+  "at": 320.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Warm, shining and uplifting. But if they are negative, they lead us towards bondage, conflict, sorrow, frustration, vices, vacuum, etcetera"
+  }
+ },
+ {
+  "at": 320.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Warm, shining and uplifting. But if they are negative, they lead us towards bondage, conflict, sorrow, frustration, vices, vacuum, etcetera."
+  }
+ },
+ {
+  "at": 321.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Warm, shining and uplifting. But if they are negative, they lead us towards bondage, conflict, sorrow, frustration, vices, vacuum, etcetera. They are discrimi"
+  }
+ },
+ {
+  "at": 322.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Warm, shining and uplifting. But if they are negative, they lead us towards bondage, conflict, sorrow, frustration, vices, vacuum, etcetera. They are discriminating"
+  }
+ },
+ {
+  "at": 322.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Warm, shining and uplifting. But if they are negative, they lead us towards bondage, conflict, sorrow, frustration, vices, vacuum, etcetera. They are discriminating, ex"
+  }
+ },
+ {
+  "at": 323.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Warm, shining and uplifting. But if they are negative, they lead us towards bondage, conflict, sorrow, frustration, vices, vacuum, etcetera. They are discriminating, exploiting"
+  }
+ },
+ {
+  "at": 324.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Warm, shining and uplifting. But if they are negative, they lead us towards bondage, conflict, sorrow, frustration, vices, vacuum, etcetera. They are discriminating, exploiting and degrading"
+  }
+ },
+ {
+  "at": 324.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Warm, shining and uplifting. But if they are negative, they lead us towards bondage, conflict, sorrow, frustration, vices, vacuum, etcetera. They are discriminating, exploiting and degrading."
+  }
+ },
+ {
+  "at": 325.1,
+  "m": {
+   "event": "transcript.final",
+   "text": "Warm, shining and uplifting. But if they are negative, they lead us towards bondage, conflict, sorrow, frustration, vices, vacuum, etc. They are discriminating, exploiting and degrading.",
+   "start_s": 307.9,
+   "end_s": 324.7
+  },
+  "prism": [
+   0.7123861908912659,
+   0.03764897212386131
+  ],
+  "prism_s": 0.12
+ },
+ {
+  "at": 326.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Few hundred"
+  }
+ },
+ {
+  "at": 326.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Few hundred years ago"
+  }
+ },
+ {
+  "at": 327.3,
+  "m": {
+   "event": "transcript.partial",
+   "text": "Few hundred years ago."
+  }
+ },
+ {
+  "at": 327.4,
+  "m": {
+   "event": "transcript.final",
+   "text": "Few hundred years ago.",
+   "start_s": 324.98,
+   "end_s": 327.2
+  },
+  "prism": [
+   0.4558410346508026,
+   0.05237910524010658
+  ],
+  "prism_s": 0.13
+ },
+ {
+  "at": 328.8,
+  "m": {
+   "event": "transcript.partial",
+   "text": "American socie"
+  }
+ },
+ {
+  "at": 329.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "American society"
+  }
+ },
+ {
+  "at": 330.1,
+  "m": {
+   "event": "transcript.partial",
+   "text": "American society, they want"
+  }
+ },
+ {
+  "at": 330.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "American society, they wanted cheap lab"
+  }
+ },
+ {
+  "at": 331.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "American society, they wanted cheap labor"
+  }
+ },
+ {
+  "at": 332.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "American society, they wanted cheap labor. So they"
+  }
+ },
+ {
+  "at": 332.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "American society, they wanted cheap labor. So they have picked up number"
+  }
+ },
+ {
+  "at": 333.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "American society, they wanted cheap labor. So they have picked up number of negroes"
+  }
+ },
+ {
+  "at": 333.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "American society, they wanted cheap labor. So they have picked up number of negroes either"
+  }
+ },
+ {
+  "at": 334.4,
+  "m": {
+   "event": "transcript.partial",
+   "text": "American society, they wanted cheap labor. So they have picked up number of negroes either from Africa"
+  }
+ },
+ {
+  "at": 335.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "American society, they wanted cheap labor. So they have picked up number of negroes either from Africa or from Euro"
+  }
+ },
+ {
+  "at": 335.6,
+  "m": {
+   "event": "transcript.partial",
+   "text": "American society, they wanted cheap labor. So they have picked up number of negroes either from Africa or from European countries"
+  }
+ },
+ {
+  "at": 336.9,
+  "m": {
+   "event": "transcript.partial",
+   "text": "American society, they wanted cheap labor. So they have picked up number of negroes either from Africa or from European countries, transported them"
+  }
+ },
+ {
+  "at": 337.5,
+  "m": {
+   "event": "transcript.partial",
+   "text": "American society, they wanted cheap labor. So they have picked up number of negroes either from Africa or from European countries, transported them and they"
+  }
+ },
+ {
+  "at": 338.2,
+  "m": {
+   "event": "transcript.partial",
+   "text": "American society, they wanted cheap labor. So they have picked up number of negroes either from Africa or from European countries, transported them and they used them"
+  }
+ },
+ {
+  "at": 338.7,
+  "m": {
+   "event": "transcript.partial",
+   "text": "American society, they wanted cheap labor. So they have picked up number of negroes either from Africa or from European countries, transported them and they used them virtually"
+  }
+ },
+ {
+  "at": 340.0,
+  "m": {
+   "event": "transcript.partial",
+   "text": "American society, they wanted cheap labor. So they have picked up number of negroes either from Africa or from European countries, transported them and they used them virtually worse than"
+  }
+ }
+]

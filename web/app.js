@@ -152,7 +152,7 @@ function say({ buf, from, seconds, text, at }, w) {
   src.start(at, from, seconds); w.startAt ??= at; w.endAt = at + seconds;
   S.room?.gain.setTargetAtTime(.25, S.ctx.currentTime, .1);
   const chit = S.chit;
-  if (text) setTimeout(() => { chit.append(text + " "); }, (at - S.ctx.currentTime) * 1000);
+  if (text) setTimeout(() => { chit.append(text + " "); $("chits").scrollTop = $("chits").scrollHeight; }, (at - S.ctx.currentTime) * 1000);
 }
 
 // With ?pauses=1: on every bit of lecture, start whatever phrase fits the teacher's pause.

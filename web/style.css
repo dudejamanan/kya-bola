@@ -20,8 +20,11 @@ button,.button{font:600 17px/1.2 Hind,"Nirmala UI",sans-serif;cursor:pointer;bor
 #chalk p{margin:0 0 10px}#chalk .now{color:var(--dust)}
 #chalk .missed{background:rgba(255,211,77,.16);box-shadow:-10px 0 0 rgba(255,211,77,.16)}
 #error{margin:8px 0 0;color:#ffd9a8;font-weight:600}#error:empty{display:none}
-.desk{background:repeating-linear-gradient(93deg,var(--desk) 0 46px,var(--desk-dark) 47px 48px);padding:0 clamp(16px,5vw,64px) 20px;min-height:32px;max-height:62vh;overflow:auto}
-#chits{display:flex;flex-direction:column;gap:12px}#chits:not(:empty){padding-top:18px}
+.desk{background:repeating-linear-gradient(93deg,var(--desk) 0 46px,var(--desk-dark) 47px 48px);padding:0 clamp(16px,5vw,64px) 20px;min-height:32px;max-height:62vh;overflow:auto;display:flex;flex-direction:column}
+.desk>*{flex:none}
+/* a long note scrolls by itself, so the button never leaves the screen */
+.desk>#chits{display:flex;flex-direction:column;gap:12px;flex:0 1 auto;overflow:auto;margin:0 -12px;padding:0 12px}
+#chits:not(:empty){padding-top:18px;padding-bottom:10px;min-height:110px}#chits>*{flex:none}
 .chit{background:var(--paper);background-image:repeating-linear-gradient(transparent 0 31px,var(--rule) 31px 32px);color:var(--ink);font:400 21px/32px Kalam,"Nirmala UI",cursive;padding:0 20px 8px;max-width:36em;box-shadow:0 3px 8px rgba(43,28,12,.35);transform:rotate(-.6deg);animation:slide .35s ease-out}
 .chit.old{display:none}
 .chit small{font:600 14px/32px Hind,sans-serif;color:#5a6072;display:block}

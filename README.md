@@ -40,7 +40,7 @@ To try the page without a key, run `python -m tests.offline` and open http://loc
 ```
 pip install pytest && python -m pytest tests
 ```
-These run against a stand-in for Sarvam's API, so they check this app's logic, not the quality of Sarvam's output.
+These run against a stand-in for Sarvam's API, so they check this app's logic, not the quality of Sarvam's output. The ones for the page need [Node](https://nodejs.org), and are skipped without it.
 
 To check real output, install `imageio-ffmpeg`, then run `python tools/check_whispers.py hi,ta` for whispers, `python tools/check_nudges.py` for exam nudges, and `python tools/try_live.py web/demo.mp3` for a timed live run. All three use Sarvam credits, and so does the full evaluation, `python tools/evaluate.py`.
 
@@ -70,6 +70,18 @@ Part of the reason is that the whisper also spends words on what was said after 
 **It gets things wrong.** 31 of 60 whispers had at least one sentence the checker could not support from the lecture (40 of 278 sentences). The summaries did about the same: 27 of 60. Some are small shifts in meaning, others are plain mistakes, so treat a whisper as a friend's account, not as notes.
 
 **What the test fixed.** The first run scored 40%. The filter for classroom chatter was throwing away half of the real teaching, old lines were being retold, and Hindi whispers of a Telugu class came out in Telugu. Those fixes were made after seeing these same lectures, so 49% may flatter new ones. One Telugu sentence still got through.
+
+## Waiting for pauses
+A friend would whisper while the teacher is quiet, so we built that and tested it on the same lectures. It is **off**, because it was not clearly better.
+
+| 59 catch-ups | Talks at once | Waits for pauses |
+|---|---|---|
+| Talking over the teacher, average | 13.3 s | **11.8 s** |
+| Caught up in, median | **21.9 s** | 26.3 s |
+| First sound, median | **1.6 s** | 2.5 s |
+| Questions right | 46% | 45% |
+
+Real pauses are too short. Of 1,375 pauses of at least 0.3 s in these lectures, half were under 0.6 s and fewer than 1 in 100 lasted 4 s, about the length of a whispered sentence. And while the friend waits, the teacher says more. To try it, open the page with `?pauses=1`. The logic is in [`web/pauses.js`](web/pauses.js). [How it was tested](eval/README.md#waiting-for-pauses).
 
 ## Tried on real lectures
 One 30 second catch-up on each of six recordings, run in real time on Dec 26. This was a first check, before the evaluation above.

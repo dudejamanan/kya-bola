@@ -8,9 +8,14 @@ python tools/evaluate.py whisper    tap in each lecture and run the real app cod
 python tools/evaluate.py score      write the plain summaries, then answer, mark and fact-check
 python tools/evaluate.py report     print the tables (no credits used)
 
+To compare waiting for pauses with talking at once (needs numpy and Node), copy a prism.json into runs/overlap and
+runs/pauses, run `whisper` with RUN=overlap and with RUN=pauses, then:
+python tools/evaluate.py compare    answer the questions from both and print the table
+
 fetch and listen take lecture ids to do only some. Set RUN to name a run, such as RUN=first. Uses about Rs 150 of Sarvam credits in all."""
 import asyncio
 import base64
+import hashlib
 import json
 import os
 import random
@@ -30,6 +35,7 @@ from app.engine import split_sentences  # noqa: E402
 from app.sarvam import LANGUAGES, Sarvam  # noqa: E402
 
 EVAL, AUDIO = ROOT / "eval", ROOT / "recordings" / "eval"
+KEPT = AUDIO / "kept"                         # what Sarvam wrote and said, so a second version can reuse it
 SOURCES = json.loads((EVAL / "sources.json").read_text("utf-8"))
 RUN = "runs/" + os.environ.get("RUN", "latest")       # each run of the app keeps its own whispers and scores
 EXCERPT_S = 340
@@ -181,12 +187,19 @@ async def judge(_):
     await api.close()
 
 
+def decode(mp3):
+    from imageio_ffmpeg import get_ffmpeg_exe
+    return subprocess.run([get_ffmpeg_exe(), "-loglevel", "error", "-i", "-", "-ac", "1", "-ar", "16000", "-f", "s16le", "-"],
+                          input=mp3, capture_output=True, check=True).stdout
+
+
 # --- whisper: the app's own Session, fed the kept Saaras events ---
 class Replay(Sarvam):
     """Sarvam with only the ears replaced. Writing and speaking are real calls."""
     def __init__(self, key, events):
         super().__init__(key)
         self.events, self.heard, self.more, self.live = events, 0.0, asyncio.Event(), False
+        self.clips = {}
         new = load(f"{RUN}/prism.json")          # from the judge step
         self.scores = {t: {**e, "prism": new.get(t, e["prism"])} for e in events if "prism" in e
                        for t in [e["m"]["text"].strip()]}
@@ -215,6 +228,37 @@ class Replay(Sarvam):
                 await self.more.wait()
             yield json.dumps(e["m"])
 
+    async def write(self, messages, max_tokens, model="sarvam-105b"):
+        """The same request gets the same words after the same wait, so two runs differ only where the app does."""
+        kept = KEPT / (hashlib.sha256(json.dumps([messages, max_tokens]).encode()).hexdigest()[:24] + ".json")
+        if kept.exists():
+            for wait, piece in json.loads(kept.read_text("utf-8")):
+                await asyncio.sleep(wait)
+                yield piece
+            return
+        got, t = [], time.perf_counter()
+        async for piece in super().write(messages, max_tokens, model):
+            got.append([round(time.perf_counter() - t, 3), piece])
+            kept.write_text(json.dumps(got), "utf-8")          # the app may stop reading early
+            yield piece
+            t = time.perf_counter()
+
+    async def speak(self, text, lang, pace=1.1):
+        mp3 = await self.voice(text, lang, pace)
+        self.clips[mp3] = await asyncio.to_thread(decode, mp3)
+        return mp3
+
+    async def voice(self, text, lang, pace):
+        kept = KEPT / (hashlib.sha256(f"{lang} {pace} {text}".encode()).hexdigest()[:24] + ".mp3")
+        if kept.exists():
+            await asyncio.sleep(json.loads(kept.with_suffix(".wait").read_text()))
+            return kept.read_bytes()
+        t = time.perf_counter()
+        mp3 = await super().speak(text, lang, pace)
+        kept.with_suffix(".wait").write_text(str(round(time.perf_counter() - t, 3)))
+        kept.write_bytes(mp3)
+        return mp3
+
     async def judge(self, text):
         e = self.scores.get(text.strip())
         if not e:
@@ -228,7 +272,8 @@ class Listener:
     """Stands in for the browser: sends audio, taps, plays whispers, says when one is nearly over."""
     def __init__(self, api, gap, tap, lang):
         self.api, self.gap, self.tap, self.lang = api, gap, tap, lang
-        self.sent, self.out = 0, asyncio.Queue()
+        self.sent, self.out, self.played = 0, asyncio.Queue(), []
+        self.clips, self.t0 = [], 0.0
         self.rounds, self.first, self.quiet_at, self.end, self.finished = [], None, 0, None, asyncio.Event()
         self.out.put_nowait({"type": "websocket.receive", "text": json.dumps({"type": "lang", "lang": lang})})
 
@@ -256,18 +301,72 @@ class Listener:
             self.rounds.append({"gap": m["gap"], "sentences": []})
         elif m["type"] == "speech":
             self.first = self.first or round(now - self.t0, 2)
-            self.quiet_at = max(now, self.quiet_at) + len(base64.b64decode(m["audio"])) * 8 / server.MP3_BITRATE
+            begins, seconds = max(now, self.quiet_at), len(base64.b64decode(m["audio"])) * 8 / server.MP3_BITRATE
+            self.quiet_at = begins + seconds if type(self) is Listener else self.quiet_at
             self.rounds[-1]["sentences"].append(m["text"])
+            self.start(m, begins, seconds)
         elif m["type"] == "whisper_end":
-            asyncio.get_running_loop().call_later(max(0, self.quiet_at - now - 2), self.out.put_nowait,
-                                                  {"type": "websocket.receive", "text": '{"type":"nearly_done"}'})
+            self.say_when_nearly_done(now)
         elif m["type"] in ("caught_up", "whisper_failed", "error"):
             self.end = m
             self.finished.set()
 
 
+    def start(self, m, begins, seconds):
+        self.clips.append(base64.b64decode(m["audio"]))
+        self.played.append([round(self.tap + begins - self.t0, 2), round(seconds, 2), len(self.clips) - 1, 0])
+
+    def say_when_nearly_done(self, now, waited=0.0):
+        asyncio.get_running_loop().call_later(
+            max(0, self.quiet_at - now - 2), self.out.put_nowait,
+            {"type": "websocket.receive", "text": json.dumps({"type": "nearly_done", "waited": waited})})
+
+
+class PatientListener(Listener):
+    """The page with ?pauses=1: web/pauses.js, run by Node, hears the lecture and times each phrase."""
+    def __init__(self, api, gap, tap, lang, pcm):
+        super().__init__(api, gap, tap, lang)
+        self.pcm, self.ended, self.before = pcm, False, 0.0
+        self.node = subprocess.Popen(["node", str(ROOT / "tools" / "pauses.mjs")], stdin=subprocess.PIPE,
+                                     stdout=subprocess.PIPE, text=True)
+        self.tell(hear=base64.b64encode(pcm[:tap * BYTES]).decode())
+
+    def tell(self, **m):
+        self.node.stdin.write(json.dumps(m) + "\n")
+        self.node.stdin.flush()
+        r = json.loads(self.node.stdout.readline())
+        for p in r["play"]:
+            self.played.append([round(p["at"], 2), round(p["seconds"], 2), p["id"], round(p["from"], 2)])
+        self.quiet_at = max(self.quiet_at, self.t0 + r["endAt"] - self.tap) if r["endAt"] else self.quiet_at
+        if self.ended and not r["left"]:
+            self.ended = False
+            self.say_when_nearly_done(time.perf_counter(), r["waited"] - self.before)
+            self.before = r["waited"]
+        return r
+
+    async def receive(self):
+        sent = self.sent
+        m = await super().receive()
+        if self.sent > sent and sent >= self.tap * BYTES:
+            self.tell(hear=base64.b64encode(self.pcm[sent:self.sent]).decode())
+        return m
+
+    def start(self, m, begins, seconds):
+        mp3 = base64.b64decode(m["audio"])
+        self.clips.append(mp3)
+        self.tell(say=base64.b64encode(self.api.clips[mp3]).decode(), id=len(self.clips) - 1)
+
+    def say_when_nearly_done(self, now, waited=None):
+        if waited is None:                       # the last sentence is here, but may still be waiting
+            self.ended = True
+            self.tell()
+        else:
+            super().say_when_nearly_done(now, waited)
+
+
 async def whisper(_):
     server.budget.spend = lambda seconds: True
+    KEPT.mkdir(exist_ok=True)
     done, few = load(f"{RUN}/whispers.json"), asyncio.Semaphore(AT_ONCE)
 
     async def one(lecture, gap, tap, lang):
@@ -276,7 +375,8 @@ async def whisper(_):
             return
         async with few:
             api = Replay(server.api_key(), load(f"lectures/{lecture}.json"))
-            ears = Listener(api, gap, tap, lang)
+            ears = (PatientListener(api, gap, tap, lang, (AUDIO / f"{lecture}.pcm").read_bytes()) if RUN.endswith("pauses")
+                    else Listener(api, gap, tap, lang))
             run = asyncio.create_task(server.Session(ears, api).run())
             try:
                 await asyncio.wait_for(ears.finished.wait(), 100)
@@ -284,13 +384,16 @@ async def whisper(_):
                 run.cancel()
                 await asyncio.gather(run, return_exceptions=True)
                 await api.close()
+                if RUN.endswith("pauses"):
+                    ears.node.kill()
         if ears.end["type"] != "caught_up":
             return print(name, "FAILED", ears.end)
         took = ears.quiet_at - ears.t0 if ears.first else 0
         covered = tap - gap + sum(r["gap"] for r in ears.rounds)      # lecture time the whispers reach
-        done[name] = {"first_sound_s": ears.first, "caught_up_s": round(took, 1),
+        over, voiced = talked_over(ears.played, [api.clips[c] for c in ears.clips], lecture)
+        done[name] = {"first_sound_s": round(ears.played[0][0] - tap, 2) if ears.played else None, "caught_up_s": round(took, 1),
                       "left_behind_s": round(tap + took - covered, 1), "covered_to": round(covered, 1),
-                      "rounds": ears.rounds}
+                      "whispered_s": voiced, "over_teacher_s": over, "rounds": ears.rounds}
         save(f"{RUN}/whispers.json", done)
         print(name, ears.first, "s to first sound,", round(took, 1), "s to catch up,", len(ears.rounds), "rounds", flush=True)
 
@@ -298,6 +401,32 @@ async def whisper(_):
     for r in await asyncio.gather(*todo, return_exceptions=True):
         if r:
             print("FAILED", repr(r)[:300])
+
+
+def talking(pcm, shortest):
+    """For each 20 ms: is someone speaking? Quiet spells under `shortest` seconds count as speech."""
+    import numpy as np
+    x = np.frombuffer(pcm, "<i2").astype(float)
+    db = 10 * np.log10((x[:len(x) // 320 * 320].reshape(-1, 320) ** 2).mean(1) + 1)
+    top = np.percentile(db, 90)
+    loud = db >= (cut := max(np.percentile(db, 5), top - 45)) + .4 * (top - cut)
+    edges = np.flatnonzero(np.diff(np.r_[1, loud, 1]))
+    for a, b in zip(edges[::2], edges[1::2]):
+        if b - a < shortest * 50:
+            loud[a:b] = True
+    return loud
+
+
+def talked_over(played, clips, lecture):
+    """Seconds the friend spoke while the teacher was speaking, and seconds they spoke at all."""
+    import numpy as np
+    teacher = talking((AUDIO / f"{lecture}.pcm").read_bytes(), .2)
+    friend, voices = np.zeros(len(teacher), bool), [talking(c, .2) for c in clips]
+    for at, seconds, clip, start in played:
+        v = voices[clip][round(start * 50):round((start + seconds) * 50)]
+        i = round(at * 50)
+        friend[i:i + len(v)] |= v[:max(0, len(friend) - i)]
+    return round(float((friend & teacher).sum() * .02), 1), round(float(friend.sum() * .02), 1)
 
 
 # --- score ---
@@ -373,19 +502,20 @@ def sentences(text):
     return done + [rest.strip()] * bool(rest.strip())
 
 
+async def answers(m, name, note, qs):
+    got = await m.ask(ANSWER, f"Note:\n{note or '(empty, so guess every answer)'}\n\nQuestions:\n{numbered(q['q'] for q in qs)}")
+    if len(got) != len(qs):
+        raise RuntimeError(f"{name}: {len(got)} answers to {len(qs)} questions")
+    marks = await m.ask(MARK, "\n\n".join(f"{i}. Question: {q['q']}\nCorrect: {q['a']}\nStudent: {a}"
+                                          for i, (q, a) in enumerate(zip(qs, got), 1)), "low")
+    if len(marks) != len(qs):
+        raise RuntimeError(f"{name}: {len(marks)} marks for {len(qs)} questions")
+    return [{"answer": str(a), "right": x["right"] is True, "why": x.get("why", "")} for a, x in zip(got, marks)]
+
+
 async def score(_):
     m, whispers, questions = Marker(), load(f"{RUN}/whispers.json"), load("questions.json")
     done = load(f"{RUN}/scores.json")
-
-    async def answers(name, note, qs):
-        got = await m.ask(ANSWER, f"Note:\n{note or '(empty, so guess every answer)'}\n\nQuestions:\n{numbered(q['q'] for q in qs)}")
-        if len(got) != len(qs):
-            raise RuntimeError(f"{name}: {len(got)} answers to {len(qs)} questions")
-        marks = await m.ask(MARK, "\n\n".join(f"{i}. Question: {q['q']}\nCorrect: {q['a']}\nStudent: {a}"
-                                              for i, (q, a) in enumerate(zip(qs, got), 1)), "low")
-        if len(marks) != len(qs):
-            raise RuntimeError(f"{name}: {len(marks)} marks for {len(qs)} questions")
-        return [{"answer": str(a), "right": x["right"] is True, "why": x.get("why", "")} for a, x in zip(got, marks)]
 
     async def faults(name, note, lecture, start, end):
         parts = sentences(note)
@@ -403,12 +533,12 @@ async def score(_):
         note = " ".join(s for r in w["rounds"] for s in r["sentences"])
         if old:                                  # only the answers were cleared, to mark them again
             plain = old["summary"]["text"]
-            a, b = await asyncio.gather(answers(name, note, qs), answers(name, plain, qs))
+            a, b = await asyncio.gather(answers(m, name, note, qs), answers(m, name, plain, qs))
             c, d = old["whisper"]["facts"], old["summary"]["facts"]
         else:
             plain = await summarise(m, said(lecture, tap - gap, tap), lang, len(note))
             a, b, c, d = await asyncio.gather(
-                answers(name, note, qs), answers(name, plain, qs),
+                answers(m, name, note, qs), answers(m, name, plain, qs),
                 faults(name, note, lecture, tap - gap, w["covered_to"]),
                 faults(name, plain, lecture, tap - gap, tap))
         done[name] = {"whisper": {"text": note, "answers": a, "facts": c}, "summary": {"text": plain, "answers": b, "facts": d}}
@@ -418,7 +548,7 @@ async def score(_):
     async def nothing(lecture, gap):
         name = f"{lecture}-{gap}-nothing"
         if name not in done:
-            done[name] = {"nothing": {"answers": await answers(name, "", questions[f"{lecture}-{gap}"])}}
+            done[name] = {"nothing": {"answers": await answers(m, name, "", questions[f"{lecture}-{gap}"])}}
             save(f"{RUN}/scores.json", done)
 
     todo = [one(l, g, t, x) for l, g, t, other in windows() for x in ("hi", other)]
@@ -428,6 +558,39 @@ async def score(_):
             print("FAILED", repr(r)[:300])
     print(m.calls, "calls")
     await m.api.close()
+
+
+# --- compare: talking at once against waiting for pauses ---
+async def compare(_):
+    runs = {k: load(f"runs/{k}/whispers.json") for k in ("overlap", "pauses")}
+    done, questions, m = load("runs/pauses/answers.json"), load("questions.json"), Marker()
+    few = asyncio.Semaphore(12)              # finish some before starting others, so a dropped line loses little
+
+    def note(k, name):
+        return " ".join(s for r in runs[k][name]["rounds"] for s in r["sentences"])
+
+    async def one(name, text):
+        """Each different note is answered twice, because one try moves by several points."""
+        qs = questions[name.rsplit("-", 1)[0]]
+        async with few:
+            tries = [await answers(m, name, text, qs) for _ in range(2)]
+        done.setdefault(name, {})[text] = [[a["right"] for a in t] for t in tries]
+        save("runs/pauses/answers.json", done)
+
+    names = [n for n in runs["overlap"] if n in runs["pauses"]]
+    todo = {(n, note(k, n)) for n in names for k in runs}
+    for r in await asyncio.gather(*(one(n, t) for n, t in sorted(todo) if t not in done.get(n, {})), return_exceptions=True):
+        if r:
+            print("FAILED", repr(r)[:300])
+    await m.api.close()
+    names = [n for n in names if all(note(k, n) in done.get(n, {}) for k in runs)]
+    print(f"{len(names)} catch-ups, {m.calls} calls\n{'':22}" + "".join(f"{k:>10}" for k in runs))
+    for key in ("over_teacher_s", "whispered_s", "first_sound_s", "caught_up_s", "left_behind_s"):
+        for stat in (median, mean):
+            print(f"{key:15}{stat.__name__:7}" + "".join(f"{stat(runs[k][n][key] for n in names):10.1f}" for k in runs))
+    print("less over the teacher:", sum(runs["pauses"][n]["over_teacher_s"] < runs["overlap"][n]["over_teacher_s"] for n in names))
+    print("same note:", sum(note("overlap", n) == note("pauses", n) for n in names))
+    print("questions right  " + "".join(f"{100 * mean(x for n in names for t in done[n][note(k, n)] for x in t):9.0f}%" for k in runs))
 
 
 # --- report ---
@@ -475,7 +638,7 @@ async def report(_):
 
 
 if __name__ == "__main__":
-    steps = {f.__name__: f for f in (fetch, listen, judge, whisper, score, report)}
+    steps = {f.__name__: f for f in (fetch, listen, judge, whisper, score, compare, report)}
     if len(sys.argv) < 2 or sys.argv[1] not in steps:
         sys.exit(__doc__)
     asyncio.run(steps[sys.argv[1]](sys.argv[2:]))

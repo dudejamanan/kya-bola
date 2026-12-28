@@ -95,6 +95,7 @@ class Session:
         self.lang = "hi"
         self.catching_up = None
         self.nearly_done = asyncio.Event()
+        self.waited = 0.0             # seconds the last whisper spent waiting for the teacher to pause
         self.jobs = set()
 
     @property
@@ -134,6 +135,7 @@ class Session:
         if kind == "lang" and m.get("lang") in LANGUAGES:
             self.lang = m["lang"]
         elif kind == "nearly_done":
+            self.waited = max(0.0, float(m.get("waited", 0)))
             self.nearly_done.set()
         elif kind == "lost" and (not self.catching_up or self.catching_up.done()):
             back = min(max(float(m.get("seconds", 45)), 5), engine.MAX_LOOKBACK_S)
@@ -171,12 +173,12 @@ class Session:
     # --- the catch-up ---
     async def catch_up(self, back):
         try:
-            tapped = self.now
+            tapped, self.waited = self.now, 0.0
             start, told, rounds = max(0.0, tapped - back), "", 0
             first_gap = tapped - start
             while True:
                 until = self.now
-                gap = until - start
+                gap = max(0.0, until - start - self.waited)     # or waiting would buy more whispering
                 missed = self.script.missed(start, until)
                 if rounds == 0 and not missed:
                     await self.send("caught_up", rounds=0, missed=0, took=0,
@@ -186,7 +188,8 @@ class Session:
                     break
                 rounds += 1
                 self.nearly_done.clear()
-                told += " " + await self.whisper(rounds, start, until, missed, told)
+                self.waited = 0.0
+                told += " " + await self.whisper(rounds, start, until, missed, told, gap)
                 start = until
                 try:                               # browser says when ~2 s are left
                     await asyncio.wait_for(self.nearly_done.wait(), 40)
@@ -233,11 +236,10 @@ class Session:
             msgs = [*msgs[:-1], {**msgs[-1], "content": msgs[-1]["content"] +
                     f"\n\nThe teacher's language is not {name}. Translate: every sentence must be in {name}."}]
 
-    async def whisper(self, number, start, until, missed, told):
-        gap = until - start
+    async def whisper(self, number, start, until, missed, told, gap):
         lang, began, first = self.lang, time.perf_counter(), None
         sentences = engine.whisper_sentences(gap)
-        await self.send("whisper", round=number, gap=round(gap, 1))
+        await self.send("whisper", round=number, gap=round(until - start, 1))
         queue = asyncio.Queue()          # speech tasks, kept in order
 
         async def write():

@@ -1,3 +1,6 @@
+import { Ear, Timing, phrases } from "./pauses.js";
+
+const PAUSES = new URLSearchParams(location.search).get("pauses") === "1";   // off: see "Waiting for pauses" in the README
 const $ = id => document.getElementById(id);
 const S = { ws: null, ctx: null, stops: [], bytes: 0, behind: null, whisper: null, lost: 0 };
 const now = () => S.bytes / 32000;                       // lecture seconds, same clock as the server
@@ -77,7 +80,7 @@ function end(message = "") {
   const ws = S.ws; S.ws = null;
   if (ws) ws.close();
   S.stops.forEach(f => f()); S.ctx?.close();
-  Object.assign(S, { ctx: null, stops: [], bytes: 0, room: null, whisper: null, behind: null });
+  Object.assign(S, { ctx: null, stops: [], bytes: 0, room: null, whisper: null, behind: null, ear: null, timing: null });
   $("error").textContent = message;
   $("intro").hidden = false; $("live").hidden = $("controls").hidden = $("nudge").hidden = true;
   for (const c of document.querySelectorAll(".chit.old")) c.classList.remove("old");  // your notes to keep
@@ -88,7 +91,8 @@ $("stop").onclick = () => end();
 function receive(m, audio) {
   if (m.type === "ready") {
     tell({ type: "lang", lang: $("lang").value });
-    audio.tap.port.onmessage = e => { S.bytes += e.data.byteLength; tell(e.data); };
+    S.ear = PAUSES ? new Ear() : null;
+    audio.tap.port.onmessage = e => { S.bytes += e.data.byteLength; S.ear?.hear(new Int16Array(e.data)); tell(e.data); speakUp(); };
     audio.src.node.connect(audio.low).connect(audio.tap);
     audio.src.play?.();
     $("chalk").innerHTML = '<p class="now">Listening for the teacher.</p>'; $("chits").textContent = "";
@@ -101,13 +105,15 @@ function receive(m, audio) {
     clearTimeout(S.nudgeTimer); S.nudgeTimer = setTimeout(() => { $("nudge").hidden = true; }, 9000);
   } else if (m.type === "whisper") {
     S.whisper = { round: m.round, gap: m.gap, until: now(), startAt: null, endAt: 0, budget: Math.min(16, Math.max(4, m.gap * .35)), ended: false, chain: Promise.resolve() };
+    if (m.round === 1) S.timing = S.ear && new Timing(S.ear);
+    S.whisper.waited = S.timing?.waited ?? 0;               // before this round
     if (m.round === 1) newChit(m.gap); else S.chit.append(" ");
   } else if (m.type === "speech") {
     const w = S.whisper;
     w.chain = w.chain.then(() => play(m, w)).catch(() => { S.chit.append(m.text + " "); });
   } else if (m.type === "whisper_end") {
     const w = S.whisper;
-    w.chain.then(() => { w.ended = true; if (S.ctx) setTimeout(() => tell({ type: "nearly_done" }), Math.max(0, (w.endAt - S.ctx.currentTime - 2) * 1000)); });
+    w.chain.then(() => { w.ended = true; if (!S.timing?.queue.length) nearlyDone(w); });
   } else if (m.type === "caught_up") {
     const left = S.whisper && S.ctx ? Math.max(0, S.whisper.endAt - S.ctx.currentTime) : 0;
     setTimeout(() => {
@@ -122,16 +128,40 @@ function receive(m, audio) {
   } else if (m.type === "error") end(m.text);
 }
 
+function nearlyDone(w) {
+  if (!S.ctx || w.told) return;
+  w.told = true;
+  const waited = S.timing ? S.timing.waited - w.waited : 0;
+  setTimeout(() => tell({ type: "nearly_done", waited }), Math.max(0, (w.endAt - S.ctx.currentTime - 2) * 1000));
+}
+
 async function play(m, w) {
   const bytes = Uint8Array.from(atob(m.audio), c => c.charCodeAt(0));
   const buf = await S.ctx.decodeAudioData(bytes.buffer);
+  if (S.timing) {
+    S.timing.add(...phrases(buf.getChannelData(0), buf.sampleRate).map(([from, to], i) =>
+      ({ buf, from, seconds: to - from, first: !i, text: i ? "" : m.text })));
+    return speakUp();
+  }
+  say({ buf, from: 0, seconds: buf.duration, text: m.text, at: Math.max(S.ctx.currentTime + .03, w.endAt) }, w);
+}
+
+function say({ buf, from, seconds, text, at }, w) {
   const src = new AudioBufferSourceNode(S.ctx, { buffer: buf });
   src.connect(new StereoPannerNode(S.ctx, { pan: -.7 })).connect(S.ctx.destination);  // your friend sits on the left
-  const at = Math.max(S.ctx.currentTime + .03, w.endAt);
-  src.start(at); w.startAt ??= at; w.endAt = at + buf.duration;
+  src.start(at, from, seconds); w.startAt ??= at; w.endAt = at + seconds;
   S.room?.gain.setTargetAtTime(.25, S.ctx.currentTime, .1);
-  const wait = (at - S.ctx.currentTime) * 1000;
-  const chit = S.chit; setTimeout(() => { chit.append(m.text + " "); }, wait);
+  const chit = S.chit;
+  if (text) setTimeout(() => { chit.append(text + " "); }, (at - S.ctx.currentTime) * 1000);
+}
+
+// With ?pauses=1: on every bit of lecture, start whatever phrase fits the teacher's pause.
+function speakUp() {
+  const w = S.whisper, now = S.ctx?.currentTime;
+  if (!S.timing || !w || !S.ctx) return;
+  for (const p of S.timing.next(now)) say(p, w);
+  if (S.timing.waiting && now > w.endAt) S.room?.gain.setTargetAtTime(1, now, .1);    // hear the teacher meanwhile
+  if (w.ended && !S.timing.queue.length) nearlyDone(w);
 }
 
 // Stay on the newest line, even when a chit shrinks the board, unless the reader scrolled up.
@@ -165,7 +195,7 @@ $("lost").onclick = () => {
   tell({ type: "lost", seconds: back });
 };
 function free() {
-  S.whisper = null; $("lost").disabled = false; $("lost").textContent = "Kya bola?";
+  S.whisper = S.timing = null; $("lost").disabled = false; $("lost").textContent = "Kya bola?";
   S.room?.gain.setTargetAtTime(1, S.ctx.currentTime, .2);
 }
 

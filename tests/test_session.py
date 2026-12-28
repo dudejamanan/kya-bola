@@ -82,6 +82,21 @@ def test_catch_up_closes_the_gap(lecture):
     assert "Suno" in second                              # told not to repeat itself
 
 
+@pytest.mark.parametrize("waited,rounds", [(0, 2), (6, 1)])
+def test_waiting_for_a_pause_does_not_buy_more_whispering(lecture, waited, rounds):
+    play(lecture, 50)
+    hear(lecture, 10)
+    lecture.send_json({"type": "lost", "seconds": 45})
+    until(lecture, "whisper_end")
+    play(lecture, 14)                                    # 6 of these seconds went on waiting
+    hear(lecture, 2)
+    lecture.send_json({"type": "nearly_done", "waited": waited})
+    if rounds == 2:
+        until(lecture, "whisper_end")
+        lecture.send_json({"type": "nearly_done"})
+    assert until(lecture, "caught_up")["rounds"] == rounds
+
+
 def test_exam_hint_gives_a_nudge(lecture):
     play(lecture, 40)
     assert "exam" in until(lecture, "nudge")["text"]
@@ -150,7 +165,7 @@ def test_a_rambling_whisper_is_cut_short():
 
     async def go():
         session = server.Session(Browser(), Rambler())
-        return await session.whisper(1, 0.0, 12.0, "a lecture", "")
+        return await session.whisper(1, 0.0, 12.0, "a lecture", "", 12.0)
 
     assert asyncio.run(go()) == "Point 0. Point 1."
 

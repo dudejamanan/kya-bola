@@ -1,9 +1,9 @@
 :root{--board:#20382f;--board-edge:#6b4a2b;--chalk:#eef3ea;--dust:#a9beb1;--desk:#c99a62;--desk-dark:#b18450;--ink:#1c2b6b;--paper:#fffdf2;--rule:#c9d8ee;--red:#b3261e;--text:#2b1c0c}
-*{box-sizing:border-box}
+*{box-sizing:border-box;scrollbar-width:thin}
 [hidden]{display:none!important}
 html,body{height:100%;margin:0}
 body{display:grid;grid-template-rows:minmax(0,1fr) auto;font:17px/1.5 Hind,"Nirmala UI",system-ui,sans-serif;color:var(--text);background:var(--desk)}
-.board{background:var(--board);color:var(--chalk);border-bottom:12px solid var(--board-edge);padding:20px clamp(16px,5vw,64px);display:flex;flex-direction:column;min-height:0;overflow:auto}
+.board{scrollbar-color:var(--dust) transparent;background:var(--board);color:var(--chalk);border-bottom:12px solid var(--board-edge);padding:20px clamp(16px,5vw,64px);display:flex;flex-direction:column;min-height:0;overflow:auto}
 header{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
 h1{font:700 30px/1 Kalam,cursive;margin:0}
 .lang select{font:inherit;color:var(--chalk);background:#2c4a3f;border:1px solid var(--dust);border-radius:6px;padding:8px 10px;margin-left:6px}
@@ -20,7 +20,7 @@ button,.button{font:600 17px/1.2 Hind,"Nirmala UI",sans-serif;cursor:pointer;bor
 #chalk p{margin:0 0 10px}#chalk .now{color:var(--dust)}
 #chalk .missed{background:rgba(255,211,77,.16);box-shadow:-10px 0 0 rgba(255,211,77,.16)}
 #error{margin:8px 0 0;color:#ffd9a8;font-weight:600}#error:empty{display:none}
-.desk{background:repeating-linear-gradient(93deg,var(--desk) 0 46px,var(--desk-dark) 47px 48px);padding:0 clamp(16px,5vw,64px) 20px;min-height:32px;max-height:62vh;overflow:auto;display:flex;flex-direction:column}
+.desk{scrollbar-color:var(--text) transparent;background:repeating-linear-gradient(93deg,var(--desk) 0 46px,var(--desk-dark) 47px 48px);padding:0 clamp(16px,5vw,64px) 20px;min-height:32px;max-height:62vh;overflow:auto;display:flex;flex-direction:column}
 .desk>*{flex:none}
 /* a long note scrolls by itself, so the button never leaves the screen */
 .desk>#chits{display:flex;flex-direction:column;gap:12px;flex:0 1 auto;overflow:auto;margin:0 -12px;padding:0 12px}

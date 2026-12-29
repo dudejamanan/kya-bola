@@ -22,6 +22,7 @@ $("src-mic").onclick = () => begin(async () => {
   const stream = await navigator.mediaDevices.getUserMedia({ audio: { channelCount: 1, echoCancellation: false, noiseSuppression: true } });
   return fromStream(stream);
 });
+$("src-tab").hidden = !navigator.mediaDevices?.getDisplayMedia;            // phones cannot share a tab
 $("src-tab").onclick = () => begin(async () => {
   const stream = await navigator.mediaDevices.getDisplayMedia({ video: true, audio: true });
   if (!stream.getAudioTracks().length) {
@@ -80,7 +81,7 @@ function end(message = "") {
   const ws = S.ws; S.ws = null;
   if (ws) ws.close();
   S.stops.forEach(f => f()); S.ctx?.close();
-  Object.assign(S, { ctx: null, stops: [], bytes: 0, room: null, whisper: null, behind: null, ear: null, timing: null });
+  Object.assign(S, { ctx: null, stops: [], bytes: 0, room: null, whisper: null, behind: null, ear: null, timing: null, lost: 0, result: "" });
   $("error").textContent = message;
   $("intro").hidden = false; $("live").hidden = $("controls").hidden = $("nudge").hidden = true;
   for (const c of document.querySelectorAll(".chit.old")) c.classList.remove("old");  // your notes to keep
@@ -95,7 +96,7 @@ function receive(m, audio) {
     audio.tap.port.onmessage = e => { S.bytes += e.data.byteLength; S.ear?.hear(new Int16Array(e.data)); tell(e.data); speakUp(); };
     audio.src.node.connect(audio.low).connect(audio.tap);
     audio.src.play?.();
-    $("chalk").innerHTML = '<p class="now">Listening for the teacher.</p>'; $("chits").textContent = "";
+    $("chalk").innerHTML = '<p class="now">Listening for the teacher. Let the class run for half a minute, then tap the red button.</p>'; $("chits").textContent = "";
     $("intro").hidden = true; $("live").hidden = $("controls").hidden = false; free();
   } else if (m.type === "partial" || m.type === "line") {
     chalk(m);
@@ -119,7 +120,7 @@ function receive(m, audio) {
     setTimeout(() => {
       if (!S.ws) return;
       if (m.text) { newChit(); S.chit.append(m.text); }
-      else S.label.textContent = `You missed ${mmss(m.missed)}. Caught up in ${mmss(m.took + left)}.`;
+      else S.result = S.label.textContent = `You missed ${mmss(m.missed)}. Caught up in ${mmss(m.took + left)}.`;
       free();
     }, left * 1000);
   } else if (m.type === "whisper_failed") {
@@ -189,7 +190,7 @@ function newChit(gap) {
 
 $("lost").onclick = () => {
   const back = +document.querySelector("[name=s]:checked").value;
-  S.lost = now(); S.back = back;
+  S.lost = now(); S.back = back; S.result = "";
   for (const p of $("chalk").querySelectorAll("p[data-end]")) p.classList.toggle("missed", +p.dataset.end > S.lost - back);
   $("lost").disabled = true; $("lost").textContent = "Ek second…";
   tell({ type: "lost", seconds: back });
@@ -209,6 +210,7 @@ setInterval(() => {
     behind = now() - w.until + w.gap * (1 - f); top = Math.max(S.back || 60, 1);
     if (w.startAt) $("lost").textContent = "Listen…";
   }
-  $("gap-text").textContent = behind > 1 ? `About ${Math.round(behind)} seconds behind the teacher` : "You're with the teacher";
+  $("gap-text").textContent = behind > 1 ? `About ${Math.round(behind)} seconds behind the teacher`
+    : S.result || (S.lost ? "You're with the teacher" : "You're with the teacher. Tap when you lose track.");
   $("gap-bar").style.width = Math.min(100, behind / top * 100) + "%";
 }, 200);

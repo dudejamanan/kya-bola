@@ -4,10 +4,18 @@
 
 You zone out in a lecture for a minute, and the rest of the hour stops making sense. Tap once, and a friend whispers what you missed, in your language, while the teacher keeps going.
 
-Built for the Sarvam Year-End Hackathon.
+Built for the Sarvam Year-End Hackathon, Open Initiative track.
 
+- **Try it:** [kya-bola.onrender.com](https://kya-bola.onrender.com). It runs on a free server that sleeps when nobody visits, so the first visit can take a few minutes to load. If you see "Bad Gateway", wait and reload.
+- **Watch it:** [demo video, 68 seconds, with sound](media/kya-bola-film.mp4). The app footage is the live site on the sample lecture, and the Hindi whisper you hear is the one it spoke.
 
-**[Watch the 30 second demo](https://x.com/Unemployerr/status/2136473215388221896)**, or [download it](media/kya-bola-demo.mp4). It shows the real app on the sample lecture.
+**In a hurry?** Put on earphones, press **Play the sample lecture**, let it run for half a minute, then tap the red **Kya bola?** button. About a minute and a half in, the teacher gives an exam hint, and the app nudges you.
+
+## What it does
+- **Listens** to a class through the mic, a browser tab or a recording, and shows the live text.
+- **Whispers** what you missed when you tap: the last 30 seconds, 1 minute or 2 minutes, in Hindi, Tamil, Telugu, Kannada, Malayalam, Bengali, Marathi, Gujarati, Punjabi, Odia or English.
+- **Shows** how far behind the teacher you are, until you are back.
+- **Nudges** you when the teacher says something will be in the exam.
 
 ## What makes it hard
 While you listen to a catch-up, the lecture moves on, so a single summary leaves you behind again. Kya Bola? whispers in shrinking rounds: each covers only what was said during the one before, until you are back with the teacher. See [`app/engine.py`](app/engine.py).
@@ -96,6 +104,13 @@ One 30 second catch-up on each of six recordings, run in real time on Dec 26. Th
 | [Histories of the internet](https://archive.org/details/CISRAWLectureSeriesIDr.NishantShah), CIS (CC BY-SA 4.0) | Bengali | 1.0 s | 16 s, 2 rounds |
 
 **What went wrong:** one Hindi whisper pinned the teacher's "not good practice" on the wrong thing, and the Telugu one left out the main example. No long class that switches between Hindi and English has been found under an open licence.
+
+## Limits
+- A whisper can be wrong, and a plain summary of the same length tells you more. The numbers are above.
+- All testing so far used recordings and automatic checks. There has been no test with students in a real class, and no scored listening test of the voices.
+- A classroom microphone is harder than a recording, and has not been measured.
+- Classes that switch between Hindi and English have not been tested.
+- The live site allows five listeners at once and 15 minutes per session. Sharing a browser tab needs a computer.
 
 ## Privacy
 The API key stays on the server. Lecture audio goes to Sarvam for transcription, and this app does not save it. Ask before recording a class.

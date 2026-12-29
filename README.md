@@ -7,7 +7,7 @@ You zone out in a lecture for a minute, and the rest of the hour stops making se
 Built for the Sarvam Year-End Hackathon, Open Initiative track.
 
 - **Try it:** [kya-bola.onrender.com](https://kya-bola.onrender.com). It runs on a free server that sleeps when nobody visits, so the first visit can take a few minutes to load. If you see "Bad Gateway", wait and reload.
-- **Watch it:** [demo video, 68 seconds, with sound](media/kya-bola-film.mp4). The app footage is the live site on the sample lecture, and the Hindi whisper you hear is the one it spoke.
+- **Watch it:** [demo video, 68 seconds, with sound](https://cdn.jsdelivr.net/gh/dudejamanan/kya-bola@c8a354f/media/kya-bola-film.mp4). The app footage is the live site on the sample lecture, and the Hindi whisper you hear is the one it spoke.
 
 **In a hurry?** Put on earphones, press **Play the sample lecture**, let it run for half a minute, then tap the red **Kya bola?** button. About a minute and a half in, the teacher gives an exam hint, and the app nudges you.
 

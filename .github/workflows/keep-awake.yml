@@ -1,0 +1,18 @@
+# The free Render server sleeps after 15 quiet minutes, and the next visitor sees an error while it wakes.
+# This opens the page now and then while the hackathon is judged. It uses no Sarvam credits.
+name: Keep the live site awake
+on:
+  schedule:
+    - cron: "*/5 * 29-31 12 *"
+    - cron: "*/5 * 1-10 1 *"
+  workflow_dispatch:
+permissions: {}
+jobs:
+  visit:
+    if: github.repository == 'dudejamanan/kya-bola'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: |
+          if [ "$(date -u +%Y%m%d)" -gt 20270110 ]; then echo "Judging is over"; exit 0; fi
+          curl -fsS --retry 8 --retry-delay 15 --retry-all-errors -o /dev/null https://kya-bola.onrender.com/api/status
